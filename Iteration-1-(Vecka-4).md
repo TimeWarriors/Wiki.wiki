@@ -4,11 +4,8 @@ Vi har delat upp oss i 2 arbetsgrupper nu i början för att ta hand om 2 viktig
 |----|-------|------|----------:|----------:|
 |1 – Kontakt|Kundmöte|---|0.75|---|
 |2 – Möte|Handledar möte|---|1|---|
-|3 – TimeEdit kommunikation|Sub-grupp 1, Richard och Wictor: Veta hur vi ska få ut tiderna från schemat via ett 
-API eller om de måste använda en annan teknik för att få ut tiderna. 
-Därefter arbeta och testa att få ut data via deras valda metod.|---|?|---|
+|3 – TimeEdit kommunikation|Sub-grupp 1, Richard och Wictor: Veta hur vi ska få ut tiderna från schemat via ett API eller om de måste använda en annan teknik för att få ut tiderna. Därefter arbeta och testa att få ut data via deras valda metod.|---|?|---|
 |4 – Lysande|fasfa|---|?|---|
-|6|a|s|d|5|	
 |…|…|…|…|…|
 |||Summa|?|-|
 |||Tid totalt i projektet|?|?|
