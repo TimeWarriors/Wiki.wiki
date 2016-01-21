@@ -15,6 +15,7 @@ Målet med första veckan är att få ihop en struktur på projektet, prata med 
 |||Tid totalt i projektet||-|
 
 **Rapport**
+
 Fastställs alltid efter handledaremötet
 
  
