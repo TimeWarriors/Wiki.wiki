@@ -5,18 +5,13 @@ Vi har delat upp oss i 2 arbetsgrupper nu i början för att ta hand om 2 viktig
 |1 – Kontakt|Kundmöte|---|0.75|---|
 |2 – Möte|Handledar möte|---|1|---|
 |3 – TimeEdit kommunikation|Sub-grupp 1, Richard och Wictor: Veta hur vi ska få ut tiderna från schemat via ett API eller om de måste använda en annan teknik för att få ut tiderna. Därefter arbeta och testa att få ut data via deras valda metod.|---|?|---|
-|4 – Lysande|fasfa|---|?|---|
+|4 – Lysande|Sub-grupp 2, Lucas, Anton, Mathias och Jonas: Få igång och skaffa förståelse för Philips Hue API samt börja med att kunna byta färg på den givna lampan med hjälp av Node. Detta är väldigt viktigt att få igång så snart som möjligt för om vi inte är säkra på att vi kan byta färger på lampan så kan vi inte redigt testa något annat med säkerhet. Därefter hur det går för sub-grupp 1 så kan någon/ några / alla gå över till deras grupp annars så kan det påbörjas med att börja små koda för huvud delen.|---|?|---|
 |…|…|…|…|…|
 |||Summa|?|-|
 |||Tid totalt i projektet|?|?|
 	
 
-Sub-grupp 2, Lucas, Anton, Mathias och Jonas: Få igång och skaffa förståelse för 
-Philips Hue API samt börja med att kunna byta färg på den givna lampan med hjälp 
-av Node. Detta är väldigt viktigt att få igång så snart som möjligt för om vi inte är 
-säkra på att vi kan byta färger på lampan så kan vi inte redigt testa något annat med 
-säkerhet. Därefter hur det går för sub-grupp 1 så kan någon/ några / alla gå över till 
-deras grupp annars så kan det påbörjas med att börja små koda för huvud delen.
+
 
 Eftersom vi har lite frågor om hur det var tänkt med blink(1) lampan så sätter vi den 
 delen på vänt listan eftersom vi anser att Philips lampan har större och viktigare 
