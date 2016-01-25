@@ -1,4 +1,4 @@
-#Vecka 0
+#Vecka 0 (6h 19m)
 ###2016-01-19 
 **9:15-11:15**
 * Fick grupperna, kontaktuppgifterna.
