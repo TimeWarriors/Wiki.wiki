@@ -4,7 +4,7 @@ Anton Larsson
 
 [Wictor Kihlbaum](https://github.com/TimeWarriors/Wiki/wiki/Wictor-Kihlbaum)
 
-Lucas Wik
+[Lucas Wik](https://github.com/TimeWarriors/Wiki/wiki/lw222gz(Lucas-Wik)-Tidslogg)
 
 Jonas Tornfors
 
