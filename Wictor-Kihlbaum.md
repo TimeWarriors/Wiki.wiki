@@ -7,14 +7,12 @@
 * Moment: Kursintroduktion samt gruppindelning.
 
 <h3>20/1-16</h3>
-* Tid: 8:15-9:00
+* Tid: 08:15-09:00
 * Moment: Första möte med gruppens kontaktperson Johan Leitet. Grundidé presenterades och diskuterades.
 
-* Tid: 9:00-11:00
-* Moment: Gruppmöte med diskussion kring uppläggning av arbete samt rollfördelning. Eventuella risker och problem vilka kan tänkas uppstå diskuterades även.
+* Tid: 09:00-11:00
+* Moment: Gruppmöte med diskussion kring uppläggning av arbete samt rollfördelning. Eventuella risker och problem vilka kan tänkas uppstå under projektets process diskuterades även.
 
 <h3>21/1-16</h3>
-* Tid:
-* Moment:
-
-
+* Tid: 13:00-14:30
+* Moment: En projektplan har sammanfattats. En risklista med diverse punkter har påbörjats. Utöver detta har även en allmän diskussion kring nästkommande veckas planer hållits.
