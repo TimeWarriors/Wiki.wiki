@@ -13,5 +13,5 @@ Iteration 0, vecka 3
 |20/1|Grupparbete/Personligt arbete|Kollade igenom API:er & gick igenom struktur & risker med gruppen|2|
 |21/1|Grupparbete|Möte med gruppen där vi gjorde projektplan, påbörjade högrisklista. Jag satt även & la upp vår Wiki på Github.|1.5|	
 |…|…|…|…|
-|||Summa|-|
+|||Summa|6.25|
 |||Tid totalt i projektet|-|
