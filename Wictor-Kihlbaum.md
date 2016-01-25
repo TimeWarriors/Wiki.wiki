@@ -2,5 +2,13 @@
 
 <h2>Vecka 0</h2>
 <h3>19/1-16</h3>
+
 <h4>09:15-10:00</h4>
-<p>**Moment**: Kursintroduktion samt gruppindelning.</p>
+<p>Moment: Kursintroduktion samt gruppindelning.</p>
+
+<h3>19/1-16</h3>
+<h3>20/1-16</h3>
+<h3>21/1-16</h3>
+
+
+
