@@ -8,3 +8,17 @@
 [Iteration & Tidsrapport](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport)
 
 [Iteration & Tidsrapport (Personlig)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport-(Personlig))
+
+
+
+#GIT GUIDE.
+
+1. Make sure you're on the branch you want/ need to work on.
+
+2. Write some great code.
+
+3. Before the merge, make sure the branch is up-to-date with the master branch via a git pull.
+
+4. BEFORE ANY MERGE INFORM THE FELLOW WARRIORS OF THE TIME WARRIORS TITLE!
+
+5. Shit got done.
