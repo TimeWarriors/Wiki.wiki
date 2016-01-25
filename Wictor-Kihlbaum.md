@@ -3,8 +3,8 @@
 <h2>Vecka 0</h2>
 
 <h3>19/1-16</h3>
-* <b>Tid</b>: 09:15-10:00
-* Moment: Kursintroduktion samt gruppindelning.
+* **Tid**: 09:15-10:00
+* **Moment**: Kursintroduktion samt gruppindelning.
 
 ***
 
