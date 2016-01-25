@@ -21,7 +21,9 @@
 * **Tid**: 13:00-14:30
 * **Moment**: En projektplan har sammanfattats. En risklista med diverse punkter har påbörjats. Utöver detta har även en allmän diskussion kring nästkommande veckas planer hållits.
 
-**Total tid**: 5 timmar. 
+***
+
+**Total spenderad tid**: 5 timmar. 
 
 <h2>Vecka 1</h2>
 
