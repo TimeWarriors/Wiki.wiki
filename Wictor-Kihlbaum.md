@@ -4,8 +4,8 @@
 <h3>19/1-16</h3>
 
 <p>
-Tid: 09:15-10:00
-Moment: Kursintroduktion samt gruppindelning.
+* Tid: 09:15-10:00
+* Moment: Kursintroduktion samt gruppindelning.
 </p>
 
 <h3>19/1-16</h3>
