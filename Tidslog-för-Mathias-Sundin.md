@@ -7,7 +7,11 @@ Iteration 0, vecka 3
 
 |Datum|Uppgift|Notis|Tid|
 |----|-------|------|----------:|
-|?|?|?|1|	
+|19/1|Introduktion|Kursintroduktion med gruppindelning|1|
+|19/1|Grupparbete|Möte med gruppen, fördelade ut roller & gick allämnt igenom viktiga saker|1|
+|20/1|Kundmöte|Gruppen hade sitt första möte med kuden för att gå igenom kraven & vilken uppgift kunden har beställt utav gruppen|0.75|
+|20/1|Grupparbete/Personligt arbete|Kollade igenom API:er & gick igenom struktur & risker med gruppen|2|
+|21/1|Grupparbete|Möte med gruppen där vi gjorde projektplan, påbörjade högrisklista. Jag satt även & la upp vår Wiki på Github.|1.5|	
 |…|…|…|…|
 |||Summa|-|
 |||Tid totalt i projektet|-|
