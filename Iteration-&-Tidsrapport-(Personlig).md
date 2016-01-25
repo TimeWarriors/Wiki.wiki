@@ -1,4 +1,4 @@
-[Mathias Sundin](https://github.com/TimeWarriors/Wiki/wiki/Mathias-Sundin)
+[Mathias Sundin](https://github.com/TimeWarriors/Wiki/wiki/Tidslog-f%C3%B6r-Mathias-Sundin)
 
 Anton Larsson
 
