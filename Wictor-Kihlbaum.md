@@ -6,6 +6,8 @@
 * Tid: 09:15-10:00
 * Moment: Kursintroduktion samt gruppindelning.
 
+***
+
 <h3>20/1-16</h3>
 * Tid: 08:15-09:00
 * Moment: Första möte med gruppens kontaktperson Johan Leitet. Grundidé presenterades och diskuterades.
