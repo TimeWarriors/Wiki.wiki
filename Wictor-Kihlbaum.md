@@ -30,3 +30,5 @@
 
 * Tid: 10:00-12:00
 * Moment: Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade även en individuell tidslog för projektet. 
+
+***
