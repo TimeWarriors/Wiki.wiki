@@ -22,3 +22,7 @@
 4. BEFORE ANY MERGE INFORM THE FELLOW WARRIORS OF THE TIME WARRIORS TITLE!
 
 5. Shit got done.
+
+##In case of fire:
+
+1. Follow the git guide and sacrifice yourself for the greater good.
