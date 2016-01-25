@@ -14,4 +14,4 @@ Iteration 0, vecka 3
 |21/1|Grupparbete|Möte med gruppen där vi gjorde projektplan, påbörjade högrisklista. Jag satt även & la upp vår Wiki på Github.|1.5|	
 |…|…|…|…|
 |||Summa|6.25|
-|||Tid totalt i projektet|-|
+|||Tid totalt i projektet|6.25|
