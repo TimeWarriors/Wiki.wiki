@@ -1,10 +1,10 @@
 #2016-01-19 
-##9:15-11:15
+###9:15-11:15
 * Fick grupperna, kontaktuppgifterna.
 * Diskussion i gruppen om roller och vad vi tror ska göras.
 
 #2016-01-20 
-##8:15-9:00
+###8:15-9:00
 * Första möte med Johan om vad det är han vill ha gjort och diskussioner om andra eventuella ideér.
 
 ##9:00-11:00
