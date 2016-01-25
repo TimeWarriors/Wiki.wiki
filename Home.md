@@ -19,7 +19,7 @@
 
 3. Before the merge, make sure the branch is up-to-date with the master branch via a git pull.
 
-4. BEFORE ANY MERGE INFORM THE FELLOW WARRIORS OF THE TIME WARRIORS TITLE!
+4. BEFORE ANY MERGE INFORM THE FELLOW WARRIORS OF THE TIME WARRIORS TITLE THAT YOU ARE ABOUT TO DO A MERGE!
 
 5. Shit got done.
 
