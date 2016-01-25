@@ -15,6 +15,8 @@
 * Tid: 09:00-11:00
 * Moment: Gruppmöte med diskussion kring uppläggning av arbete samt rollfördelning. Eventuella risker och problem vilka kan tänkas uppstå under projektets process diskuterades även.
 
+***
+
 <h3>21/1-16</h3>
 * Tid: 13:00-14:30
 * Moment: En projektplan har sammanfattats. En risklista med diverse punkter har påbörjats. Utöver detta har även en allmän diskussion kring nästkommande veckas planer hållits.
