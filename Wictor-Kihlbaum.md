@@ -25,4 +25,4 @@
 * Moment: Första handledningsmötet har avhandlats. Under mötet gick vi igenom föregående veckas arbete samt gruppens nuvarande läge i arbetet. Vi gick även igenom det arbete som skall utföras för denna vecka.
 
 * Tid: 10:00-12:00
-* Moment: Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade en individuell tidslog för projektet. 
+* Moment: Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade även en individuell tidslog för projektet. 
