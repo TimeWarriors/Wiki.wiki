@@ -16,3 +16,13 @@
 <h3>21/1-16</h3>
 * Tid: 13:00-14:30
 * Moment: En projektplan har sammanfattats. En risklista med diverse punkter har påbörjats. Utöver detta har även en allmän diskussion kring nästkommande veckas planer hållits.
+
+
+<h2>Vecka 1</h2>
+
+<h3>25/1-16</h3>
+* Tid: 09:15-09:45
+* Moment: Första handledningsmötet har avhandlats. Under mötet gick vi igenom föregående veckas arbete samt gruppens nuvarande läge i arbetet. Vi gick även igenom det arbete som skall utföras för denna vecka.
+
+* Tid: 10:00-12:00
+* Moment: Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade en individuell tidslog för projektet. 
