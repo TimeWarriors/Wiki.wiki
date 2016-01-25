@@ -2,7 +2,7 @@
 
 Anton Larsson
 
-[Wictor Kihlbaum](https://github.com/TimeWarriors/Wiki/wiki/Wictor-Kihlbaum-Tidsrapport)
+[Wictor Kihlbaum](https://github.com/TimeWarriors/Wiki/wiki/Wictor-Kihlbaum)
 
 Lucas Wik
 
