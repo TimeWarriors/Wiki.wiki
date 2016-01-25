@@ -8,7 +8,7 @@
 |2 – Möte|Diskutera uppgiften|Klar|1|
 |2 – Möte|Planeringsmöte|Påbörjad|3|	
 |…|…|…|…|
-|||Summa|53|
+|||Summa|5|
 |||Tid totalt i projektet|-|
 
 **Rapport**
