@@ -8,4 +8,4 @@
 
 Jonas Tornfors
 
-Richard Söderman
+[Richard Söderman](https://github.com/TimeWarriors/Wiki/wiki/Tidslogg-f%C3%B6r-Richard-S%C3%B6derman)
