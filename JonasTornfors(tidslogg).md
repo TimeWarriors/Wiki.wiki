@@ -6,6 +6,7 @@
 #2016-01-20 
 ##8:15-9:00
 * Första möte med Johan om vad det är han vill ha gjort och diskussioner om andra eventuella ideér.
+
 ##9:00-11:00
 * Möte med gruppen. Diskussion om hur vi ska lägga upp det och slutgiltigt vilka roller vi ska ha nu i början. Diskuterade även om eventuella problem och risker och vad vi tror kommer bli svårast.
 * Kollat lite på Samsung Hues sida för deras API.
