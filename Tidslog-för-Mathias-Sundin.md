@@ -5,8 +5,7 @@
 Iteration 0, vecka 3
 |Dag|Uppgift|Notis|Tid|
 |-------|------|----------:|----------:|
-|-|-|-|-|
-	
+|-|-|-|-|	
 |…|…|…|…|
 ||Summa|-|-|
 ||Tid totalt i projektet||-|
