@@ -21,5 +21,7 @@ testas.
 |||Tid totalt i projektet||?|
 	
 
+###Oförväntade händelser:
 
+- Johan har blivit sjuk så efter att ett planerat kund möte blivit inställt så får vi se hur detta tar effekt på denna iterationens slut resultat. Eftersom vi är i behov av info om vi har tillgång till TimeEdit API samt att vi behöver lampan vi ska skriva emot så är det inte mycket vi kan göra. Självstudier inom node har blivit förslaget till de som känner för det.
 
