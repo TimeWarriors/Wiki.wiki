@@ -11,9 +11,9 @@ testas.
 
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
-|1 – Kontakt|Kundmöte - Fråga om blink(1) lampa funktionalitet och kundens åsikter. Uppdatera kunden om våra planer för projektet.|---|0.75|---|
-|2 – Möte|Handledar möte|---|1|---|
-|2- Möte|Grupp möte, diskutera och dokumentera kravspecifikation samt vision.|---|2|---|
+|1 – Kontakt|Kundmöte - Fråga om blink(1) lampa funktionalitet och kundens åsikter. Uppdatera kunden om våra planer för projektet, vision etc.|Instället pga. kund var sjuk.|0.75|0|
+|2 – Möte|Handledar möte|Klar|1| ½ h|
+|2 - Möte|Grupp möte, diskutera och dokumentera kravspecifikation samt vision.|Påbörjad|2|2h 15|
 |3 – TimeEdit kommunikation|Sub-grupp 1, Richard och Wictor: Veta hur vi ska få ut tiderna från schemat via ett API eller om de måste använda en annan teknik för att få ut tiderna. Därefter arbeta och testa att få ut data via deras valda metod.|---|20|---|
 |4 – Lysande|Sub-grupp 2, Lucas, Anton, Mathias och Jonas: Få igång och skaffa förståelse för Philips Hue API samt börja med att kunna byta färg på den givna lampan med hjälp av Node. Detta är väldigt viktigt att få igång så snart som möjligt för om vi inte är säkra på att vi kan byta färger på lampan så kan vi inte redigt testa något annat med säkerhet. Därefter hur det går för sub-grupp 1 så kan någon/ några / alla gå över till deras grupp annars så kan det påbörjas med att börja små koda för huvud delen.|---|20|---|
 |…|…|…|…|…|
