@@ -5,7 +5,7 @@
 ||21/1 - Tyvärr har jag blivit förkyld idag då gruppen hade ett möte där projekt planen skrevs, riskhantering osv. Jag har följt och läst dokumentationen de skrev dock genom drive men kommunikationen har varit ett problem. Jag skrev också den första iterations planen samt läste igenom en tidigare slutrapport. |Klar|2h(13:00 - 15:00)|
 |…|…|…|…|	
 |Vecka 4(Iteration 1)|25/1 - Vart på handledar möte samt så har vi skrivit vision, updaterat risklistan samt gåttigenom saker vi  som grupp och richard har visat upp en liten prototyp some han skrivit. Den ser väldigt stabil ut att gå ut ifrån.|Klar|2h 45min(9.15 - 12:00)|
-||Pluggade lite node.|Klar|1h|
+||Pluggade lite node.|Klar|1h (16:00-17:00)|
 |…|…|…|…|
 |||Summa|10h 15min|
 |||Tid totalt i projektet|-|
