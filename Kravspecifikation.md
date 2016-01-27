@@ -11,7 +11,7 @@ testas.
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – |Färg på lampa|Man ska kunna ändra färg på olika lampor|Ej påbörjat|
+|1 – Färg på lampa|Man ska kunna ändra färg på olika lampor|Ej påbörjat|
 |2 – Puls|Lampan ska kunna pulsera i ljusstyrka|Ej påbörjat|
 |2 - Av/På|Lampan ska går att stänga av och sättas på|Ej påbörjat|
 |3 – ID på lampa|Man ska kunna hämta ID på lampor|Ej påbörjat|
