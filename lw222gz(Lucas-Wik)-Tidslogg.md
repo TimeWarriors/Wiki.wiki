@@ -6,7 +6,7 @@
 |…|…|…|…|	
 |Vecka 4(Iteration 1)|25/1 - Vart på handledar möte samt så har vi skrivit vision, updaterat risklistan samt gåttigenom saker vi  som grupp och richard har visat upp en liten prototyp some han skrivit. Den ser väldigt stabil ut att gå ut ifrån.|Klar|2h 45min(9.15 - 12:00)|
 ||Pluggade lite node.|Klar|1h (16:00-17:00)|
-||Började skriva lite på kravspecifikation med Anton och Jonas|½h (11:00-11:30)|
+||Började skriva lite på kravspecifikation med Anton och Jonas|Påbörjad|½h (11:00-11:30)|
 |…|…|…|…|
 |||Summa|10h 15min|
 |||Tid totalt i projektet|-|
