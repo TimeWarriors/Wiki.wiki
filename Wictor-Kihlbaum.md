@@ -40,7 +40,7 @@
 * **Tid**: 19:00-20:00
 * **Moment**: Rapportläsning för tidigare gruppers projektarbeten.
 
-* **Tid**: 20:00-21:30
+* **Tid**: 20:00-21:15
 * **Moment**: Självstudier rörande Node JS.
 
 ***
