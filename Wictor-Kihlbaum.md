@@ -37,11 +37,14 @@
 ***
 
 <h3>26/1-16</h3>
-* **Tid**:
-* **Moment**:
+* **Tid**: 19:00-20:00
+* **Moment**: Rapportläsning för tidigare gruppers projektarbeten.
+
+* **Tid**: 20:00-21:30
+* **Moment**: Självstudier rörande Node JS.
 
 ***
 
-<h3>26/1-16</h3>
-* **Tid**:
-* **Moment**:
+<h3>27/1-16</h3>
+* **Tid**: 17:45-19:56
+* **Moment**: Självstudier rörande Node JS.
