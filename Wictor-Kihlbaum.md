@@ -35,3 +35,13 @@
 * **Moment**: Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade även en individuell tidslog för projektet. 
 
 ***
+
+<h3>26/1-16</h3>
+* **Tid**:
+* **Moment**:
+
+***
+
+<h3>26/1-16</h3>
+* **Tid**:
+* **Moment**:
