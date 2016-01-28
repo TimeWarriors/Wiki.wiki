@@ -46,5 +46,5 @@
 ***
 
 <h3>27/1-16</h3>
-* **Tid**: 17:45-19:56
+* **Tid**: 17:45-19:45
 * **Moment**: Självstudier rörande Node JS.
