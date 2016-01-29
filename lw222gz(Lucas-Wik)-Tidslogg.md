@@ -8,6 +8,7 @@
 |Vecka 4(Iteration 1)|25/1 - Vart på handledar möte samt så har vi skrivit vision, updaterat risklistan samt gåttigenom saker vi  som grupp och richard har visat upp en liten prototyp some han skrivit. Den ser väldigt stabil ut att gå ut ifrån.|Klar|2h 45min(9.15 - 12:00)|
 ||Pluggade lite node.|Klar|1h (16:00-17:00)|
 ||Började skriva lite på kravspecifikation med Anton och Jonas|Påbörjad|½h (11:00-11:30)|
+||Johan har blivit kry nu så våra kund ansvariga hade ett möte med honom i morse, vi har kunnat på börja lite eftersom vi har fått lite nya uppgifter. En av dem är att vi ska kunna göra så att HUE lamporna ska kunna blinka rött när det är problem med livestreamen, för detta kommer vi behöva använda adobe connecet API:et så har spenderat hela dagen att läsa om det samt att försöka hitta något vi skulle kunna använda att läsa av streamens status. Inte hittat något väldigt användabart ännu men jag har skickat ett mail till deras kund service för utveckling och hoppas att de kan tipsa om något smidigt sätt att kunna komma åt streamens status.|Påbörjad|3h(12:05-15:05)|
 |||Summa|?|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
