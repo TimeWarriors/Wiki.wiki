@@ -14,12 +14,17 @@
 #GIT GUIDE.
 
 1. Make sure you're on the branch you want/ need to work on.
+   * Create a branch: git checkout -b branchName
+   * Enter a branch: git checkout branchName
 
 2. Write some great code.
 
 3. Before the merge, make sure the branch is up-to-date with the master branch via a git pull.
-
-4. BEFORE ANY MERGE INFORM THE FELLOW WARRIORS OF THE TIME WARRIORS TITLE THAT YOU ARE ABOUT TO DO A MERGE!
+   * Step 1: Execute the git pull command while in your sub branch.
+   * Step 2: Enter the master branch.
+   * Step 3: Inform team members of that repository that you are doing a merge
+   * Step 4: Execute the git merge command, git merge branchName, while in the master branch.
+   * Step 5: Push up the merge to the repo.
 
 5. Shit got done.
 
