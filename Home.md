@@ -12,6 +12,7 @@
 
 
 #GIT GUIDE.
+####More detailed information can be found at: http://rogerdudler.github.io/git-guide/
 
 1. Make sure you're on the branch you want/ need to work on.
    * Create a branch: git checkout -b branchName
