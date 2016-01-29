@@ -25,7 +25,8 @@ Iteration 1, vecka 4
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
 |25/1|Handledarmöte|Första mötet med våran handledare. Vi gick igenom vad vi hade gjort förra veckan & berättade om våran uppgift.|09:15 - 09:45|0.5|
-|25/1|Grupparbete|Skrivit vision, risklista & kollat på kodexempel.|09:45 - 12:00|2.75|	
+|25/1|Grupparbete|Skrivit vision, risklista & kollat på kodexempel.|09:45 - 12:00|2.75|
+|26/1|Självständigt arbete|Läst på om NodeJS|10:15 - 15:00|4.75|	
 |…|…|…|…|…|
-||||Summa|3.25|
-||||Tid totalt i projektet|9.5|
+||||Summa|8|
+||||Tid totalt i projektet|14.25|
