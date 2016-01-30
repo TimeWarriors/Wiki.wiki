@@ -28,8 +28,8 @@ Iteration 1, vecka 4
 |25/1|Grupparbete|Skrivit vision, risklista & kollat på kodexempel.|09:45 - 12:00|2.75|
 |26/1|Självständigt arbete|Läst på om NodeJS|10:15 - 15:00|4.75|
 |29/1|Kundmöte|Gick igenom visionen med kunden samt diskuterade olika krav som har dykt upp sedan senaste mötet|09:15 - 10:00|0.75|
-|29/1|Kundmöte/Självständigtarbete|Skrev en rapport på kundmötet & la upp det på Github|10:00 - 12:00|2|
-|29/1|Grupparbete/Självständigtarbete|Installerade/satte upp utvecklingsmiljö, samt småtester mot Blink(1)|12:00 - 15:30|3.5|
+|29/1|Kundmöte/Självständigt arbete|Skrev en rapport på kundmötet & la upp det på Github|10:00 - 12:00|2|
+|29/1|Grupparbete/Självständigt arbete|Installerade/satte upp utvecklingsmiljö, samt småtester mot Blink(1)|12:00 - 15:30|3.5|
 |30/1|Grupparbete|Prototype & tester på Blink(1)|12:30 - 15:30|3|	
 |…|…|…|…|…|
 ||||Summa|17.25|
