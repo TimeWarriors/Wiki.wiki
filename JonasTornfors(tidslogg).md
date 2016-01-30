@@ -29,6 +29,7 @@
 #Iteration 1
 
 ###2016-01-25
+
 **9:15-9:45**
 *handledarmöte
 
@@ -46,11 +47,14 @@
 
 ***
 ###2016-01-27
+
 **11:07-11:37**
 *Påbörjat kravspecifikationen med Anton och Lucas och diskuterat vad som kommer att krävas
 
 ***
+
 ###2016-01-29
+
 * inga lampor än
 
 **12:15-12:45
@@ -64,6 +68,7 @@
 
 ***
 ###2016-01-30
+
 **12:15-15:30
 * Kodat mot blink(1) lampan
 * läst igenom dokumentationen om blink(1)
