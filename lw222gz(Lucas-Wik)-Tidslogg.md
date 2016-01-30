@@ -9,7 +9,7 @@
 ||26/1 - Pluggade lite node.|Klar|1h (16:00-17:00)|
 ||27/1 - Började skriva lite på kravspecifikation med Anton och Jonas|Påbörjad|½h (11:00-11:30)|
 ||29/1 - Johan har blivit kry nu så våra kund ansvariga hade ett möte med honom i morse, vi har kunnat på börja lite eftersom vi har fått lite nya uppgifter. En av dem är att vi ska kunna göra så att HUE lamporna ska kunna blinka rött när det är problem med livestreamen, för detta kommer vi behöva använda adobe connecet API:et så har spenderat hela dagen att läsa om det samt att försöka hitta något vi skulle kunna använda att läsa av streamens status. Inte hittat något väldigt användabart ännu men jag har skickat ett mail till deras kund service för utveckling och hoppas att de kan tipsa om något smidigt sätt att kunna komma åt streamens status.|Påbörjad|3h(12:05-15:05)|
-|||30/1 - Satte igång min arbetsmiljö samt så har det varit fortsatt forskning om adobe connect men inte mycket nytt har man lyckats komma fram till, vi har några frågor som kommer tas upp på kundmötet där vi förhoppnignsvis kan få reda på vad sco-id är och om vi har tillgång till det.|Påbörjad|3h(12:00 - 15:00)|
+||30/1 - Satte igång min arbetsmiljö samt så har det varit fortsatt forskning om adobe connect men inte mycket nytt har man lyckats komma fram till, vi har några frågor som kommer tas upp på kundmötet där vi förhoppnignsvis kan få reda på vad sco-id är och om vi har tillgång till det.|Påbörjad|3h(12:00 - 15:00)|
 |||Summa|?|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
