@@ -46,19 +46,19 @@ handledarmöte
 
 ***
 ###2016-01-27
-
 **11:07-11:37**
 *Påbörjat kravspecifikationen med Anton och Lucas och diskuterat vad som kommer att krävas
 
 ***
-
 ###2016-01-29
-
 * inga lampor än
+
 **12:15-12:45
 * Gruppmöte om vad man kom fram till under kundmötet
+
 **12:45-15:30
 * Försökt få igång blinken på skolans dator. Använde mig av en virtuell maskin som jag fått till en tidigare kurs och fick igång lampan ett tag men den kopplades ifrån hela tiden och gjorde det omöjligt att testa mot.
+
 **16:30-18:15
 * Lånat en dator av min far som jag kan installera allt jag behöver på. Kommer köra på den datorn och har helt givit upp på skolans datorer. Installerat alla program och moduler som för tillfället behövs för projektet.
 
