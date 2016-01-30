@@ -23,7 +23,7 @@ testas.
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – Lyser|Lampan ska kunna lysa i olika färger|Ej påbörjat|
+|1 – Lyser|Lampan ska kunna lysa i olika färger|Påbörjat 30/1|
 |2 – Bokningar/Föreläsningar|Lampan styrs utifrån bokningar och föreläsningar|Ej påbörjat|
 |2 - Live stream|Lampan styrs även utav störningar i live stream|Ej påbörjat|
 |3 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
