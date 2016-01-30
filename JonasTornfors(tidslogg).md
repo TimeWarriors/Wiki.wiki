@@ -26,7 +26,7 @@
 **21:30-22:00**
 * Läst projektrapporter
 
-#Iteration 1
+#Iteration 1 (10h 15m sammanlagt: 16h 30m) 
 
 ###2016-01-25
 
