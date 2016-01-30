@@ -4,7 +4,7 @@
 |2 – Möte|Handledarmöte|---|1||
 |3 - Lighthandler|Vi ska börja med och avsluta arbetet med lighthandler|---|7||
 |4 – TimeEdit|Slutföra arbetet med TimeEdit|---|3|---|
-|5 - Inception Presentation|Vi ska göra våran presentaion och hålla i den|---|2|---|
+|5 - Inception Presentation|Vi ska göra våran presentation och hålla i den|---|2|---|
 |…|…|…|…|…|
 |||Summa|13.75h|---|
 |||Tid totalt i projektet||?|
