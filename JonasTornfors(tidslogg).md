@@ -62,19 +62,19 @@
 
 * inga lampor än
 
-**12:15-12:45
+**12:15-12:45**
 * Gruppmöte om vad man kom fram till under kundmötet
 
-**12:45-15:30
+**12:45-15:30**
 * Försökt få igång blinken på skolans dator. Använde mig av en virtuell maskin som jag fått till en tidigare kurs och fick igång lampan ett tag men den kopplades ifrån hela tiden och gjorde det omöjligt att testa mot.
 
-**16:30-18:15
+**16:30-18:15**
 * Lånat en dator av min far som jag kan installera allt jag behöver på. Kommer köra på den datorn och har helt givit upp på skolans datorer. Installerat alla program och moduler som för tillfället behövs för projektet.
 
 ***
 ###2016-01-30
 
-**12:15-15:30
+**12:15-15:30**
 * Kodat mot blink(1) lampan
 * läst igenom dokumentationen om blink(1)
 * Hjälpt andra installera programmen och modulerna som behövs för att jobba mot blink(1)
