@@ -53,8 +53,7 @@
 ###2016-01-27
 
 **11:07-11:37**
-
-*Påbörjat kravspecifikationen med Anton och Lucas och diskuterat vad som kommer att krävas
+* Påbörjat kravspecifikationen med Anton och Lucas och diskuterat vad som kommer att krävas
 
 ***
 
