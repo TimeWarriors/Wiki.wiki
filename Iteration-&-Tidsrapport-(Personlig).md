@@ -6,6 +6,6 @@
 
 [Lucas Wik](https://github.com/TimeWarriors/Wiki/wiki/lw222gz(Lucas-Wik)-Tidslogg)
 
-Jonas Tornfors
+[Jonas Tornfors](https://github.com/TimeWarriors/Wiki/wiki/JonasTornfors(tidslogg))
 
 [Richard Söderman](https://github.com/TimeWarriors/Wiki/wiki/Tidslogg-f%C3%B6r-Richard-S%C3%B6derman)
