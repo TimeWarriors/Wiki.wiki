@@ -32,7 +32,7 @@
 
 **9:15-9:45**
 
-*handledarmöte
+* handledarmöte
 
 **9:45-11:00**
 
