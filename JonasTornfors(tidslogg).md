@@ -31,17 +31,21 @@
 ###2016-01-25
 
 **9:15-9:45**
+
 *handledarmöte
 
 **9:45-11:00**
+
 * Delat upp våra tidsloggar på wikin
 * Visionen gjord och redo för att visa kunden
 
 **11:00-12:00**
+
 * Richard gick igenom en idé och exempelkod om hur vi skulle kunna göra.
 * Utökat risklistan
 
 **15:15-16:45**
+
 * Kollat på Johns föreläsningar om node.
 * Utifrån Johns föreläsningar testat på promises istället för att nästla callback funktioner.
 
@@ -49,6 +53,7 @@
 ###2016-01-27
 
 **11:07-11:37**
+
 *Påbörjat kravspecifikationen med Anton och Lucas och diskuterat vad som kommer att krävas
 
 ***
