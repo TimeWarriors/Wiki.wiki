@@ -45,7 +45,7 @@ handledarmöte
 * Utifrån Johns föreläsningar testat på promises istället för att nästla callback funktioner.
 
 ***
-###2016-01-26
+###2016-01-27
 **11:07-11:37**
 *Påbörjat kravspecifikationen med Anton och Lucas och diskuterat vad som kommer att krävas
 
