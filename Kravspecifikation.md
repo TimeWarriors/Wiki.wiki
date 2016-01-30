@@ -9,12 +9,24 @@ Som sagt tidigare så är att kunna hämta ut tiden och kunna ändra ljusen på 
 viktigt för att utan de 2 delarna så kan vi inte redigt göra så mycket som väl kan 
 testas.
 
+**Blink(1) mk2**
+
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – Färg på lampa|Man ska kunna ändra färg på olika lampor|Ej påbörjat|
-|2 – Puls|Lampan ska kunna pulsera i ljusstyrka|Ej påbörjat|
-|2 - Av/På|Lampan ska går att stänga av och sättas på|Ej påbörjat|
-|3 – ID på lampa|Man ska kunna hämta ID på lampor|Ej påbörjat|
-|4 – ||---||---|
+|1 – Lyser|Lampan ska kunna lysa i olika färger|Klart|
+|2 – Hantering|Lampan styrs utifrån Slacks position hantering|Ej påbörjat|
+|2 - Avstängning|Lampan stängs av om personen inte är närvarande och klockan är efter en viss tid|Ej påbörjat|
+|3 – Start|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
+|4 - ID|Lampan ska ha ett ID|Ej påbörjat|
 
+**Philips hue**
+
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 – Lyser|Lampan ska kunna lysa i olika färger|Ej påbörjat|
+|2 – Bokningar/Föreläsningar|Lampan styrs utifrån bokningar och föreläsningar|Ej påbörjat|
+|2 - Live stream|Lampan styrs även utav störningar i live stream|Ej påbörjat|
+|3 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
+|4 – Passivt läge/Avstängning|Lampan lyser grönt om klockan inte är efter en viss tid och salen är ledig|Ej påbörjat|
+|5 - ID|Lampan ska ha ett ID|Ej påbörjat|
 	
