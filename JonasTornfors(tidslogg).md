@@ -30,7 +30,7 @@
 
 ###2016-01-25
 **9:15-9:45**
-handledarmöte
+*handledarmöte
 
 **9:45-11:00**
 * Delat upp våra tidsloggar på wikin
