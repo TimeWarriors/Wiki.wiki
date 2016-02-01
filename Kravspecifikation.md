@@ -33,6 +33,7 @@ testas.
 **Adobe Connect**
 
 Beroende utav riskerna : 10
+
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
 |1 – Status av skärmdelning|Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|(forskning)Påbörjat|
