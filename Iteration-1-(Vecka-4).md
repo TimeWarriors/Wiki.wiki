@@ -20,7 +20,8 @@ testas.
 |||Summa|43.75h|71.75|
 |||Tid totalt i projektet||?|
 	
-##NOTE: Eftersom Johan blev sjuk och planen knappt gick efter planering så tar jag på mig detta fel som projekt ledare. Skulle har bättre planerat och varit redo på det som hände. / Lucas Wik
+##NOTE: 
+Eftersom Johan blev sjuk och planen knappt gick efter planering så tar jag på mig detta fel som projekt ledare. Skulle har bättre planerat och varit redo på det som hände. / Lucas Wik
 
 ###Oförväntade händelser:
 
