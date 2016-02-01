@@ -11,6 +11,8 @@
 
 [Kravspecifikation](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation)
 
+[Samlad tidslogg](https://github.com/TimeWarriors/Wiki/wiki/Samlad-tidslogg)
+
 
 
 #GIT GUIDE.
