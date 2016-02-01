@@ -9,5 +9,5 @@
 |TimeEdit: 1.A ELLER 1.B|_Detta kravet kommerspeciferas efter kundmöte._|---|3|---|
 |Adobe Connect: 1 - Status av skärmdelning|Fortsätta forskningen om Adobe connect API och få en idé om hur man ska kunna läsa störningar i en live stream eller om det ens går.|Påbörjad|10|---|
 |…|…|…|…|…|
-|||Summa|13.75h|---|
+|||Summa|23.75h|---|
 |||Tid totalt i projektet||?|
