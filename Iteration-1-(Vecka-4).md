@@ -18,7 +18,7 @@ testas.
 |Philips hue: 1 - Lyser|Sub-grupp 2, Lucas, Anton, Mathias och Jonas: Få igång och skaffa förståelse för Philips Hue API samt börja med att kunna byta färg på den givna lampan med hjälp av Node. Detta är väldigt viktigt att få igång så snart som möjligt för om vi inte är säkra på att vi kan byta färger på lampan så kan vi inte redigt testa något annat med säkerhet. Därefter hur det går för sub-grupp 1 så kan någon/ några / alla gå över till deras grupp annars så kan det påbörjas med att börja små koda för huvud delen.|---|20|---|
 |…|…|…|…|…|
 |||Summa|43.75h|71.75|
-|||Tid totalt i projektet||?|
+|||Tid totalt i projektet||109.5|
 	
 ##NOTE: 
 Eftersom Johan blev sjuk och planen knappt gick efter planering så tar jag på mig detta fel som projekt ledare. Jag skulle gjort en bättre iterations plan och varit redo på det som hände. Under veckan så arbetade vi istället med kraven:
