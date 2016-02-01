@@ -32,7 +32,7 @@ testas.
 
 **Adobe Connect**
 
-Beroende utav riskerna(ID): 10
+<u>Beroende utav riskerna(ID): 10</u>
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
