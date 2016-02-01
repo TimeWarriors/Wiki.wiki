@@ -1,11 +1,11 @@
 ##Philips Hue
 ###Use case 1
 * En person går förbi ett rum och kollar på en lampa för att se om det är ledigt eller ej
-**Lampan fungerar ej och personen kan inte se om rummet är ledigt eller ej -> fail
+ *Lampan fungerar ej och personen kan inte se om rummet är ledigt eller ej -> fail
 ###Use case 2
 * En lärare håller en föreläsning som ska sändas på nätet och ser via lampan om streamen är ok.
-** Lampan fungerar ej och läraren vet ej om allt är som det ska -> fail
-** Lampan informerar inte korrekt. Läraren förlitar sig för mycket på lampan och tror att allt är som det ska -> fail
+ * Lampan fungerar ej och läraren vet ej om allt är som det ska -> fail
+ * Lampan informerar inte korrekt. Läraren förlitar sig för mycket på lampan och tror att allt är som det ska -> fail
 
 ##Blink(1) mk2
 ###Use case 1
