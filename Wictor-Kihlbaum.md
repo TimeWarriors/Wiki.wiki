@@ -33,5 +33,7 @@
 | --- | --- | --- | --- |
 | 1/2 | Gruppmöte med handledare. Feedback på gruppens samtliga dokumentation togs upp. Risklista och projektplan var i behov av uppdatering. Baskrav samt risker skall ges ID:n. | 09:15-09:45 | 30 Min |
 | 1/2 | Redigering av layout i individuell tidslog. | 10:00-10:15 | 15 Min |
+| 1/2 | Instudering av Blink(1)-dokumentation. | 10:30-11:15 | 45 Min |
+| 1/2 | Jag har uppdaterat gruppens risklista och dess layout. Ytterligare information rörande varje enskild risk har tillförts. | 11:30-14:30 | 3 Tim |
 
 **Total spenderad tid: X**
