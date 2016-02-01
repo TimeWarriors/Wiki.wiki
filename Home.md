@@ -9,6 +9,8 @@
 
 [Iteration & Tidsrapport (Personlig)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport-(Personlig))
 
+[Kravspecifikation](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation)
+
 
 
 #GIT GUIDE.
