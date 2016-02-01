@@ -2,9 +2,12 @@
 
 
 | Vecka | Arbete | Status | Spenderad tid |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
 
 
 <h2>Vecka 0</h2>
