@@ -1,13 +1,6 @@
-Vi har delat upp oss i 2 arbetsgrupper nu i början för att ta hand om 2 viktiga fronter            som MÅSTE fixas innan vi väl kan sätta igång med den saftiga biten.
+* Krav som är noterade med ".A", ".B" etc. är krav där endast en utav av dem behövs uppfyllas för att kunna få önskad funktionalitetet. De prioriteras i bokstavsordning beroende på hur effektiv lösningen är.
 
-Eftersom vi har lite frågor om hur det var tänkt med blink(1) lampan så sätter vi den 
-delen på vänt listan eftersom vi anser att Philips lampan har större och viktigare 
-funktionalitet i projektet.
-Dessa frågor om blink(1) lampan ska tas upp under veckans kundmöte.
-
-Som sagt tidigare så är att kunna hämta ut tiden och kunna ändra ljusen på lamporna 
-viktigt för att utan de 2 delarna så kan vi inte redigt göra så mycket som väl kan 
-testas.
+* ALLA krav är beroende utav riskerna (ID): 2, 3, 4, 5, 6, 7
 
 **Blink(1) mk2**
 
