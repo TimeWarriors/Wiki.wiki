@@ -1,7 +1,7 @@
 #Iteration 0 (6h 15m)
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
-||2016-01-19|Fick grupperna, kontaktuppgifterna och haft diskussion i gruppen om roller och vad vi tror ska göras. |9:15-11:15|
+||16-01-19|Fick grupperna, kontaktuppgifterna och haft diskussion i gruppen om roller och vad vi tror ska göras. |9:15-11:15|
 ||2016-01-20|Första möte med Johan om vad det är han vill ha gjort och diskussioner om andra eventuella ideér.|8:15-9:00|
 ||2016-01-20|Möte med gruppen. Diskussion om hur vi ska lägga upp det och slutgiltigt vilka roller vi ska ha nu i början. Diskuterade även om eventuella problem och risker och vad vi tror kommer bli svårast. Samt kollat lite på philips hues API dokumentation|9:00-11:00|
 ||2016-01-21|Risklista påbörjad, projektplan påbörjad, läste igenom nästa veckas iterationsplan som Lucas skrev och haft diskussion om planerna inför nästa vecka med gruppen.|13:00-14:34|
