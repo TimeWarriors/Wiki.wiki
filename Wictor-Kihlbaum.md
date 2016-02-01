@@ -9,7 +9,7 @@
 | 20/1 | Gruppmöte med diskussion kring uppläggning av arbete samt rollfördelning. Eventuella risker och problem vilka kan tänkas uppstå under projektets process diskuterades även. | 09:00-11:00 | 2 Tim |
 | 21/1 | En projektplan har sammanfattats. En risklista med diverse punkter har påbörjats. Utöver detta har även en allmän diskussion kring nästkommande veckas planer hållits. | 13:00-14:30 | 1 Tim 30 Min |
 
-**Total spenderad tid: 5 Timmar.
+**Total spenderad tid: 5 Timmar.**
 
 
 <h2>Vecka 4</h2>
@@ -20,10 +20,6 @@
 | 25/1 | Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade även en individuell tidslog för projektet. | 10:00-12:00 | 2 Tim |
 | 26/1 | Rapportläsning för tidigare gruppers projektarbeten. | 19:00-20:00 | 1 Tim |
 | 26/1 | Självstudier rörande Node JS. | 20:00-21:15 | 1 Tim 15 Min |
-
-
-
-
-<h3>27/1-16</h3>
-* **Tid**: 17:45-19:30
-* **Moment**: Självstudier rörande Node JS.
+| 27/1 | Självstudier rörande Node JS. | 17:45-19:30 | 1 Tim 45 Min |
+| 29/1 |  |  |  |
+| 30/1 |  |  |  |
