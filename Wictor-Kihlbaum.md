@@ -25,3 +25,11 @@
 | 30/1 | Instudering av Adobe Connect och deras tillhörande API. | 13:15-15:15 | 2 Tim |
 
 **Total spenderad tid: 11 Timmar.**
+
+
+<h2>Vecka 5</h2>
+| Datum | Arbete | Klockslag | Spenderad tid |
+| --- | --- | --- | --- |
+| 1/2 | Gruppmöte med handledare. | 09:15-09:45 | 30 Min |
+
+**Total spenderad tid: X**
