@@ -1,11 +1,13 @@
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
-|1 – Kontakt|Kundmöte - https://docs.google.com/a/student.lnu.se/document/d/14Ev2cyXp1A_e_28PiR-UR5sBLa-jI1m__zwjKUGFiPQ/edit?usp=sharing |Kundmöte 3|0.75|0|
-|2 – Möte|Handledarmöte|---|1||
-|3 - Lighthandler|Vi ska börja med och avsluta arbetet med lighthandler|---|7||
+|Kontakt|Kundmöte - https://docs.google.com/a/student.lnu.se/document/d/14Ev2cyXp1A_e_28PiR-UR5sBLa-jI1m__zwjKUGFiPQ/edit?usp=sharing |Kundmöte 3|0.75|0|
+|Möte|Handledarmöte|---|1||
+|Inception Presentation|Vi ska göra våran presentation och hålla i den|---|2|---|
+|Philips hue: 1 - Lyser|Få hue lampan att lysa i olika färger för att testa kontroll|---|1||
+|Philips hue: 2 - Bokningar/Föreläsningar|Funktion som kan byta färg på lampan beroende på ett bestämt parameter värde.|--|5||
+|Philips hue: 5 - Passivt läge/ Avstängning|_Detta kravet kommerspeciferas efter kundmöte._|---|1||
 |4 – TimeEdit|Slutföra arbetet med TimeEdit|---|3|---|
-|5 - Inception Presentation|Vi ska göra våran presentation och hålla i den|---|2|---|
-|6 - Live stream|Fortsätta forskningen om Adobe connect API och få en idé om hur man ska kunna läsa störningar i en live stream|Påbörjad|10|---|
+|Adobe Connect: 1 - Status av skärmdelning|Fortsätta forskningen om Adobe connect API och få en idé om hur man ska kunna läsa störningar i en live stream eller om det ens går.|Påbörjad|10|---|
 |…|…|…|…|…|
 |||Summa|13.75h|---|
 |||Tid totalt i projektet||?|
