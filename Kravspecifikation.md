@@ -50,5 +50,6 @@ testas.
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – Kravnamn|Kravbeskrivning|Status|
+|1.A – TimeEdit API|Använda TimeEdit API för att kunna hämta ut schema tider.|---|
+|1.B - TimeEdit Skrapa|Bygga en webbskrapa i fall vi inte kan använda TimeEdit's API|---|
 	
