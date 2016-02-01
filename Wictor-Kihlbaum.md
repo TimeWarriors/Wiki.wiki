@@ -21,5 +21,5 @@
 | 26/1 | Rapportläsning för tidigare gruppers projektarbeten. | 19:00-20:00 | 1 Tim |
 | 26/1 | Självstudier rörande Node JS. | 20:00-21:15 | 1 Tim 15 Min |
 | 27/1 | Självstudier rörande Node JS. | 17:45-19:30 | 1 Tim 45 Min |
-| 29/1 |  |  |  |
-| 30/1 |  |  |  |
+| 29/1 | Instudering av Adobe Connect och deras tillhörande API. | 12:00-14:30 | 2 Tim 30 Min |
+| 30/1 | Instudering av Adobe Connect och deras tillhörande API. | 13:15-15:15 | 2 Tim |
