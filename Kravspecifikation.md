@@ -11,6 +11,8 @@ testas.
 
 **Blink(1) mk2**
 
+<u>Beroende utav riskerna (ID): 9, 11</u>
+
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
 |1 – Lyser|Lampan ska kunna lysa i olika färger|Klart|
