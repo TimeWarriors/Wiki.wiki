@@ -6,7 +6,7 @@
 |Philips hue: 1 - Lyser|Få hue lampan att lysa i olika färger för att testa kontroll|---|1||
 |Philips hue: 2 - Bokningar/Föreläsningar|Funktion som kan byta färg på lampan beroende på ett bestämt parameter värde.|--|5||
 |Philips hue: 5 - Passivt läge/ Avstängning|_Detta kravet kommerspeciferas efter kundmöte._|---|1||
-|4 – TimeEdit|Slutföra arbetet med TimeEdit|---|3|---|
+|TimeEdit: 1.A ELLER 1.B|_Detta kravet kommerspeciferas efter kundmöte._|---|3|---|
 |Adobe Connect: 1 - Status av skärmdelning|Fortsätta forskningen om Adobe connect API och få en idé om hur man ska kunna läsa störningar i en live stream eller om det ens går.|Påbörjad|10|---|
 |…|…|…|…|…|
 |||Summa|13.75h|---|
