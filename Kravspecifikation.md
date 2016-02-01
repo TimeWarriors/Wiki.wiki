@@ -23,6 +23,8 @@ testas.
 
 **Philips hue**
 
+<u>Beroende utav riskerna (ID): 1, 8</u>
+
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
 |1 – Lyser|Lampan ska kunna lysa i olika färger|Ej påbörjat|
