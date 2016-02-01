@@ -8,6 +8,8 @@
 
 [Kravspecifikation](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation)
 
+[UseCases](https://github.com/TimeWarriors/Wiki/wiki/Use-Cases)
+
 [Iteration & Tidsrapport](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport)
 
 [Iteration & Tidsrapport (Personlig)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport-(Personlig))
