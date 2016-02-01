@@ -23,7 +23,7 @@
 | 27/1 | Självstudier rörande Node JS. | 17:45-19:30 | 1 Tim 45 Min |
 | 29/1 | Instudering av Adobe Connect och deras tillhörande API. | 12:00-14:30 | 2 Tim 30 Min |
 | 30/1 | Instudering av Adobe Connect och deras tillhörande API. | 13:15-14:00 | 45 Min |
-| 30/1 | Installation av Blink(1) Node JS biblioteket. Testning av Blink(1) grundfunktionalitet i Node JS. | 14:00-15:15 | 1 Tim 15 Min |
+| 30/1 | Installation av Blink(1) Node JS biblioteket. Instudering av dokumentation. Testning av Blink(1) grundfunktionalitet i Node JS. | 14:00-15:15 | 1 Tim 15 Min |
 
 **Total spenderad tid: 11 Timmar.**
 
@@ -31,7 +31,7 @@
 <h2>Vecka 5</h2>
 | Datum | Arbete | Klockslag | Spenderad tid |
 | --- | --- | --- | --- |
-| 1/2 | Gruppmöte med handledare. | 09:15-09:45 | 30 Min |
+| 1/2 | Gruppmöte med handledare. Feedback på gruppens samtliga dokumentation togs upp. Risklista och projektplan var i behov av uppdatering. Baskrav samt risker skall ges ID:n. | 09:15-09:45 | 30 Min |
 | 1/2 | Redigering av layout i individuell tidslog. | 10:00-10:15 | 15 Min |
 
 **Total spenderad tid: X**
