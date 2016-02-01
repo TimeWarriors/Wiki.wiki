@@ -15,9 +15,9 @@ testas.
 |----|-------|------|----------:|----------:|
 |1 – Lyser|Lampan ska kunna lysa i olika färger|Klart|
 |2 – Hantering|Lampan styrs utifrån Slacks position hantering|Ej påbörjat|
-|2 - Avstängning|Lampan stängs av om personen inte är närvarande och klockan är efter en viss tid|Ej påbörjat|
-|3 – Start|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
-|4 - ID|Lampan ska ha ett ID|Ej påbörjat|
+|3 - Avstängning|Lampan stängs av om personen inte är närvarande och klockan är efter en viss tid|Ej påbörjat|
+|4 – Start|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
+|5 - ID|Lampan ska ha ett ID|Ej påbörjat|
 
 **Philips hue**
 
@@ -25,8 +25,8 @@ testas.
 |----|-------|------|----------:|----------:|
 |1 – Lyser|Lampan ska kunna lysa i olika färger|Påbörjat 30/1|
 |2 – Bokningar/Föreläsningar|Lampan styrs utifrån bokningar och föreläsningar|Ej påbörjat|
-|2 - Live stream|Lampan styrs även utav störningar i live stream|Ej påbörjat|
-|3 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
-|4 – Passivt läge/Avstängning|Lampan lyser grönt om klockan inte är efter en viss tid och salen är ledig|Ej påbörjat|
-|5 - ID|Lampan ska ha ett ID|Ej påbörjat|
+|3 - Live stream|Lampan styrs även utav störningar i live stream|Ej påbörjat|
+|4 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
+|5 – Passivt läge/Avstängning|Lampan lyser grönt om klockan inte är efter en viss tid och salen är ledig|Ej påbörjat|
+|6 - ID|Lampan ska ha ett ID|Ej påbörjat|
 	
