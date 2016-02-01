@@ -32,6 +32,6 @@
 | Datum | Arbete | Klockslag | Spenderad tid |
 | --- | --- | --- | --- |
 | 1/2 | Gruppmöte med handledare. | 09:15-09:45 | 30 Min |
-| 1/2 | Layout-redigering av individuell tidslog. | 10:00-10:15 | 15 Min |
+| 1/2 | Redigering av layout i individuell tidslog. | 10:00-10:15 | 15 Min |
 
 **Total spenderad tid: X**
