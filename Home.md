@@ -6,11 +6,11 @@
 
 [Risklista](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit)
 
+[Kravspecifikation](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation)
+
 [Iteration & Tidsrapport](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport)
 
 [Iteration & Tidsrapport (Personlig)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport-(Personlig))
-
-[Kravspecifikation](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation)
 
 [Samlad tidslogg](https://github.com/TimeWarriors/Wiki/wiki/Samlad-tidslogg)
 
