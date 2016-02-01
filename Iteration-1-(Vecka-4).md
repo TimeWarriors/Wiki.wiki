@@ -27,7 +27,7 @@ Webbskrapa
 Adobe Connect: 1 - Status av skärmdelning
 Fortsatt dokumentation
 
-Denna misslyckade iterations planen tar jag ansvar för. / Lucas Wik
+Denna misslyckade iterations planen tar jag ansvar för. / Lucas Wik, 01/2 - 16
 
 ###Oförväntade händelser:
 
