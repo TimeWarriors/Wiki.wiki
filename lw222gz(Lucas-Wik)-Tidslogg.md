@@ -12,6 +12,6 @@
 ||30/1 - Satte igång min arbetsmiljö samt så har det varit fortsatt forskning om adobe connect men inte mycket nytt har man lyckats komma fram till, vi har några frågor som kommer tas upp på kundmötet där vi förhoppnignsvis kan få reda på vad sco-id är och om vi har tillgång till det.|Påbörjad|3h(12:00 - 15:00)|
 |||Summa|10h 15min|
 |…|…|…|…|
-|Vecka 5(Iteration 2)|1/2 - Strukturerat om våran kravspecifikation samt lagt till riskerna de är bundna till. Har fortsatt att kolla runt lite om adobe connect men tar och väntar med det mer till imorgon efter kundmötet. Har också strukturerat om våran iterations plan så att den är mer specefik om vad vi ska göra samt i tur så kan man se riskerna de är länkade till.|---|4h (9:15-13:15)|
+|Vecka 5(Iteration 2)|1/2 - Vart på handledar möte, strukturerat om våran kravspecifikation samt lagt till riskerna de är bundna till. Har fortsatt att kolla runt lite om adobe connect men tar och väntar med det mer till imorgon efter kundmötet. Har också strukturerat om våran iterations plan så att den är mer specifik om vad vi ska göra samt i tur så kan man se riskerna de är länkade till.|---|4h (9:15-13:15)|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
