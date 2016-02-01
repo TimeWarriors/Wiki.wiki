@@ -20,9 +20,9 @@
 ||25/1|Kollat på johns föreläsningar om node samt utifrån dessa testat på att använda promises istället för att nästla callback funktioner|15:15-16:45|
 ||27/1|Påbörjat kravspecifikationen med Anton och Lucas|11:07-11:37|
 ||29/1|Möte med gruppen ang. vad man kom fram till under kundmötet|12:15-12:45|
-||29/1|Försökt få igång blinken på skolans dator. Använde mig av en virtuell maskin som jag fått till en tidigare kurs och fick igång lampan ett tag men den kopplades ifrån hela tiden och gjorde det omöjligt att testa mot.|12:45-15:30|
+|Blink(1) mk2 - 1|29/1|Försökt få igång blinken på skolans dator. Använde mig av en virtuell maskin som jag fått till en tidigare kurs och fick igång lampan ett tag men den kopplades ifrån hela tiden och gjorde det omöjligt att testa mot.|12:45-15:30|
 ||29/1|Lånat en dator av min far som jag kan installera allt jag behöver på. Kommer köra på den datorn och har helt givit upp på skolans datorer. Installerat alla program och moduler som för tillfället behövs för projektet.|16:30-18:15|
-||30/1|Kodat mot blink(1) lampan. Läst igenom dokumentation kring blink(1). Hjälpt andra installera de program och moduler som krävs för att jobba mot blink(1)|12:15-15:30|
+|Blink(1) mk2 - 1|30/1|Kodat mot blink(1) lampan. Läst igenom dokumentation kring blink(1). Hjälpt andra installera de program och moduler som krävs för att jobba mot blink(1)|12:15-15:30|
 ||…|…|…|
 |||Summa|12h 45m|
 |||Tid totalt i projektet|19h|
