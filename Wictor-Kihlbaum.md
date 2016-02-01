@@ -1,5 +1,12 @@
 <h1>Individuell Tidslog</h1>
 
+
+| Vecka | Arbete | Status | Spenderad tid |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 <h2>Vecka 0</h2>
 
 <h3>19/1-16</h3>
