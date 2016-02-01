@@ -29,4 +29,12 @@ testas.
 |4 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
 |5 – Passivt läge/Avstängning|Lampan lyser grönt om klockan inte är efter en viss tid och salen är ledig|Ej påbörjat|
 |6 - ID|Lampan ska ha ett ID|Ej påbörjat|
+
+**Adobe Connect**
+
+Beroende utav riskerna : 10
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 – Status av skärmdelning|Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|(forskning)Påbörjat|
+|2 - Status av ljuddelning|Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|Ej påbörjat|
 	
