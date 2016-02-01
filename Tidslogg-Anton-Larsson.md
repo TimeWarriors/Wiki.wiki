@@ -31,3 +31,12 @@ Iteration 1, vecka 4
 |30/1|Kravspecifikation|Jag skrev klart kravspecifikation för Blink(1) mk2 och Philips hue lamporna|13:30 - 15:00|1.5|
 ||||Summa|10h|
 ||||Tid totalt i projektet|16 timmar och 15 min|
+
+Iteration 2, vecka 5
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|1/2|Handeledarmöte|Hade handledarmöte där vi fick feedback på vad vi gjort bra och vad vi gjort dåligt|9:15 - 9:45|0.5|
+|1/2|Arbete med projekt(settings)|Idag var första dagen jag kunde jobba på egen dator. Jag började med att sätta upp min        utvecklar miljö och jag valde att sitta i Atom. Sedan tog jag hem allt jag behövde som Node.js, Python, mm. När jag väl fått hem allt så fick jag tyvär inte blink(1) mk2 att fungera till min dator. Anledning kan vara att något blev felinstallerat eller så ville inte allt fungra med Windows. Istället började jag med att skissa upp skelettet till vår "main" repositorie jag fick även ner detta i mappar som jag pushat upp till TimeLamp vårt nya repositorie. Jag gjorde även en branch där jag började koda en mall till settings, jag la även till en JSON fil som kommer innehålla all information om lamporna exempelvis namn, id och rum.|10:00 - 15:00|5|
+||||Summa|5.5h|
+||||Tid totalt i projektet|21 timmar och 45 min|
