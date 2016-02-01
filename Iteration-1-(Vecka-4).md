@@ -25,7 +25,7 @@ Eftersom Johan blev sjuk och planen knappt gick efter planering så tar jag på 
 
 Blink(1) mk2: 1 - Lyser.
 
-TimeEdit: 1.B TimeEdit skrapa.
+TimeEdit: 1.B - TimeEdit skrapa.
 
 Adobe Connect: 1 - Status av skärmdelning
 
