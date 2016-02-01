@@ -24,4 +24,4 @@
 | 29/1 | Instudering av Adobe Connect och deras tillhörande API. | 12:00-14:30 | 2 Tim 30 Min |
 | 30/1 | Instudering av Adobe Connect och deras tillhörande API. | 13:15-15:15 | 2 Tim |
 
-**Total spenderad tid: X**
+**Total spenderad tid: 11 Timmar.**
