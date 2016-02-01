@@ -2,6 +2,7 @@
 ###Use case 1
 * En person går förbi ett rum och kollar på en lampa för att se om det är ledigt eller ej
  * Lampan fungerar ej och personen kan inte se om rummet är ledigt eller ej -> fail
+ * API:t mot schemat får fel information eller så är schemat inte uppdaterat och lampan kan då visa fel status på rummet -> fail
 
 ###Use case 2
 * En lärare håller en föreläsning som ska sändas på nätet och ser via lampan om streamen är ok.
@@ -13,6 +14,3 @@
 * En elev vill prata med en lärare och kollar därför på tavlan där lamporna lyser beroende på om lärarna är tillgängliga eller ej.
  * Lampan fungerar inte och eleven vet inte om läraren är tillgänglig eller ej -> fail
  * Läraren informerar inte systemet att dem är i/lämnat skolan och lampan visar då fel status -> fail
-
-###Use case 2
-
