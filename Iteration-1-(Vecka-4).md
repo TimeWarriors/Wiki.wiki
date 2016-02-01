@@ -21,7 +21,13 @@ testas.
 |||Tid totalt i projektet||?|
 	
 ##NOTE: 
-Eftersom Johan blev sjuk och planen knappt gick efter planering så tar jag på mig detta fel som projekt ledare. Skulle har bättre planerat och varit redo på det som hände. / Lucas Wik
+Eftersom Johan blev sjuk och planen knappt gick efter planering så tar jag på mig detta fel som projekt ledare. Jag skulle gjort en bättre iterations plan och varit redo på det som hände. Under veckan så arbetade vi istället med kraven:
+Blink(1) mk2: 1 - Lyser.
+Webbskrapa
+Adobe Connect: 1 - Status av skärmdelning
+Fortsatt dokumentation
+
+Denna misslyckade iterations planen tar jag ansvar för. / Lucas Wik
 
 ###Oförväntade händelser:
 
