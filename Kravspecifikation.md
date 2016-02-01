@@ -42,4 +42,13 @@ testas.
 |----|-------|------|----------:|----------:|
 |1 – Status av skärmdelning|Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|(forskning)Påbörjat|
 |2 - Status av ljuddelning|Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|Ej påbörjat|
+
+
+**Time Edit**
+
+<u>Beroende utav riskerna (ID): 1<u/>
+
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 – Kravnamn|Kravbeskrivning|Status|
 	
