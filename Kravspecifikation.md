@@ -68,6 +68,6 @@
 |2.C – class Node Schedule|1, 2| Man ska kunna "emitta" ett visst värde vid en viss tid | klart |
 |2.D – class Node Schedule|1, 2| Man ska kunna "emitta" ett visst värde vid en viss tid repeterat | klart |
 |3 – class Event emitter|1, 2| Man ska kunna få event emitter objectet | klart|
-|4 – class Module Loader|7| Man ska kunna köra egna moduler |---|
+|4 – class Module Loader|7| Man ska kunna köra egna moduler |påbörjat|
 
 	
