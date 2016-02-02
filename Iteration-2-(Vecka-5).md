@@ -1,6 +1,6 @@
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
-|Kontakt|Kundmöte - https://docs.google.com/a/student.lnu.se/document/d/14Ev2cyXp1A_e_28PiR-UR5sBLa-jI1m__zwjKUGFiPQ/edit?usp=sharing |Kundmöte 3|0.75|0|
+|Kontakt|Kundmöte - https://docs.google.com/a/student.lnu.se/document/d/14Ev2cyXp1A_e_28PiR-UR5sBLa-jI1m__zwjKUGFiPQ/edit?usp=sharing |[Kundmöte 3](https://docs.google.com/document/d/1e7p84TZJd1Mr14WK6sDmVFNusdAmTJZFogNZBeZsk60/edit?usp=sharing)|0.75|0|
 |Möte|Handledarmöte|---|1||
 |Inception Presentation|Vi ska göra våran presentation och hålla i den|---|2|---|
 |Philips hue: 1 - Lyser|Få hue lampan att lysa i olika färger för att testa kontroll|---|1||
