@@ -8,7 +8,7 @@
 |Philips hue: 5 - Passivt läge/ Avstängning|Vid tidslaget X så ska nightmode initeras då lampan ska lysa i en mjukare färg.|---|1||
 |TimeEdit: 1.B|Avsluta webbsrapan för timeedit|---|3|---|
 |Adobe Connect: 1 - Status av skärmdelning|Fortsätta forskningen om Adobe connect API och få en idé om hur man ska kunna läsa störningar i en live stream eller om det ens går.|Påbörjad|10|4|
-|Livecoding.tv: 1 - Livecoding stream status|Skaffa tillgång till livedoing.tv's API och därefter skriva ett script som kan retunera statusen av en stream.|6|
+|Livecoding.tv: 1 - Livecoding stream status|Skaffa tillgång till livedoing.tv's API och därefter skriva ett script som kan retunera statusen av en stream.|6|---|---|
 |…|…|…|…|…|
 |||Summa|23.75h|---|
 |||Tid totalt i projektet||?|
