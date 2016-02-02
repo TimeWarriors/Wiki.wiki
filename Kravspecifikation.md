@@ -54,4 +54,20 @@
 |----|-------|------|----------:|----------:|
 |<strike>1.A – TimeEdit API</strike>|<strike>Använda TimeEdit API för att kunna hämta ut schema tider.</strike>|SCRAPPED. 1.B UTFÖRS ISTÄLLET|
 |1.B - TimeEdit Skrapa|Bygga en webbskrapa i fall vi inte kan använda TimeEdit's API|Klart|
+
+
+**TimeLamp**
+
+|Krav|Baskrav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1.A – class Settings |6| Man ska kunna få ut vilken typ av lampa det är | påbörjat 1/2 |
+|1.B – class Settings |6| Man ska kunna få ut ett lampId med hjälp av rumId |---|
+|1.B – class Settings |6| Man ska kunna få ut ett rumId med hjälp av lampId |---|
+|2.A – class Node Schedule|1, 2| Man ska kunna köra en viss function vid en viss tid | klart |
+|2.B – class Node Schedule|1, 2| Man ska kunna köra en viss function vid en viss tid repeterat | klart |
+|2.C – class Node Schedule|1, 2| Man ska kunna "emitta" ett visst värde vid en viss tid | klart |
+|2.D – class Node Schedule|1, 2| Man ska kunna "emitta" ett visst värde vid en viss tid repeterat | klart |
+|3 – class Event emitter|1, 2| Man ska kunna få event emitter objectet | klart|
+|4 – class Module Loader|7| Man ska kunna köra egna moduler |---|
+
 	
