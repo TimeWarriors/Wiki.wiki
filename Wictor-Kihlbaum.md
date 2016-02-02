@@ -35,5 +35,7 @@
 | 1/2 | Redigering av layout i individuell tidslog. | 10:00-10:15 | 15 Min |
 | 1/2 | Instudering av Blink(1)-dokumentation. | 10:30-11:15 | 45 Min |
 | 1/2 | Jag har uppdaterat gruppens risklista och dess layout. Ytterligare information rörande varje enskild risk har tillförts. | 11:30-14:30 | 3 Tim |
+| 2/2 | Jag har registrerat mig på LiveCoding i syfte att börja arbeta mot deras API. Vidare har jag studerat den tillhörande API-dokumentationen. | 10:30-12:00 | 1 Tim 30 Min |
+| 2/2 | Modulen "Request" har installerats i syfte att läsa in status på streams från LiveCoding. En första test-funktion för att läsa in data från streams har kodats. Utöver detta har tillhörande dokumentation lästs på GitHub. | 12:30-15:15 | 2 Tim 45 Min |
 
 **Total spenderad tid: X**
