@@ -35,7 +35,7 @@ Iteration 1, vecka 4
 ||||Summa|15.25|
 ||||Tid totalt i projektet|21.5|
 
-Iteration 1, vecka 4
+Iteration 2, vecka 5
 
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
