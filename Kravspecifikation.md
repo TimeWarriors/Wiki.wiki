@@ -39,7 +39,7 @@
 
 **Livecoding.tv**
 
-<u>Beroende utav riskerna (ID): </u>
+<u>Beroende utav riskerna (ID): 12</u>
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
