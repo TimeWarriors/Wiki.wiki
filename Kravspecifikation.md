@@ -24,7 +24,7 @@
 |2 – Bokningar/Föreläsningar|Lampan styrs utifrån bokningar och föreläsningar|Ej påbörjat|
 |3 - Live stream|Lampan styrs även utifrån om live streamen skulle brytas|Ej påbörjat|
 |4 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
-|5 – Passivt läge/Avstängning|Lampan lyser grönt om klockan inte är efter en viss tid och salen är ledig|Ej påbörjat|
+|5 – Passivt läge/Avstängning|Efter ett visst klock slag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|Ej påbörjat|
 |6 - ID|Lampan ska ha ett ID|Ej påbörjat|
 
 **Adobe Connect**
