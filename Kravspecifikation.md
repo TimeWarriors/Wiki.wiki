@@ -52,6 +52,6 @@
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|<strike>1.A – TimeEdit API</strike>|<stikre>Använda TimeEdit API för att kunna hämta ut schema tider.</strike>|---|
+|<strike>1.A – TimeEdit API</strike>|<stikre>Använda TimeEdit API för att kunna hämta ut schema tider.</strike>|SCRAPPED. 1.B UTFÖRS ISTÄLLET|
 |1.B - TimeEdit Skrapa|Bygga en webbskrapa i fall vi inte kan använda TimeEdit's API|Påbörjat|
 	
