@@ -37,6 +37,15 @@
 |2 - Status av ljuddelning|Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|Ej påbörjat|
 
 
+**Livecoding.tv**
+
+<u>Beroende utav riskerna (ID): </u>
+
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 – Livecoding stream status|Läsa statusen av en föreläsnigns stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
+
+
 **TimeEdit**
 
 <u>Beroende utav riskerna (ID): 1<u/>
