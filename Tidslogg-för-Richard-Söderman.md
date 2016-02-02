@@ -26,7 +26,7 @@ Iteration 1, vecka 4
 |----|-------|------|------|----------:|
 |25/1|Grupparbete|risklista och visat kodexempel.|09:45 - 12:00|1.5tim|	
 |29/1|Grupparbete|Testade blink lampan och skrev en liten test kod till den som resten av gruppen använde.|12:00 - 16:00|4tim|
-|30/1|Arbete|gjorde en webbskrapa av timeedit.|12:00 - 13:30|1.5tim|
+|30/1|Arbete|gjorde en webbskrapa av timeedit. (timeedit krav 1.b)|12:00 - 13:30|1.5tim|
 |30/1|Grupparbete|Arbetade med att ta fram en ny vision och läste på om hue lampan|13:30 - 15:00|1.5tim|
 |…|…|…|…|…|
 ||||Summa|9.5|
