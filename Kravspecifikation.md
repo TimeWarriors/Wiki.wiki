@@ -69,5 +69,7 @@
 |2.D – class Node Schedule|1, 2| Man ska kunna "emitta" ett visst värde vid en viss tid repeterat | klart |
 |3 – class Event emitter|1, 2| Man ska kunna få event emitter objectet | klart|
 |4 – class Module Loader|7| Man ska kunna köra egna moduler |påbörjat|
+|5.A – class timeeditDAL|3| Man ska kunna hämta data från timeeditApi:et |klart|
+|5.B – class timeeditDAL|3| Man ska kunna hämta cache data|klart|
 
 	
