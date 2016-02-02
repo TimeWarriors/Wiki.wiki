@@ -31,3 +31,15 @@ Iteration 1, vecka 4
 |…|…|…|…|…|
 ||||Summa|9.5|
 ||||Tid totalt i projektet|18.5|
+
+
+Iteration 2, vecka 5
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|1/2|Grupparbete|gjorde skelettet på huvud repot|12:00 - 12:30|30min|	
+|1/2|Arbete|Skapade event emitter classen|12:30 - 13:00|30min|
+|1/2|Arbete|Började på nodeSchedule classen|13:00 - 15:00|2tim|	
+|…|…|…|…|…|
+||||Summa|9.5|
+||||Tid totalt i projektet|18.5|
