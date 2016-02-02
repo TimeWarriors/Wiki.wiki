@@ -38,8 +38,10 @@ Iteration 2, vecka 5
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
 |1/2|Grupparbete|gjorde skelettet på huvud repot|12:00 - 12:30|30min|	
-|1/2|Arbete|Skapade event emitter classen|12:30 - 13:00|30min|
-|1/2|Arbete|Började på nodeSchedule classen|13:00 - 15:00|2tim|	
+|1/2|Arbete|Skapade och gjorde klart event emitter classen (kravspec timelamp 1.2)|12:30 - 13:00|30min|
+|1/2|Arbete|Började på nodeSchedule classen (kravspec timelamp 2.A - 2.D)|13:00 - 15:00|2tim|	
+|2/2|Arbete|Avslutade nodeSchedule classen (kravspec timelamp 2.A - 2.D)|10:00 - 11:00|1tim|	
+|2/2|Arbete|Avslutade timeeditApi:et (kravspec timeedit 1.B )|11:00 - 12:30|1tim 30min|	
 |…|…|…|…|…|
 ||||Summa|9.5|
 ||||Tid totalt i projektet|18.5|
