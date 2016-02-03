@@ -1,5 +1,3 @@
-* Krav som är noterade med ".A", ".B" etc. är krav där endast en utav av dem behövs uppfyllas för att kunna få önskad funktionalitetet. De prioriteras i bokstavsordning beroende på hur effektiv lösningen är.
-
 * ALLA krav är beroende utav riskerna (ID): 2, 3, 4, 5, 6, 7
 
 **Blink(1) mk2**
@@ -52,8 +50,7 @@
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|<strike>1.A – TimeEdit API</strike>|<strike>Använda TimeEdit API för att kunna hämta ut schema tider.</strike>|SCRAPPED. 1.B UTFÖRS ISTÄLLET|
-|1.B - TimeEdit Skrapa|Bygga en webbskrapa i fall vi inte kan använda TimeEdit's API|Klart|
+|1 - TimeEdit Skrapa|Bygga en webbskrapa i fall vi inte kan använda TimeEdit's API|Klart|
 
 
 **TimeLamp**
