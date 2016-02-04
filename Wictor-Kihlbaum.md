@@ -37,5 +37,6 @@
 | 1/2 | Jag har uppdaterat gruppens risklista och dess layout. Ytterligare information rörande varje enskild risk har tillförts. | 11:30-14:30 | 3 Tim |
 | 2/2 | Jag har registrerat mig på LiveCoding i syfte att börja arbeta mot deras API. Vidare har jag studerat den tillhörande API-dokumentationen. | 10:30-12:00 | 1 Tim 30 Min |
 | 2/2 | Modulen "Request" har installerats i syfte att läsa in status på streams från LiveCoding. En första test-funktion för att läsa in data från streams har kodats. Utöver detta har tillhörande dokumentation lästs på GitHub. | 12:30-15:15 | 2 Tim 45 Min |
+| 4/2 | Jag och Lucas har nu fått tillgång till att börja använda LiveCoding API:et. Jag har skapat en exempel-applikation som genererat oss en API-nyckel. Testfunktionen har uppdaterats och fungerar nu korrekt med API-nyckeln. Information om en användare samt dennes stream kan nu hämtas. Däribland statusen på huruvida streamen är live eller ej. | 12:00-13:45 | 1 Tim 45 Min |
 
 **Total spenderad tid: X**
