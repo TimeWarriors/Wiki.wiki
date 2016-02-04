@@ -18,7 +18,7 @@
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – Lyser|Lampan ska kunna lysa i olika färger|Ej påbörjat|
+|1 – Lyser|Lampan ska kunna lysa i olika färger, ändra ljusstyrka och en varnings blink.|Ej påbörjat|
 |2 – Bokningar/Föreläsningar|Lampan styrs utifrån bokningar och föreläsningar|Ej påbörjat|
 |3 - Live stream|Lampan styrs även utifrån om live streamen skulle brytas|Ej påbörjat|
 |4 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
