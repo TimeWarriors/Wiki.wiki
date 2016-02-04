@@ -3,7 +3,7 @@
 |Kontakt|Kundmöte - https://docs.google.com/a/student.lnu.se/document/d/14Ev2cyXp1A_e_28PiR-UR5sBLa-jI1m__zwjKUGFiPQ/edit?usp=sharing |[Kundmöte 3](https://docs.google.com/document/d/1e7p84TZJd1Mr14WK6sDmVFNusdAmTJZFogNZBeZsk60/edit?usp=sharing)|0.75|0|
 |Möte|Handledarmöte|---|1||
 |Inception Presentation|Vi ska göra våran presentation och hålla i den|---|2|---|
-|Philips hue: 1 - Lyser|Få hue lampan att lysa i olika färger, ändra ljusstyrka och en varnings blink.|Klar|1|19|
+|Philips hue: 1 - Lyser|Få hue lampan att lysa i olika färger, ändra ljusstyrka och en varnings blink.|Klar|15|18|
 |Philips hue: 2 - Bokningar/Föreläsningar|Funktion som kan byta färg på lampan beroende på ett bestämt parameter värde.|--|5||
 |Philips hue: 5 - Passivt läge/ Avstängning|Vid tidslaget X så ska nightmode initeras då lampan ska lysa i en mjukare färg.|---|1||
 |TimeEdit: 1 - TimeEdit skrapa|Avsluta webbsrapan för timeedit|---|3|---|
