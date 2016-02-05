@@ -1,5 +1,5 @@
 
-## <u>Home Of TimeWarriors</u>
+## <u>The Home Of TimeWarriors</u>
 **Handledaremöten** sker varje måndag klockan 09:15.<br>
 Hela gruppen närvarar.
 
