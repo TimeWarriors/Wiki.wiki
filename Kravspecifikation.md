@@ -64,6 +64,8 @@
 |1 - ID|2, 3, 5|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Ej påbörjat|
 |2 - Skicka status|2, 3, 5|API:et ska kunna skicka en status som representerar en användares närvaro.|Ej påbörjat|
 
+***
+
 ### Låg Prio
 
 **Adobe Connect**
