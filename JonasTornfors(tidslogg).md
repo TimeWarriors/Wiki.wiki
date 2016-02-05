@@ -28,7 +28,7 @@
 |||Tid totalt i projektet|19h|
 
 ***
-#Iteration 1 () 
+#Iteration 2 () 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||1/2|handledarmöte|9:15-9:45|
