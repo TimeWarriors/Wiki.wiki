@@ -57,7 +57,7 @@
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1.A – class Settings |6| Man ska kunna få ut vilken typ av lampa det är | påbörjat 1/2 |
+|1.A – class Settings |6| Man ska kunna få ut vilken typ av lampa det är |Klart |
 |1.B – class Settings |6| Man ska kunna få ut ett lampId med hjälp av rumId |---|
 |1.B – class Settings |6| Man ska kunna få ut ett rumId med hjälp av lampId |---|
 |2.A – class Node Schedule|1, 2| Man ska kunna köra en viss function vid en viss tid | klart |
