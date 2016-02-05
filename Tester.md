@@ -1,3 +1,5 @@
+Om det inte är specificerat i testerna så sker alla tester manuellt.
+
 **lightHandler**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|
