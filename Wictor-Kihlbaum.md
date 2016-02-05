@@ -40,5 +40,6 @@
 | 4/2 | Jag och Lucas har nu fått tillgång till att börja använda LiveCoding API:et. Jag har skapat en exempel-applikation som genererat oss en API-nyckel. Testfunktionen har uppdaterats och fungerar nu korrekt med API-nyckeln. Information om en användare samt dennes stream kan nu hämtas. Däribland statusen på huruvida streamen är live eller ej. | 12:00-13:45 | 1 Tim 45 Min |
 | 5/2 | Milstenspresentationer med de olika grupperna och deras arbeten. | 08:45-9:45 | 1 Tim |
 | 5/2 | Risklista har uppdaterats. En Top 5-lista över högprioriterade risker har lagts till. | 11:30-11:45 | 15 Min |
+| 5/2 | Gruppen har sammanställt ett Peer-review-dokument för Grupp 0. | 10:00-13:30 | 3 Tim 30 Min |
 
 **Total spenderad tid: X**
