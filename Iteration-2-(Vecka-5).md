@@ -4,7 +4,7 @@ De skattade och verkliga tiderna är de sammanladga tiderna för alla som la tid
 |----|-------|------|----------:|----------:|
 |Kontakt|Kundmöte - https://docs.google.com/a/student.lnu.se/document/d/14Ev2cyXp1A_e_28PiR-UR5sBLa-jI1m__zwjKUGFiPQ/edit?usp=sharing |[Kundmöte 3](https://docs.google.com/document/d/1e7p84TZJd1Mr14WK6sDmVFNusdAmTJZFogNZBeZsk60/edit?usp=sharing)|1h 30min|1h 30min|
 |Möte|Handledarmöte|---|6|3|
-|Inception Presentation|Vi ska göra våran presentation och hålla i den|---|8|5|
+|Inception Presentation|Vi ska göra våran presentation och hålla i den|---|8|9|
 |Philips hue: 1 - Lyser|Påbörja & göra klart LightHandler som hanterar färg, ljusstyrka, av/på samt blink/pulsering för lampan|Klar|10|16|
 |TimeEdit: 1 - TimeEdit skrapa|Avsluta webbskrapan för timeedit|Klart|3|1h|
 |TimeLamp: 1.A - 1.C class Settings|Settings fil för alla lampor|Klart|6h|10h 45 min|
