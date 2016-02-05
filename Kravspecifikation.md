@@ -1,5 +1,7 @@
 * ALLA krav är beroende utav riskerna (ID): 2, 3, 4, 5, 6, 7
 
+### Hög Prio
+ 
 **Blink(1) mk2**
 
 <u>Beroende utav riskerna (ID): 9, 11</u>
@@ -24,24 +26,6 @@
 |4 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
 |5 – Passivt läge/Avstängning|Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|Ej påbörjat|
 |6 - ID|Lampan ska ha ett ID|Klar|
-
-**Adobe Connect**
-
-<u>Beroende utav riskerna (ID): 10</u>
-
-|Krav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1 – Status av skärmdelning|Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|(forskning)Påbörjat|
-|2 - Status av ljuddelning|Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|Ej påbörjat|
-
-
-**Livecoding.tv**
-
-<u>Beroende utav riskerna (ID): 12</u>
-
-|Krav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1 – Livecoding stream status|Läsa statusen av en föreläsnigns stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
 
 
 **TimeEdit**
@@ -79,6 +63,26 @@
 |----|-------|------|----------:|----------:|
 |1 - ID|2, 3, 5|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Ej påbörjat|
 |2 - Skicka status|2, 3, 5|API:et ska kunna skicka en status som representerar en användares närvaro.|Ej påbörjat|
+
+### Låg Prio
+
+**Adobe Connect**
+
+<u>Beroende utav riskerna (ID): 10</u>
+
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 – Status av skärmdelning|Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|(forskning)Påbörjat|
+|2 - Status av ljuddelning|Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|Ej påbörjat|
+
+
+**Livecoding.tv**
+
+<u>Beroende utav riskerna (ID): 12</u>
+
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 – Livecoding stream status|Läsa statusen av en föreläsnigns stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
 
 
 	
