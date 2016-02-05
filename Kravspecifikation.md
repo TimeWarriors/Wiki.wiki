@@ -59,7 +59,7 @@
 |----|-------|------|----------:|----------:|
 |1.A – class Settings |6| Man ska kunna få ut vilken typ av lampa det är |Klart |
 |1.B – class Settings |6| Man ska kunna få ut ett lampId med hjälp av rumId |Klart|
-|1.B – class Settings |6| Man ska kunna få ut ett rumId med hjälp av lampId |Klart|
+|1.C – class Settings |6| Man ska kunna få ut ett rumId med hjälp av lampId |Klart|
 |2.A – class Node Schedule|1, 2| Man ska kunna köra en viss function vid en viss tid | klart |
 |2.B – class Node Schedule|1, 2| Man ska kunna köra en viss function vid en viss tid repeterat | klart |
 |2.C – class Node Schedule|1, 2| Man ska kunna "emitta" ett visst värde vid en viss tid | klart |
