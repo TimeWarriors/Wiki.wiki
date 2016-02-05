@@ -7,7 +7,7 @@ De skattade och verkliga tiderna är de sammanladga tiderna för alla som la tid
 |Inception Presentation|Vi ska göra våran presentation och hålla i den|---|8|5|
 |Philips hue: 1 - Lyser|Påbörja & göra klart LightHandler som hanterar färg, ljusstyrka, av/på samt blink/pulsering för lampan|Klar|10|16|
 |TimeEdit: 1 - TimeEdit skrapa|Avsluta webbskrapan för timeedit|---|3|---|
-|TimeLamp: 1.A - class Settings|Få ut vilken typ av lampa det är|Klart|3|10 min 45 min|
+|TimeLamp: 1.A - 1.C class Settings|Få ut vilken typ av lampa det är|Klart|6h|10h 45 min|
 |TimeLamp: 2.A - 2.C class Node Schedule|Man kan köra funktioner en viss tid|Klart|3h|3h|
 |TimeLamp: 3 - class Event emitter|Man ska kunna få event emitter objectet|Klart|30min|30min|
 |TimeLamp: 4.A - B|DAL klass till TimeEdit API|Klart|4h|3h|
