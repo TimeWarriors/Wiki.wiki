@@ -10,6 +10,8 @@
 
 [UseCases](https://github.com/TimeWarriors/Wiki/wiki/Use-Cases)
 
+[TestRapport](https://github.com/TimeWarriors/Wiki/wiki/Tester)
+
 [Iteration & Tidsrapport](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport)
 
 [Iteration & Tidsrapport (Personlig)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport-(Personlig))
