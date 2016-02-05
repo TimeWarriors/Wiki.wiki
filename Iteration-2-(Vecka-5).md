@@ -15,7 +15,7 @@ De skattade och verkliga tiderna är de sammanladga tiderna för alla som la tid
 |TimeLamp: 6 - Settings för krav 5|Settings fil för modul krav 5.|Klart|1h|1h|
 |Adobe Connect: 1 - Status av skärmdelning|Fortsätta forskningen om Adobe connect API och få en idé om hur man ska kunna läsa störningar i en live stream eller om det ens går.|Påbörjad|10|4|
 |Livecoding.tv: 1 - Livecoding stream status|Skaffa tillgång till livecoding.tv's API och därefter skriva ett script som kan retunera statusen av en stream.|Klar|6|2|
-|Dokumentation/ Forskning/ Prototyp|Tid spenderat på dokumentation/ forskning|---|30h|30h 30min|
+|Dokumentation/ Forskning/ Prototyp|Tid spenderat på dokumentation/ forskning|---|30h|45h 30min|
 |…|…|…|…|…|
-|||Summa|96h|87h 15min|
+|||Summa|96h|102h 15min|
 |||Tid totalt i projektet||?|
