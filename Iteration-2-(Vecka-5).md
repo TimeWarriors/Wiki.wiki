@@ -17,5 +17,5 @@ De skattade och verkliga tiderna är de sammanladga tiderna för alla som la tid
 |Livecoding.tv: 1 - Livecoding stream status|Skaffa tillgång till livecoding.tv's API och därefter skriva ett script som kan retunera statusen av en stream.|Klar|6|2|
 |Dokumentation/ Forskning/ Prototyp|Tid spenderat på dokumentation/ forskning|---|30h|18h 30min|
 |…|…|…|…|…|
-|||Summa|96h|---|
+|||Summa|96h|75h 15min|
 |||Tid totalt i projektet||?|
