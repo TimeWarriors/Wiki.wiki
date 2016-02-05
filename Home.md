@@ -13,8 +13,7 @@ Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
 
 ***
 
-### Teknisk Dokumentation
-
+### Dokumentation
 
 [Vision](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)
 
@@ -24,13 +23,14 @@ Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
 
 [Kravspecifikation](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation)
 
+[Teknisk Dokumentation](https://github.com/TimeWarriors/Wiki/wiki/Teknisk-dokumentation)
+
 [UseCases](https://github.com/TimeWarriors/Wiki/wiki/Use-Cases)
 
 [TestRapport](https://github.com/TimeWarriors/Wiki/wiki/Tester)
 
-***
 
-### Iteration & Tidsrapporter
+**Iteration & Tidsrapporter**
 
 
 [Iteration & Tidsrapport](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport)
