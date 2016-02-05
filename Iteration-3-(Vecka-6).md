@@ -5,5 +5,5 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |Kontakt|||1.5|0|
 |Möte|Handledarmöte|---|6||
 |Dokumentation/ Forskning|Tidssamling för forskning samt dokumentationen för gruppen|---|10||
-|IFTTT REST api|Starta att göra ett REST api som lärare kan kalla på via IFTTT|---|30|?|
+|IFTTT REST api: 1 - ID och 2 - Skicka status|Starta att göra ett REST api som lärare kan kalla på via IFTTT, siktar på att vara klara med det.|---|40|?|
 ||
