@@ -6,3 +6,24 @@
 |changeBrightness(lampId, brightness)|skickas en ny brightness(0-255) ska ljusstyrkan ändras|ljusstyrkan ändras|fungerar|2016-02-5|
 |turnOff(lampId, bool)|skickas lampId tillsammans med true/false så ska lampan sättas på eller av|lampan sätts på eller stängs av beroende på vad man skickar in|fungerar|2016-02-5|
 |toggleWarning(lampId, bool, blinkrate(optional))|man sa kunna sätta igång och stänga av en varningsfunktion som gör att lampan pulserar/blinkar|lampan blinkar/pulserar och den går att stänga av med samma funktion|fungerar|2016-02-5|
+
+**timeEditApi**
+
+|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|
+|-----|-----|--------|-----------|----------:|
+||||||
+||||||
+
+**live coding api**
+
+|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|
+|-----|-----|--------|-----------|----------:|
+||||||
+||||||
+
+**timeLamp**
+
+|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|
+|-----|-----|--------|-----------|----------:|
+||||||
+||||||
