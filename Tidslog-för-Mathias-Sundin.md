@@ -47,6 +47,9 @@ Iteration 2, vecka 5
 |2/2|Grupparbete|Vi gjorde egna funktioner i vår kod då vi nu kan stänga av & på lampan, samt ändra färg. Vi gjorde även en konverterare som räknar om xy till rgb. |13:00 - 14:30|1.5|
 |2/2|Grupparbete|Renskrev rapporten från kundmötet(3). |14:30 - 15:00|0.5|
 |3/2|Grupparbete|Vi kollade vad som hände om vi tog bort en lampa ur huben(vilket värde den nya lampan fick). Vi kollade även upp om det fanns pattern för Philips Hue, som gjorde att den blinkade av sig själv. Detta löste vi med egen kod senare under eftermiddagen i en toggle-funktion. Vi gjorde även en funktion som gör att vi kan ändra brightness på lampan.  När vi vara klara med våra funktioner så ändrade vi dom till prototype-funktioner & gjorde en ny scriptfil som testar våra funktioner för lamporna.|11:30 - 16:00|4.5|
+|4/2|Grupparbete|Förberedde en presentation för Peer Review|12:00 - 13:00|1|
+|5/2|Grupparbete|Kom lite tidigare än övriga gruppmedlemmar för att sätta upp tekniken & testa demo-koden för presentationen. Under detta block så höll jag även i en demo av hur långt vi hade kommit & tittade på övriga gruppers presentationer.|8:00 - 09:45|1.75|
+|5/2|Grupparbete/ Självständigt arbete|Gjorde en Peer Review på grupp0's presentation & Github-Wiki. Uppdaterade även våran egna wiki.|10:00 - 13:30|3.5|
 |…|…|…|…|…|
 ||||Summa|-|
 ||||Tid totalt i projektet|21.5|
