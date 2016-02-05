@@ -1,4 +1,8 @@
+Allt ska testas i slutet av iterationen.
+
 Om det inte är specificerat i testerna så sker alla tester manuellt.
+
+Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 
 **lightHandler**
 
