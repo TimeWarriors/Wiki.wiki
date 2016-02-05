@@ -67,6 +67,7 @@
 |3 – class Event emitter|1, 2| Man ska kunna få event emitter objectet | klart|
 |4.A – class timeeditDAL|3| Man ska kunna hämta data från timeeditApi:et |klart|
 |4.B – class timeeditDAL|3| Man ska kunna hämta cache data|klart|
+|5 – timeLamp_moduels|3| man ska kunna ändra färg på lampor med hjälp av information från timeedit|påbörjat|
 
 
 **IFTTT REST api**
