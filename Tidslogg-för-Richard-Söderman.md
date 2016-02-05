@@ -43,8 +43,10 @@ Iteration 2, vecka 5
 |1/2|Arbete|Började på nodeSchedule classen (kravspec timelamp 2.A - 2.D)|13:00 - 15:00|2tim|	
 |2/2|Arbete|Avslutade nodeSchedule classen (kravspec timelamp 2.A - 2.D)|10:00 - 11:00|1tim|	
 |2/2|Arbete|Avslutade timeeditApi:et (kravspec timeedit 1.B )|11:00 - 12:30|1tim 30min|	
-|2/2|Arbete|Påbörjade arbetet av kravspec timelamp 4.A - 5.B |13:00 - 13:30|1tim 30min|	
-|2/2|Arbete|Avslutade arbetet av kravspec timelamp 4.A - 5.B|14:00 - 14:30|1tim 30min|	
+|2/2|Arbete|Påbörjade arbetet av kravspec timelamp 4.A - 4.B |13:00 - 13:30|1tim 30min|	
+|2/2|Arbete|Avslutade arbetet av kravspec timelamp 4.A - 4.B|14:00 - 14:30|1tim 30min|	
+|2/3|Arbete|På började arbetet av en timeLamp module, kravspec timelamo  5|10:00 - 14:00|4tim|
+|2/4|Arbete|Fortsate arbetet av en timeLamp module, kravspec timelamo  5|11:00 - 13:00|2tim|	
 |…|…|…|…|…|
 ||||Summa|9.5|
 ||||Tid totalt i projektet|18.5|
