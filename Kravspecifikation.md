@@ -68,6 +68,7 @@
 |4.A – class timeeditDAL|3| Man ska kunna hämta data från timeeditApi:et |klart|
 |4.B – class timeeditDAL|3| Man ska kunna hämta cache data|klart|
 |5 – timeLamp_moduels|3| man ska kunna ändra färg på lampor med hjälp av information från timeedit|påbörjat|
+|6 - Settings för krav 5|3|Settings fil för modul krav 5.|Klar|
 
 
 **IFTTT REST api**
