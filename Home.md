@@ -1,4 +1,23 @@
 
+## <u>Home OF TimeWarriors</u>
+**Handledaremöten** sker varje måndag klockan 09:15.
+
+Hela gruppen närvarar.
+
+
+**Kundmöten** sker varje tisdag klockan 09:15.
+
+Kundansvarig närvar, för tillfället 2 stycken.
+
+
+**Gruppmöte** sker efter varje handledarmöte & kundmöte.
+
+Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
+
+***
+
+### Teknisk Dokumentation
+
 
 [Vision](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)
 
@@ -12,12 +31,19 @@
 
 [TestRapport](https://github.com/TimeWarriors/Wiki/wiki/Tester)
 
+***
+
+### Iteration & Tidsrapporter
+
+
 [Iteration & Tidsrapport](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport)
 
 [Iteration & Tidsrapport (Personlig)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-&-Tidsrapport-(Personlig))
 
 [Samlad tidslogg](https://github.com/TimeWarriors/Wiki/wiki/Samlad-tidslogg)
 
+
+***
 
 
 #GIT GUIDE.
@@ -37,6 +63,8 @@
    * Step 5: Push up the merge to the repo.
 
 5. Shit got done.
+
+***
 
 ##In case of fire:
 
