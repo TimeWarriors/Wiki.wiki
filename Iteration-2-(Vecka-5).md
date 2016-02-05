@@ -6,8 +6,6 @@ De skattade och verkliga tiderna är de sammanladga tiderna för alla som la tid
 |Möte|Handledarmöte|---|6|3|
 |Inception Presentation|Vi ska göra våran presentation och hålla i den|---|8|5|
 |Philips hue: 1 - Lyser|Påbörja & göra klart LightHandler som hanterar färg, ljusstyrka, av/på samt blink/pulsering för lampan|Klar|10|16|
-|Philips hue: 2 - Bokningar/Föreläsningar|Funktion som kan byta färg på lampan beroende på ett bestämt parameter värde.|--|5||
-|Philips hue: 5 - Passivt läge/ Avstängning|Vid tidslaget X så ska nightmode initeras då lampan ska lysa i en mjukare färg.|---|1||
 |TimeEdit: 1 - TimeEdit skrapa|Avsluta webbskrapan för timeedit|---|3|---|
 |TimeLamp: 1.A - class Settings|Få ut vilken typ av lampa det är|Klart|3|10 min 45 min|
 |TimeLamp: 2.A - 2.C class Node Schedule|Man kan köra funktioner en viss tid|Klart|3h|3h|
