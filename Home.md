@@ -1,5 +1,8 @@
 
 ## <u>The Home Of TimeWarriors</u>
+![logo](https://files.slack.com/files-pri/T0347K4GQ-F0KLNT7CJ/tidskrigare.png)
+***
+
   **Handledaremöten** sker varje måndag klockan 09:15.<br>
 Hela gruppen närvarar.
 <br>
