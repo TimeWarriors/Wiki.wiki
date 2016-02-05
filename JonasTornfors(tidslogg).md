@@ -11,7 +11,7 @@
 |||Tid totalt i projektet|6h 15m|
 
 ***
-#Iteration 1 (12h 45m sammanlagt: 19h) 
+#Iteration 1 (12h 45m) 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||25/1|handledarmöte|9:15-9:45|
@@ -28,7 +28,7 @@
 |||Tid totalt i projektet|19h|
 
 ***
-#Iteration 2 (20h 15m sammanlagt 39h 15m) 
+#Iteration 2 (20h 15m) 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||1/2|handledarmöte|9:15-9:45|
