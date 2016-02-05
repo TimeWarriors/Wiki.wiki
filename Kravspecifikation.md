@@ -7,9 +7,9 @@
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
 |1 – Lyser|Lampan ska kunna lysa i olika färger|Klart|
-|2 – Hantering|Lampan styrs utifrån Slacks position hantering|Ej påbörjat|
-|3 - Avstängning|Lampan stängs av om personen inte är närvarande och klockan är efter en viss tid|Ej påbörjat|
-|4 – Start|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
+|<strike>2 – Hantering</strike>|Lampan styrs utifrån Slacks position hantering|Skrapat efter diskussion med kund|
+|3 - Icke närvarande|Lampan lyser röd om personen den är länkad till inte är närvarande.|Ej påbörjat|
+|<strike>4 – Start</strike>|Lampan startas igen på morgonen på en satt tid|Skrapat efter diskussion med kund|
 |5 - ID|Lampan ska ha ett ID|Ej påbörjat|
 
 **Philips hue**
@@ -67,5 +67,16 @@
 |3 – class Event emitter|1, 2| Man ska kunna få event emitter objectet | klart|
 |4.A – class timeeditDAL|3| Man ska kunna hämta data från timeeditApi:et |klart|
 |4.B – class timeeditDAL|3| Man ska kunna hämta cache data|klart|
+
+
+**IFTTT REST api**
+
+<u>Beroende utav riskerna (ID): <u/>
+
+|Krav|Baskrav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 - ID|2, 3, 5|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Ej påbörjat|
+|2 - Skicka status|2, 3, 5|API:et ska kunna skicka en status som representerar en användares närvaro.|Ej påbörjat|
+
 
 	
