@@ -47,6 +47,7 @@ Iteration 2, vecka 5
 |2/2|Arbete|Avslutade arbetet av kravspec timelamp 4.A - 4.B|14:00 - 14:30|1tim 30min|	
 |2/3|Arbete|På började arbetet av en timeLamp module, kravspec timelamo  5|10:00 - 14:00|4tim|
 |2/4|Arbete|Fortsate arbetet av en timeLamp module, kravspec timelamo  5|11:00 - 13:00|2tim|	
+|2/5|Grupparbete|Documentation|10:00 - 13:00|3tim|	
 |…|…|…|…|…|
-||||Summa|17|
+||||Summa|20|
 ||||Tid totalt i projektet|35|
