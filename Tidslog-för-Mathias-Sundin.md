@@ -51,5 +51,5 @@ Iteration 2, vecka 5
 |5/2|Grupparbete|Kom lite tidigare än övriga gruppmedlemmar för att sätta upp tekniken & testa demo-koden för presentationen. Under detta block så höll jag även i en demo av hur långt vi hade kommit & tittade på övriga gruppers presentationer.|8:00 - 09:45|1.75|
 |5/2|Grupparbete/ Självständigt arbete|Gjorde en Peer Review på grupp0's presentation & Github-Wiki. Uppdaterade även våran egna wiki.|10:00 - 13:30|3.5|
 |…|…|…|…|…|
-||||Summa|-|
-||||Tid totalt i projektet|21.5|
+||||Summa|19.5|
+||||Tid totalt i projektet|41|
