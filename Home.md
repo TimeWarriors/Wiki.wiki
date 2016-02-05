@@ -25,7 +25,7 @@ Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
 
 [UseCases](https://github.com/TimeWarriors/Wiki/wiki/Use-Cases)
 
-[TestRapport](https://github.com/TimeWarriors/Wiki/wiki/Tester)
+[Testrapporter](https://github.com/TimeWarriors/Wiki/wiki/Tester)
 
 
 **Iteration & Tidsrapporter**
