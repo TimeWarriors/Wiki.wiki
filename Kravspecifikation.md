@@ -71,7 +71,7 @@
 
 **IFTTT REST api**
 
-<u>Beroende utav riskerna (ID): <u/>
+<u>Beroende utav riskerna (ID): 13<u/>
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
