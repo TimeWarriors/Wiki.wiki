@@ -1,12 +1,12 @@
 
 ## <u>The Home Of TimeWarriors</u>
-**Handledaremöten** sker varje måndag klockan 09:15.<br>
+  **Handledaremöten** sker varje måndag klockan 09:15.<br>
 Hela gruppen närvarar.
 <br>
-**Kundmöten** sker varje tisdag klockan 09:15.<br>
+  **Kundmöten** sker varje tisdag klockan 09:15.<br>
 Kundansvarig närvar, för tillfället 2 stycken.
 <br>
-**Gruppmöte** sker efter varje handledarmöte & kundmöte.<br>
+  **Gruppmöte** sker efter varje handledarmöte & kundmöte.<br>
 Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
 
 ***
