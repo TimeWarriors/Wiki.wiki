@@ -5,7 +5,7 @@
 
 Iteration 0, vecka 3
 
-|Datum|Uppgift|Notis|Klockan|Tid|
+|Datum|Uppgift|Notis|Klockan|Tid(h)|
 |----|-------|------|------|----------:|
 |19/1|Introduktion|Kursintroduktion med gruppindelning|09:00 - 10:00|1|
 |19/1|Grupparbete|Möte med gruppen, fördelade ut roller & gick allämnt igenom viktiga saker.|10:00 - 11:00|1|
@@ -22,7 +22,7 @@ Iteration 0, vecka 3
 
 Iteration 1, vecka 4
 
-|Datum|Uppgift|Notis|Klockan|Tid|
+|Datum|Uppgift|Notis|Klockan|Tid(h)|
 |----|-------|------|------|----------:|
 |25/1|Handledarmöte|Första mötet med våran handledare. Vi gick igenom vad vi hade gjort förra veckan & berättade om våran uppgift.|09:15 - 09:45|0.5|
 |25/1|Grupparbete|Skrivit vision, risklista & kollat på kodexempel.|09:45 - 12:00|2.75|
@@ -37,7 +37,7 @@ Iteration 1, vecka 4
 
 Iteration 2, vecka 5
 
-|Datum|Uppgift|Notis|Klockan|Tid|
+|Datum|Uppgift|Notis|Klockan|Tid(h)|
 |----|-------|------|------|----------:|
 |1/2|Handledarmöte|Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna. Vi fick även kritik för att vi hade missat en del saker i vår dokumentation|09:15 - 09:45|0.5|
 |1/2|Grupparbete|Jag/vi kompletterade all dokumentation som vi hade missat|09:45 - 11:00|1.25|
