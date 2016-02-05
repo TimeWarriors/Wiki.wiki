@@ -28,7 +28,7 @@
 |||Tid totalt i projektet|19h|
 
 ***
-#Iteration 2 () 
+#Iteration 2 (20h 15m sammanlagt 39h 15m) 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||1/2|handledarmöte|9:15-9:45|
@@ -47,5 +47,5 @@
 ||5/2|Haft redovisning för inception och även kollat på ett par redovisningar. |8:30-9:45|
 ||5/2|Har tillsammans med alla i gruppen förutom Anton skrivit vår peer review för grupp 0. Vi har även uppdaterat vår wiki och dokumentation ytterligare. |10:00-13:30|
 |…|…|…|…|
-|||Summa||
-|||Tid totalt i projektet||
+|||Summa|20h 15m|
+|||Tid totalt i projektet|39h 15m|
