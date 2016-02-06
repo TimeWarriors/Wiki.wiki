@@ -18,5 +18,6 @@
 ||4/2 - skrev presentationen och planerade den inför imorgon.|---|1h(11:15-12:15)|
 ||5/2 - var och hade inceptin presentationen och kollade på några andra gruppers presentationer.|---|1h 15min (8:30 - 9:45)|
 ||5/2 - Skrev peer review med alla förrutom Anton eftersom han var tvungen att dra hem. Skickade också in den efter att vi var klara.|---|3h 30min (10:00-13:30)|
+|||Summa: 20h 45min|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
