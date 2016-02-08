@@ -20,4 +20,7 @@
 ||5/2 - Skrev peer review med alla förrutom Anton eftersom han var tvungen att dra hem. Skickade också in den efter att vi var klara.|---|3h 30min (10:00-13:30)|
 |||Summa: |20h 45min|
 |…|…|…|…|
+|Vecka 6(Iteration 3)|8/2 - Handledar möte|---|15min(9:15-9:30)|
+||8/2 - IFTTT_Rest api: Hade lite problem i början med att få API:et att köras lokalt men sen gick det snabbt. Jobbade med krav 1 och 2.  Båda är "klara" men har inte testats ännu eftersom vi inte vet hur Johan vill ha API:et hostat, det slutliga kommer att göra imorgon då jag också hoppas på att kunna testa det. Skrev också en guide för hur man gör när man ska conneta ett IFTTT event till API:et och vad som behövs skickas med.|Påbörjad|4h (9:30-13:30)|
+|||Summa: |20h 45min|
 |||Tid totalt i projektet|-|
