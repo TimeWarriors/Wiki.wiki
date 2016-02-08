@@ -52,4 +52,4 @@ Iteration 2, vecka 5
 |5/2|Grupparbete/ Självständigt arbete|Gjorde en Peer Review på grupp0's presentation & Github-Wiki. Uppdaterade även våran egna wiki.|10:00 - 13:30|3.5|
 |…|…|…|…|…|
 ||||Summa|19.5|
-||||Tid totalt i projektet|41|
+||||Tid totalt i projektet|47.25|
