@@ -42,5 +42,6 @@ Iteration 2, vecka 5
 |2/2|Arbete med projekt(settings)|Idag jobbade jag vidare med settings.js och settings.json jag färdigställde hela settings.js och mergade allt med mastern. Nu kan man plocka ut lampor på lampId, rumId och vilken typ av lampa det är (exempelvis hue eller blink)|10:00 - 15:45|5.75|
 |3/2|Idag jobbade jag vidare med settingsfilen och fick lägga till en modulesetings.js och modulesettings.json som ska hantera vilken färg man vill sätta på respektive lampor och det lagras då i modulesettings.json. Via modulesettings.js hämtas värdena ut och skickars vidare dit de används.|11:30 - 15:00|3.5|
 |4/3|Testade mot IFTTT och vår blink(1) mk2 lampa fur den fungerade när man lämnade en plats och gick tillbaka. Jag hjälpte även till att försöka få ner den här funktionaliteten i kod. Hjälpte även Richard med diverse saker och buggar.|11:30 - 15:45|4.25|
-||||Summa|19.00h|
-||||Tid totalt i projektet|35 timmar och 15 min|
+|5/2|Var på första redovisningen av arbetet och presenterade vår produkt.|8:30 - 9:30|1|
+||||Summa|20h|
+||||Tid totalt i projektet|36 timmar och 15 min|
