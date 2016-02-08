@@ -28,4 +28,19 @@
 |Tid totalt i projektet|109.5|
 
 
+### Iteration 2, vecka 5
+
+|Namn|Tid(tim)|
+|------|----------:|
+|Mathias Sundin|19.5|
+|Jonas Tornfors|20.25|
+|Lucas Wik|20.75|
+|Anton Larsson|20|
+|Richard Söderman|20|
+|Wictor Kihlbaum|15.25|
+|…|…|
+|Summa|115.75|
+|Tid totalt i projektet|225.25|
+
+
 
