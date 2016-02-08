@@ -40,5 +40,7 @@ Iteration 2, vecka 5
 |1/2|Arbete med projekt(settings)|Idag var första dagen jag kunde jobba på egen dator. Jag började med att sätta upp min        utvecklar miljö och jag valde att sitta i Atom. Sedan tog jag hem allt jag behövde som Node.js, Python, mm. När jag väl fått hem allt så fick jag tyvär inte blink(1) mk2 att fungera till min dator. Anledning kan vara att något blev felinstallerat eller så ville inte allt fungra med Windows. Istället började jag med att skissa upp skelettet till vår "main" repositorie jag fick även ner detta i mappar som jag pushat upp till TimeLamp vårt nya repositorie. Jag gjorde även en branch där jag började koda en mall till settings, jag la även till en JSON fil som kommer innehålla all information om lamporna exempelvis namn, id och rum.|10:00 - 15:00|5|
 |2/2|Kundmöte|Idag gick jag på kundmöte med våran kund och uppdaterade om hur det går med produkten och gick över om det var något nyss som skulle läggas till i projektet |9:15 - 9:45|0.5|
 |2/2|Arbete med projekt(settings)|Idag jobbade jag vidare med settings.js och settings.json jag färdigställde hela settings.js och mergade allt med mastern. Nu kan man plocka ut lampor på lampId, rumId och vilken typ av lampa det är (exempelvis hue eller blink)|10:00 - 15:45|5.75|
-||||Summa|11.25h|
-||||Tid totalt i projektet|27 timmar och 30 min|
+|3/2|Idag jobbade jag vidare med settingsfilen och fick lägga till en modulesetings.js och modulesettings.json som ska hantera vilken färg man vill sätta på respektive lampor och det lagras då i modulesettings.json. Via modulesettings.js hämtas värdena ut och skickars vidare dit de används.|11:30 - 15:00|3.5|
+|4/3|Testade mot IFTTT och vår blink(1) mk2 lampa fur den fungerade när man lämnade en plats och gick tillbaka. Jag hjälpte även till att försöka få ner den här funktionaliteten i kod. Hjälpte även Richard med diverse saker och buggar.|11:30 - 15:45|4.25|
+||||Summa|19.00h|
+||||Tid totalt i projektet|35 timmar och 15 min|
