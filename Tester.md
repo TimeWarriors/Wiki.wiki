@@ -24,8 +24,8 @@ Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|
 |-----|-----|--------|-----------|----------:|
-||||||
-||||||
+|getTodaysRoomSchedule(roomId)|man får tillbaka dagens schema för rummet man specificerade |man får ett object med dagens schema|fungerar|2016-02-08|
+|getRoomSchedule(roomId)|man får tillbaka schemat för rummet man specificerade|man får ett object med dagens schema|fungerar|2016-02-08|
 
 **timeLamp**
 
