@@ -43,3 +43,9 @@
 | 5/2 | Gruppen har sammanställt ett Peer-review-dokument för Grupp 0. | 10:00-13:30 | 3 Tim 30 Min |
 
 **Total spenderad tid: 15 Tim 15 Min.**
+
+
+<h2>Vecka 6</h2>
+| Datum | Arbete | Klockslag | Spenderad tid |
+| --- | --- | --- | --- |
+| 8/2 | Handledarmöte med gruppen. God feedback gavs, vi ligger bra till vad gäller såväl dokumentation som programmering. | 09:15-09:45 | 30 Min |
