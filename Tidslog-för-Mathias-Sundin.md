@@ -53,3 +53,13 @@ Iteration 2, vecka 5
 |…|…|…|…|…|
 ||||Summa|19.5|
 ||||Tid totalt i projektet|47.25|
+
+Iteration 3, vecka 6
+
+|Datum|Uppgift|Notis|Klockan|Tid(h)|
+|----|-------|------|------|----------:|
+|8/2|Handledarmöte|Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna|09:15 - 09:30|0.25|
+|8/2|Grupparbete/Research|Diskuterade nya features till system, samt så gjorde jag research på streamingtjänsterna som vi ska jobba mot.|09:30 - 13:15|3.75|
+|…|…|…|…|…|
+||||Summa|-|
+||||Tid totalt i projektet|47.25|
