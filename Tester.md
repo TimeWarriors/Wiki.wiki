@@ -13,7 +13,7 @@ Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 |changeBrightness(lampId, brightness)|skickas en ny brightness(0-255) ska ljusstyrkan ändras|ljusstyrkan ändras|fungerar|2016-02-09|
 |On(lampId, bool)|skickas lampId tillsammans med true/false så ska lampan sättas på eller av|lampan sätts på eller stängs av beroende på vad man skickar in|fungerar|2016-02-09|
 |toggleWarning(lampId, bool, blinkrate(optional))|man sa kunna sätta igång och stänga av en varningsfunktion som gör att lampan pulserar/blinkar|lampan blinkar/pulserar och den går att stänga av med samma funktion|fungerar|2016-02-09|
-|setWarning(lampId, blinkrate, seconds)|man ska kunna sätta lampan på att pulsera/blinka under x antal sekunder.|lampan pulserar/blinkar i x antal sekunder och slutar sedan att pulsera/blinka|lampan pulserar så snabbt och länge som specificerat|fungerar|2016-02-09|
+|setWarning(lampId, blinkrate, seconds)|man ska kunna sätta lampan på att pulsera/blinka under x antal sekunder.|lampan pulserar så snabbt och länge som specificerat|fungerar|2016-02-09|
 
 **timeEditApi**
 
