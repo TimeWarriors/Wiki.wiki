@@ -50,6 +50,7 @@ Iteration 2, vecka 5
 Iteration 3, vecka 6
 
 |Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
 |8/2|Handledarmöte|Hade möte där vi fick feedback av handledaren|9:15 - 9:30|0.25|
 |8/2|Fortsatt arbete med projekt|Idag jobbade jag vidare med att se till att dokumentationen såg bra ut och hjälpte även Lucas och Richard med deras kod|9:30 - 13:30|4|
 |9/2|Kundmöte|Vi hade kundmöte med Johan Leitet och fick lite nya idéer och feedback, vi ska även visa en domo för honom senare under dagen|10:15 - 10:45|0.5|
