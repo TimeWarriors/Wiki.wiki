@@ -9,6 +9,7 @@ Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|
 |-----|-----|--------|-----------|----------:|
 |changeColor(lampId, r, g, b)|skickas en ny färg in så ska lampan byta färg|lampan byter färg|fungerar|2016-02-5|
+|changeColor(lampId, r, g, b, secondsToChange)|skickas en ny färg in och en parameter för hur lång tid det ska ta att ändra färg så ska lampan fadea färg över den specificerade tiden|lampan byter färg|fungerar|2016-02-9|
 |changeBrightness(lampId, brightness)|skickas en ny brightness(0-255) ska ljusstyrkan ändras|ljusstyrkan ändras|fungerar|2016-02-5|
 |turnOff(lampId, bool)|skickas lampId tillsammans med true/false så ska lampan sättas på eller av|lampan sätts på eller stängs av beroende på vad man skickar in|fungerar|2016-02-5|
 |toggleWarning(lampId, bool, blinkrate(optional))|man sa kunna sätta igång och stänga av en varningsfunktion som gör att lampan pulserar/blinkar|lampan blinkar/pulserar och den går att stänga av med samma funktion|fungerar|2016-02-5|
