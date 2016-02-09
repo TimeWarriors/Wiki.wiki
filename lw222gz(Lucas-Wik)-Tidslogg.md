@@ -22,5 +22,7 @@
 |…|…|…|…|
 |Vecka 6(Iteration 3)|8/2 - Handledar möte|---|15min(9:15-9:30)|
 ||8/2 - IFTTT_Rest api: Började med att förstå hur IFTTT anropen fungerar och hur de görs, därefter börjad jag skriva själva API:er. Hade lite problem i början med att få API:et att köras lokalt men sen gick det snabbt. Jobbade med krav 1 och 2.  Båda är "klara" men har inte testats ännu eftersom vi inte vet hur Johan vill hosta API:et, det slutliga kommer att göras imorgon då jag också hoppas på att kunna testa det. Skrev också en guide för hur man gör när man ska conneta ett IFTTT event till API:et och vad som behövs skickas med.|Påbörjad|4h (9:30-13:30)|
+||9/2 - Diskussioner om uppbyggnad, vi gick igenom kundmöte, haft diskussioner med Johan som grupp och planer har ändrats ganska drastiskt, det visar sig att vi ska skita i Adobe Connect och blink lampan i papperskorgen. |---|1h 5min(11:20 - 11:40, 15:15-16:00)|
+||9/2 - (IFTTT REST api)Började skriva test kod för restAPI:et, hittade en bugg då för någon anledning så är min req.body ett tomt obj. Har verkligen problem med detta just nu då jag fortfarande inte listat ut varför och det börjar gå mig på nerverna.|Påbörjad|2h 55min(11:40-12:40, 13:10-15:15)|
 |||Summa: |?|
 |||Tid totalt i projektet|-|
