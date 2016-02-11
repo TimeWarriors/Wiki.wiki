@@ -20,9 +20,11 @@
 ||5/2 - Skrev peer review med alla förrutom Anton eftersom han var tvungen att dra hem. Skickade också in den efter att vi var klara.|---|3h 30min (10:00-13:30)|
 |||Summa: |20h 45min|
 |…|…|…|…|
-|Vecka 6(Iteration 3)|8/2 - Handledar möte|---|15min(9:15-9:30)|
+|Vecka 6(Iteration 3)|8/2 - Handledarmöte|---|15min(9:15-9:30)|
 ||8/2 - IFTTT_Rest api: Började med att förstå hur IFTTT anropen fungerar och hur de görs, därefter börjad jag skriva själva API:er. Hade lite problem i början med att få API:et att köras lokalt men sen gick det snabbt. Jobbade med krav 1 och 2.  Båda är "klara" men har inte testats ännu eftersom vi inte vet hur Johan vill hosta API:et, det slutliga kommer att göras imorgon då jag också hoppas på att kunna testa det. Skrev också en guide för hur man gör när man ska conneta ett IFTTT event till API:et och vad som behövs skickas med.|Påbörjad|4h (9:30-13:30)|
 ||9/2 - Diskussioner om uppbyggnad, vi gick igenom kundmöte, haft diskussioner med Johan som grupp och planer har ändrats ganska drastiskt, det visar sig att vi ska skita i Adobe Connect och blink lampan i papperskorgen. |---|1h 5min(11:20 - 11:40, 15:15-16:00)|
 ||9/2 - (IFTTT REST api)Började skriva test kod för restAPI:et, hittade en bugg då för någon anledning så är min req.body ett tomt obj. Har verkligen problem med detta just nu då jag fortfarande inte listat ut varför och det börjar gå mig på nerverna.|Påbörjad|2h 55min(11:40-12:40, 13:10-15:15)|
+||11/2 - (IFTTT REST api)Fortsatte att jobba med buggen jag hade då req.body var tom. Gav upp på att köra med en json body och kör ist parametrar i url'en. Kan nu testa API:et med ett test script.|Klar|2h 20min (11:10-12:40, 13:10-14:00)|
+||11/2 - (Närvaro klient) - Började fundera över hur man skulle kunna bygga upp en bra prototyp och skrev några enkla kommandon som jag testade och testade att göra lite olika ajax anrop. Jonas hjälpte till att skapa strukturne.|---|2h 15min (14:00-16:15)|
 |||Summa: |?|
 |||Tid totalt i projektet|-|
