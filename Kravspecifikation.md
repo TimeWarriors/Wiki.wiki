@@ -66,6 +66,9 @@
 
 **Närvaro klient**
 
+<u>Beroende utav riskerna (ID): <u/>
+
+|----|-------|------|----------:|----------:|
 |1 - Display|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.
 
 ***
