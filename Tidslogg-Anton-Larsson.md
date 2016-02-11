@@ -54,5 +54,6 @@ Iteration 3, vecka 6
 |8/2|Handledarmöte|Hade möte där vi fick feedback av handledaren|9:15 - 9:30|0.25|
 |8/2|Fortsatt arbete med projekt|Idag jobbade jag vidare med att se till att dokumentationen såg bra ut och hjälpte även Lucas och Richard med deras kod|9:30 - 13:30|4|
 |9/2|Kundmöte|Vi hade kundmöte med Johan Leitet och fick lite nya idéer och feedback, vi ska även visa en domo för honom senare under dagen|10:15 - 10:45|0.5|
-||||Summa|4.75h|
+|9/2|Arbete med projekt|Idag under kundmötet så kom kunden med lite mer specifikt hur han ville att övergångarna i lampan skulle vara.Han ville ha en fin övergång och inte en plötsligt byte. Han nämnde att han ville ha ett nytt sätt istället för blinken. Allt ska vara samma funktion men ska skrivas mot en bildskärm med ett grönt eller rött ljus bakom om personen är i skolan eller inte.|11:00 - 16:00|5|
+||||Summa|9.75h|
 ||||Tid totalt i projektet|36 timmar och 15 min|
