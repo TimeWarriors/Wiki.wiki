@@ -29,5 +29,5 @@
 ||12/2 - (Möte med gruppen) Vi möttes upp för att snabbt gå igenom vad vi har gjort denna veckan och hur vi ligger till med de uppdaterade kraven.|---|45min(11:40-12:25)|
 ||12/2 - (IFTTT rest API) Jag och anton bröt ut userData från settings filen och gjorde en ny settings fil som rest apiet nu är skrivet emot, samt så sparar vi värden som presence eftersom vi ska göra en klient ist för att anvädna blink lampan.|Klar|55min(12:25-13:20)|
 ||12/2 - (IFTTT rest API) Richard tipsade om att använda web sockets till api:et, jag hade ingen aningin om vad det redigt var för något. Kollade upp en guide och implementerade det så att nu kan vi uppdatera div:arna i real tid via socket.js scriptet i klienten.|Klar|2h 5min(14:00-16:05)|
-|||Summa: |?|
+|||Summa: |16h 35min|
 |||Tid totalt i projektet|-|
