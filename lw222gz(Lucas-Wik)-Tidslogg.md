@@ -26,5 +26,8 @@
 ||9/2 - (IFTTT REST api)Började skriva test kod för restAPI:et, hittade en bugg då för någon anledning så är min req.body ett tomt obj. Har verkligen problem med detta just nu då jag fortfarande inte listat ut varför och det börjar gå mig på nerverna.|Påbörjad|2h 55min(11:40-12:40, 13:10-15:15)|
 ||11/2 - (IFTTT REST api)Fortsatte att jobba med buggen jag hade då req.body var tom. Gav upp på att köra med en json body och kör ist parametrar i url'en. Kan nu testa API:et med ett test script.|Klar|2h 20min (11:10-12:40, 13:10-14:00)|
 ||11/2 - (Närvaro klient) - Började fundera över hur man skulle kunna bygga upp en bra prototyp och skrev några enkla kommandon som jag testade och testade att göra lite olika ajax anrop. Jonas hjälpte till att skapa strukturne.|---|2h 15min (14:00-16:15)|
+||12/2 - (Möte med gruppen) Vi möttes upp för att snabbt gå igenom vad vi har gjort denna veckan och hur vi ligger till med de uppdaterade kraven.|---|45min(11:40-12:25)|
+||12/2 - (IFTTT rest API) Jag och anton bröt ut userData från settings filen och gjorde en ny settings fil som rest apiet nu är skrivet emot, samt så sparar vi värden som presence eftersom vi ska göra en klient ist för att anvädna blink lampan.|Klar|55min(12:25-13:20)|
+||12/2 - (IFTTT rest API) Richard tipsade om att använda web sockets till api:et, jag hade ingen aningin om vad det redigt var för något. Kollade upp en guide och implementerade det så att nu kan vi uppdatera div:arna i real tid via socket.js scriptet i klienten.|Klar|2h 5min(14:00-16:05)|
 |||Summa: |?|
 |||Tid totalt i projektet|-|
