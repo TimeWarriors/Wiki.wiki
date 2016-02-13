@@ -68,6 +68,7 @@ Iteration 3, vecka 6
 |11/2|Individuellt/Research|Gjorde research på de andra gruppmedlemmarnas problem för att hjälpa dom.|12:30 - 14:00|1.5|
 |11/2|Grupparbete|Vi gick igenom feedback som vi hade fått ifrån en annan grupp.|14:00 - 14:45|0.75|
 |12/2|Gruppmöte|Vi gick igenom hur långt varje ansvarsområde hade kommit & vi diskuterade även fram en lösning på buggen/problemet som vi kom fram till under veckan. Detta gjordes för att få fram en konkret lösning som alla var med på.|11:00- 13:00|2|
+|13/2|Individuellt|Implementerade kod på klient-sidan för IFTTT, samt att jag satt & bråka med GitHub(löst sig nu)|12:15- 16:00|3.75|
 |…|…|…|…|…|
 ||||Summa|-|
 ||||Tid totalt i projektet|47.25|
