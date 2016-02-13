@@ -58,8 +58,16 @@ Iteration 3, vecka 6
 
 |Datum|Uppgift|Notis|Klockan|Tid(h)|
 |----|-------|------|------|----------:|
-|8/2|Handledarmöte|Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna|09:15 - 09:30|0.25|
+|8/2|Handledarmöte|Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna.|09:15 - 09:30|0.25|
 |8/2|Grupparbete/Research|Diskuterade nya features till system, samt så gjorde jag research på streamingtjänsterna som vi ska jobba mot.|09:30 - 13:15|3.75|
+|9/2|Kundmöte|Vi gick igenom med kunden hur långt vi hade kommit & kom även med ideér som vi hade kommit fram till. Kunden tyckte dessa var bra & godkände ideérna som nya krav. Vi fick även nya krav som kunden hade tänkt på själv.|10:15 - 10:45|0.5|
+|9/2|Gruppmöte|Vi gick igenom kundmötet med gruppen & diskuterade de nya kraven.|10:45 - 12:00|1.25|
+|9/2|Individuellt|Börja implementera kod för de nya kraven.|12:00 - 13:30|1.5|
+|9/2|Individuellt|Gruppen upptäckte en bugg eller ett problem som skulle uppstå om vi fortsatte att koda på den ingågna vägen. Jag började då anteckna lösningar & gjorde beräkningar på hur vi skulle lösa problemet.|13:30 - 15:00|1.5|
+|9/2|Kundmöte|Kunden besökte oss för att se en demo på vad vi har åstadkommit. Vi diskuterade även på olika lösningar & problem med kunden. |15:00 - 16:30|1|
+|11/2|Individuellt/Research|Gjorde research på de andra gruppmedlemmarnas problem för att hjälpa dom.|12:30 - 14:00|1.5|
+|11/2|Grupparbete|Vi gick igenom feedback som vi hade fått ifrån en annan grupp.|14:00 - 14:45|0.75|
+|12/2|Gruppmöte|Vi gick igenom hur långt varje ansvarsområde hade kommit & vi diskuterade även fram en lösning på buggen/problemet som vi kom fram till under veckan. Detta gjordes för att få fram en konkret lösning som alla var med på.|11:00- 13:00|2|
 |…|…|…|…|…|
 ||||Summa|-|
 ||||Tid totalt i projektet|47.25|
