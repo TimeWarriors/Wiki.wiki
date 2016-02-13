@@ -49,3 +49,19 @@
 |…|…|…|…|
 |||Summa|20h 15m|
 |||Tid totalt i projektet|39h 15m|
+
+***
+#Iteration 2 () 
+|Krav|Datum|Beskrivning|Tid|
+|----|-------|------|----------:|
+||8/2|handledarmöte|9:15-9:30(15m)|
+||8/2|flyttade över lighthandler till timelamp. Diskutterat ifttt rest api med Lucas. Försökt hitta om man kan hitta status på en connect stream, men precis som för Lucas och Wictor så hittar jag inte mycket om det.|9:30-13:15(3h 45m)|
+||9/2|Gruppmöte om vad som sades under kundmötet|11:00-11:40(40m)|
+|Philips Hue - 1|9/2|transitiontime behöver nu skickas in när man ändrar färg på philips hue lampan. Detta för en snyggare fade. |11:40-12:00(20m)|
+|Philips Hue - 1|9/2|Efter att ha fått två lampor att testa mot samtidigt istället för bara en så har jag upptäckt en bugg med mina intervals i lightHandlern(specifikt i varningsblink-funktionen) denna har jag nu åtgärdat. Även skapat lite testkod och testat allt eftersom kunden ska komma och kolla på vad vi har gjort|13:00-15:00(2h)|
+||9/2|Johan och Jacob har nu varit här och diskuterat med oss om hur saker och ting ska göras. Vi ha bollat ideér lite fram och tillbaka och vi har kommit fram till att vi ska slopa att försöka bygga mot connect-streamen och istället lägga fokus på livecoding och lnu live. Vi vet nu också att vi inte ska ha några blink lampor för status på läraren och gruppen kände därför att den inte var något viktigt att lägga fokus på då. Tog därför bort koden mot blink i lighthandler för att den blir onödig och tar onödig plats om den inte används.|15:15-16:00(45m)|
+||10/2|kollat lite på kalturas api(för lnu live). Får via deras debug sida ut om en stream är online eller ej men förstår inte hur detta ska läggas över till vår kod. Hittar frameworket men hittar inte hur man använder det|13:45-14:15(30m)|
+|||||
+|…|…|…|…|
+|||Summa|20h 15m|
+|||Tid totalt i projektet|39h 15m|
