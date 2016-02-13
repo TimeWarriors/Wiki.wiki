@@ -69,5 +69,5 @@
 ||12/2|nytt script för att hämta vad det ska vara för färg när det är x minuter kvar till nästa block på schemat. Många olika uträkningar har gjorts och vi verkar nu fått fram en som fungerar. Testat så att det fungerar ganska mycket|13:15-15:30(2h 15m)|
 ||13/2|Uppdaterat testdokumentation.|15:00-15:15(15m)|
 |…|…|…|…|
-|||Summa||
-|||Tid totalt i projektet||
+|||Summa|16|
+|||Tid totalt i projektet|55h 15m|
