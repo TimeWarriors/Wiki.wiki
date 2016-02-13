@@ -51,7 +51,7 @@
 |||Tid totalt i projektet|39h 15m|
 
 ***
-#Iteration 2 () 
+#Iteration 3 () 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||8/2|handledarmöte|9:15-9:30(15m)|
@@ -61,7 +61,13 @@
 |Philips Hue - 1|9/2|Efter att ha fått två lampor att testa mot samtidigt istället för bara en så har jag upptäckt en bugg med mina intervals i lightHandlern(specifikt i varningsblink-funktionen) denna har jag nu åtgärdat. Även skapat lite testkod och testat allt eftersom kunden ska komma och kolla på vad vi har gjort|13:00-15:00(2h)|
 ||9/2|Johan och Jacob har nu varit här och diskuterat med oss om hur saker och ting ska göras. Vi ha bollat ideér lite fram och tillbaka och vi har kommit fram till att vi ska slopa att försöka bygga mot connect-streamen och istället lägga fokus på livecoding och lnu live. Vi vet nu också att vi inte ska ha några blink lampor för status på läraren och gruppen kände därför att den inte var något viktigt att lägga fokus på då. Tog därför bort koden mot blink i lighthandler för att den blir onödig och tar onödig plats om den inte används.|15:15-16:00(45m)|
 ||10/2|kollat lite på kalturas api(för lnu live). Får via deras debug sida ut om en stream är online eller ej men förstår inte hur detta ska läggas över till vår kod. Hittar frameworket men hittar inte hur man använder det|13:45-14:15(30m)|
-|||||
+||11/2|Vi har upptäckt en bugg som kommer ske när två block på schemat ligger nära varandra. Jag har tänkt ut ett sätt som på papper verkar fungera(uträkning för rgb) som kan motarbeta detta|10:15-12:15(2h)|
+||11/2|Ovanstående lösning fungerade inte. Kom på ett annat sätt som fungerade bättre men färgerna stämde inte riktigt överens när man testade över en längre period så det fick också slopas. Jag, Mathias och Richard diskuterar problemet.|12:30-14:45|
+||11/2|Gjorde en ny funktion i lightHandler som ändrar färg på lampan med en hue-kod istället som är native till philips hue lampan. Detta verkar lösa vårt problem. Det var antagligen något i vår rgb till xy konvertering som inte stämde överens till 100% och därför orsakade problem|14:45-14:45(1h)|
+||11/2|Hjälpte Lucas med strukturen för ifttt-api:t|16:00-16:15(15m)|
+||12/2|Möte med gruppen. Vad har gjorts och vad behöver göras|11:40-12:25(45m)|
+||12/2|nytt script för att hämta vad det ska vara för färg när det är x minuter kvar till nästa block på schemat. Många olika uträkningar har gjorts och vi verkar nu fått fram en som fungerar. Testat så att det fungerar ganska mycket|13:15-15:30(2h 15m)|
+||13/2|Uppdaterat testdokumentation.|15:00-15:15(15m)|
 |…|…|…|…|
-|||Summa|20h 15m|
-|||Tid totalt i projektet|39h 15m|
+|||Summa||
+|||Tid totalt i projektet||
