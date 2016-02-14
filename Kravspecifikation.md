@@ -87,7 +87,11 @@
 
 
 
-### BLINK LAMPAN HAR BLIVIT UTESLUTET IFRÅN PROJEKTET PGA. KUND KRAV UPPDATERINGAR UNDER ITERATION 3.
+
+### Uteslutna krav
+Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det hela ska funka.
+
+**Blink lampan har blivit utesluten för att kunden vill nu istället ha en klientsida med statusar istället för en tavla med blink lampor på. (Skedde ur Iteration 3.)**
 <strike>**Blink(1) mk2**</strike>
 
 <strike><u>Beroende utav riskerna (ID): 9, 11</u></strike>
