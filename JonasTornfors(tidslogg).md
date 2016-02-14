@@ -51,7 +51,7 @@
 |||Tid totalt i projektet|39h 15m|
 
 ***
-#Iteration 3 () 
+#Iteration 3 (17h) 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||8/2|handledarmöte|9:15-9:30(15m)|
