@@ -47,5 +47,5 @@ Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 **IFTTT REST api**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
-|-----|-----|--------|-----------|----------:|-------|
+|-----|--------------:|--------|-----------|----------:|-------|
 |app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.)Det förväntade resultatet är att presence statusen ändras när test scriptet körs till det värdet man skickade in.|Lyckades.|Fungerar|12/2|LW|
