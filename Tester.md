@@ -43,3 +43,9 @@ Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
 |-----|-----|--------|-----------|----------:|-------|
 |getColor(startTime, endTime, currentTime, startColor, endColor)|Med korrekt inskickade parametrar bör denna funktion returnera ett färgvärde av typen hue. Denna färgkod ska vara av samma färg som om man låtit lampan fadea från starttiden tills den tid som är nu(currentTime som är tid kvar tills endtime).|Efter inskickade parametrar och sen testningar i lightHandlern genom att sätta en lampa som om den redan fadeat i 4 sekunder samt en timeout på 4 sekunder för att återuppta efter 4 sekunder och den andra att fadea över 10 så har lamporna efter 4 sekunder samma färg och fadear tillsammans över till slutfärgen. Färgen kan jag inte utskilja och det verkar därför fungera.|fungerar|2016-02-12|JT|
+
+**IFTTT REST api**
+
+|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
+|-----|-----|--------|-----------|----------:|-------|
+|app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.)Det förväntade resultatet är att presence statusen ändras när test scriptet körs till det värdet man skickade in.|Lyckades.|Fungerar|12/2|LW|
