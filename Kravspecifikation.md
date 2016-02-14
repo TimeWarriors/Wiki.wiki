@@ -9,7 +9,7 @@
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|<strike>1 – Lyser|Lampan ska kunna lysa i olika färger|Klart</strike>|
+|<strike>1 – Lyser|<strike>Lampan ska kunna lysa i olika färger|<strike>Klart|
 |<strike>2 – Hantering</strike>|Lampan styrs utifrån Slacks position hantering|Skrapat efter diskussion med kund|
 |3 - Icke närvarande|Lampan lyser röd om personen den är länkad till inte är närvarande.|Ej påbörjat|
 |<strike>4 – Start</strike>|Lampan startas igen på morgonen på en satt tid|Skrapat efter diskussion med kund|
