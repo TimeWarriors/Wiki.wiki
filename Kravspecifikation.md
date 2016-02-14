@@ -10,10 +10,10 @@
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
 |<strike>1 – Lyser|<strike>Lampan ska kunna lysa i olika färger|<strike>Klart|
-|<strike>2 – Hantering</strike>|Lampan styrs utifrån Slacks position hantering|Skrapat efter diskussion med kund|
-|3 - Icke närvarande|Lampan lyser röd om personen den är länkad till inte är närvarande.|Ej påbörjat|
-|<strike>4 – Start</strike>|Lampan startas igen på morgonen på en satt tid|Skrapat efter diskussion med kund|
-|5 - ID|Lampan ska ha ett ID|Ej påbörjat|
+|<strike>2 – Hantering</strike>|<strike>Lampan styrs utifrån Slacks position hantering|<strike>Skrapat efter diskussion med kund|
+|<strike>3 - Icke närvarande|<strike>Lampan lyser röd om personen den är länkad till inte är närvarande.|<strike>Ej påbörjat|
+|<strike>4 – Start</strike>|<strike>Lampan startas igen på morgonen på en satt tid|Skrapat efter diskussion med kund|
+|<strike>5 - ID|<strike>Lampan ska ha ett ID|<strike>Ej påbörjat|
 
 **Philips hue**
 
