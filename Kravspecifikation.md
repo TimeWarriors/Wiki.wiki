@@ -5,11 +5,11 @@
 ## BLINK LAMPAN HAR BLIVIT UTESLUTET IFRÅN PROJEKTET PGA. KUND KRAV UPPDATERINGAR.
 <strike>**Blink(1) mk2**</strike>
 
-<u>Beroende utav riskerna (ID): 9, 11</u>
+<strike><u>Beroende utav riskerna (ID): 9, 11</u></strike>
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – Lyser|Lampan ska kunna lysa i olika färger|Klart|
+|<strike>1 – Lyser|Lampan ska kunna lysa i olika färger|Klart</strike>|
 |<strike>2 – Hantering</strike>|Lampan styrs utifrån Slacks position hantering|Skrapat efter diskussion med kund|
 |3 - Icke närvarande|Lampan lyser röd om personen den är länkad till inte är närvarande.|Ej påbörjat|
 |<strike>4 – Start</strike>|Lampan startas igen på morgonen på en satt tid|Skrapat efter diskussion med kund|
