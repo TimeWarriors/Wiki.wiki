@@ -3,6 +3,7 @@
 ### Hög Prio
  
 **Blink(1) mk2**
+## BLINK LAMPAN HAR BLIVIT UTESLUTET IFRÅN PROJEKTET PGA. KUND KRAV UPPDATERINGAR.
 
 <u>Beroende utav riskerna (ID): 9, 11</u>
 
