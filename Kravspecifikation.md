@@ -2,18 +2,7 @@
 
 ### Hög Prio
  
-### BLINK LAMPAN HAR BLIVIT UTESLUTET IFRÅN PROJEKTET PGA. KUND KRAV UPPDATERINGAR UNDER ITERATION 3.
-<strike>**Blink(1) mk2**</strike>
 
-<strike><u>Beroende utav riskerna (ID): 9, 11</u></strike>
-
-|Krav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|<strike>1 – Lyser|<strike>Lampan ska kunna lysa i olika färger|<strike>Klart|
-|<strike>2 – Hantering</strike>|<strike>Lampan styrs utifrån Slacks position hantering|<strike>Skrapat efter diskussion med kund|
-|<strike>3 - Icke närvarande|<strike>Lampan lyser röd om personen den är länkad till inte är närvarande.|<strike>Ej påbörjat|
-|<strike>4 – Start</strike>|<strike>Lampan startas igen på morgonen på en satt tid|<strike>Ej påbörjat|
-|<strike>5 - ID|<strike>Lampan ska ha ett ID|<strike>Ej påbörjat|
 
 **Philips hue**
 
@@ -95,6 +84,21 @@
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
 |1 – Livecoding stream status|Läsa statusen av en föreläsnigns stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
+
+
+
+### BLINK LAMPAN HAR BLIVIT UTESLUTET IFRÅN PROJEKTET PGA. KUND KRAV UPPDATERINGAR UNDER ITERATION 3.
+<strike>**Blink(1) mk2**</strike>
+
+<strike><u>Beroende utav riskerna (ID): 9, 11</u></strike>
+
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|<strike>1 – Lyser|<strike>Lampan ska kunna lysa i olika färger|<strike>Klart|
+|<strike>2 – Hantering</strike>|<strike>Lampan styrs utifrån Slacks position hantering|<strike>Skrapat efter diskussion med kund|
+|<strike>3 - Icke närvarande|<strike>Lampan lyser röd om personen den är länkad till inte är närvarande.|<strike>Ej påbörjat|
+|<strike>4 – Start</strike>|<strike>Lampan startas igen på morgonen på en satt tid|<strike>Ej påbörjat|
+|<strike>5 - ID|<strike>Lampan ska ha ett ID|<strike>Ej påbörjat|
 
 
 	
