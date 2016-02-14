@@ -54,6 +54,10 @@
 |1 - ID|2, 3, 5|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Påbörjat (Ej testat)|
 |2 - Skicka status|2, 3, 5|API:et ska kunna skicka en status som representerar en användares närvaro.|Påbörjat (Ej testat)|
 
+***
+
+### Låg Prio
+
 **Närvaro klient**
 
 <u>Beroende utav riskerna (ID): <u/>
@@ -63,19 +67,6 @@
 |1.A - Display|--|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Påbörjad|
 |1.B - Display|--|Om en användare har en föreläsning och är i skolan så ska den personen få en gul status som indikerar att de är i skolan men inte tillgänglig.|---|
 
-***
-
-### Låg Prio
-
-**Adobe Connect**
-
-<u>Beroende utav riskerna (ID): 10</u>
-
-|Krav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1 – Status av skärmdelning|Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|(forskning)Påbörjat|
-|2 - Status av ljuddelning|Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|Ej påbörjat|
-
 
 **Livecoding.tv**
 
@@ -83,8 +74,9 @@
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – Livecoding stream status|Läsa statusen av en föreläsnigns stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
-
+|1 – Livecoding stream status|Läsa statusen av en föreläsnings stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
+|2.A - Läsa chatt|Läsa av meddelande ifrån chatten i en stream.|---|
+|2.B - Läsa hashtags|I de lästa meddelanderna så ska man kunna läsa av speciella hashtags som i tur ska ha effekt på lamporna.|---|
 
 
 
@@ -104,5 +96,15 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 |<strike>4 – Start</strike>|<strike>Lampan startas igen på morgonen på en satt tid|<strike>Ej påbörjat|
 |<strike>5 - ID|<strike>Lampan ska ha ett ID|<strike>Ej påbörjat|
 
+
+**Adobe Connect har blivit uteslutet pga. uppdaterade kund krav då de använder flash och vår kund skrattade lite år idén att folk fortfarande kommer använda flash 2018 då detta projektet ska installeras.**
+<strike>**Adobe Connect**
+
+<strike><u>Beroende utav riskerna (ID): 10</u>
+
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|<strike>1 – Status av skärmdelning|<strike>Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|<strike>(forskning)Påbörjat|
+|<strike>2 - Status av ljuddelning|<strike>Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|<strike>Ej påbörjat|
 
 	
