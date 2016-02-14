@@ -6,7 +6,8 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |Möte|Handledarmöte|---|6h|?|
 |Dokumentation/ Forskning/ Prototyp|Tidssamling för forskning samt dokumentationen för gruppen|---|20h|?|
 |IFTTT REST api: 1 - ID och 2 - Skicka status|Starta att göra ett REST api som lärare kan kalla på via IFTTT, siktar på att vara klara med det.|Påbörjat|40h|?|
-|TimeLamp: Fortsättning följet.|Specifieras nästa vecka efter diskussion nästa vecka om krav.|---|60h|?|
+|TimeLamp: Omstrukturering |Efter diskussion med kunden och en bugg som vi kommer stöta på så måste den kod vi har omstruktureras. |---|60h|?|
+|LightHandler: nya funktioner|Efter diskussion med kunden så inser vi nu att det behöver finnas en snyggare fade mellan två färger. |klart|5h|6h 35m|
 |…|…|…|…|…|
-|||Summa|127h 30min|?|
+|||Summa|132h 30min|?|
 |||Tid totalt i projektet||?|
