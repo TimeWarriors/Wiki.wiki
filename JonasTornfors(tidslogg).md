@@ -68,6 +68,7 @@
 ||12/2|Möte med gruppen. Vad har gjorts och vad behöver göras|11:40-12:25(45m)|
 ||12/2|nytt script för att hämta vad det ska vara för färg när det är x minuter kvar till nästa block på schemat. Många olika uträkningar har gjorts och vi verkar nu fått fram en som fungerar. Testat så att det fungerar ganska mycket|13:15-15:30(2h 15m)|
 ||13/2|Uppdaterat testdokumentation.|15:00-15:15(15m)|
+||14/2|Lucas och jag har uppdaterat dokumentation och även påbörjat nästa veckas iterationsplan. Vi behöver andras input om tidsestimering|19:00-20:00(1h)|
 |…|…|…|…|
-|||Summa|16|
-|||Tid totalt i projektet|55h 15m|
+|||Summa|17|
+|||Tid totalt i projektet|56h 15m|
