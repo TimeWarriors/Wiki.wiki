@@ -51,3 +51,14 @@ Iteration 2, vecka 5
 |…|…|…|…|…|
 ||||Summa|20|
 ||||Tid totalt i projektet|35|
+
+
+Iteration 4, vecka 6
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|8/2|Handledning|Grupp handledning|09:15 - 09:30|15min|	
+|1/2|Arbete|Arbetat med att refakturera timelamp|11:00 - 17:00|30min|	
+|…|…|…|…|…|
+||||Summa|20|
+||||Tid totalt i projektet|35|
