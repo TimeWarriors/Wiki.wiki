@@ -72,3 +72,15 @@ Iteration 3, vecka 6
 |…|…|…|…|…|
 ||||Summa|17.75|
 ||||Tid totalt i projektet|65|
+
+Iteration 4, vecka 7
+
+|Datum|Uppgift|Notis|Klockan|Tid(h)|
+|----|-------|------|------|----------:|
+|15/2|Handledarmöte|Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna.|09:15 - 09:45|0.5|
+|15/2|Individuellt|Ändrade med CSS på klient-sidan för IFTTT Rest_API|09:45 - 12:00|2.25|
+|15/2|Individuellt|Provade IFTTT Rest_API mot en server(har bara provat mot localhost innan)|12:00 - 15:00|3|
+|15/2|Individuellt|Sammanställde allas tidsloggar för förra veckan|15:00 - 15:15|0.25|
+|…|…|…|…|…|
+||||Summa|17.75|
+||||Tid totalt i projektet|65|
