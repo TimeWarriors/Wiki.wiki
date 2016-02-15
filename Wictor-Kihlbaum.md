@@ -60,10 +60,10 @@
 **Total spenderad tid: 18 Timmar.**
 
 
-<h2>Vecka 6</h2>
+<h2>Vecka 7</h2>
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
-| 15/2 | Handledarmöte med gruppen. | X | 09:15-19:45 | 30 Min |
+| 15/2 | Handledarmöte med gruppen. | X | 09:15-09:45 | 30 Min |
 
 
 **Total spenderad tid: X**
