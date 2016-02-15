@@ -53,7 +53,9 @@ Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
 
 2. Write some great code.
 
-2.1. If it's your first push on a new branch you might need to enter a longer command to successfully push: git push --set-upstream origin branchName
+2.1.A git push on your branch.
+
+2.1.B If it's your first push on a new branch you might need to enter a longer command to successfully push: git push --set-upstream origin branchName
 
 3. Before the merge, make sure the branch is up-to-date with the master branch via a git pull.
    * Step 1: Execute the git pull command while in your sub branch.
