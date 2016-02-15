@@ -47,7 +47,7 @@
 
 <h2>Vecka 6</h2>
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
-| --- | --- | --- | --- | --- |
+| ---: | ---: | ---: | ---: | ---: |
 | 8/2 | Handledarmöte med gruppen. God feedback gavs, vi ligger bra till vad gäller såväl dokumentation som programmering. | X | 09:15-09:45 | 30 Min |
 | 8/2 | Jag programmerade en webbskrapa i syfte att läsa av om en stream är live eller inte. Detta gjorde jag för att Livecoding API:et gav en alltför omständig lösning för detta ändamål. | Livecoding (1) | 10:15-10:45 | 30 Min |
 | 10/2 | För att lyckas komma åt och skrapa ett chat-fönster krävs inloggning. Jag har testat att manuellt försöka GET:a och POST:a de URL:er och cookies som krävs för att komma åt URL:en till chat-meddelandena. Dock utan framgång. | Livecoding (2.A) | 12:15-18:00 | 5 Tim 45 Min |
