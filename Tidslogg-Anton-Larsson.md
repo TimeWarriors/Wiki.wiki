@@ -60,3 +60,11 @@ Iteration 3, vecka 6
 |12/2|Arbete med projekt|Jag ornade de delar i koden som jag behövde göra om och lägga till och la även till en ny json fil som kommer vara till vår klient där lärares närvaro kommer synas.|12:30 - 14:00|1.5|
 ||||Summa|16.75h|
 ||||Tid totalt i projektet|53 timmar|
+
+Iteration 4, vecka 7
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|15/2|Möte med handledaren|Hade möte med handledaren och fick bra feedback om arbetet|9:15 - 9:45|0.5|
+||||Summa|17.25h|
+||||Tid totalt i projektet|53 timmar|
