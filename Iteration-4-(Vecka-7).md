@@ -10,5 +10,6 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |TimeLamp(Philips Hue - 5)|Passivt läge. Vid en tidpunkt på dagen så ska lamporna sättas i ett passivt läge där de inte lyser lika starkt. En annan tidpunkt ska de tas ur passivt läge och då lysa normalt.||||
 |Kaltura - start |En status ska kunna tas ut från lnu lives streamingtjänst.||||
 |IFTTT klient sida|En sida ska skapas där lärarnas status synes. Är de i skolan eller ej och om de är upptagna(har en föreläsning/lektion). Denna ska jobba mot lärarnas scheman och det ifttt api:t som är skapat||||
-|||Summa|132h 30min|?|
+|Enhetstester|Påbörja skapandet av enhetstester.||||
+|||Summa||?|
 |||Tid totalt i projektet||?|
