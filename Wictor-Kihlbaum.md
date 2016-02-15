@@ -56,7 +56,7 @@
 | 12/2 | Gruppmöte där vi gick igenom vad samtliga gjort under veckan samt hur var och en ligger till. | 11:45-12:15 | 30 Min |
 | 12/2 | Jag läser på om Phantom JS och Zombie JS. Jag bestämmer mig för att använda Zombie, då denna är fullt kompatibel med Node JS, och inleder försök med att kombinera denna med "csrf-login"-modulen. | Livecoding (2.A) | 12:30-14:00 | 1 Tim 30 Min |
 | 14/2 | Försök till att kombinera "csrf-login" med "Zombie" har misslyckats. Jag ersätter inloggnings-funktionaliteten som "csrf-login"-modulen gav mig mot enbart "Zombies" funktionalitet. Detta för att möjliggöra att skrapa dynamiskt renderad HTML. Chattens meddelanden renderas nämligen in dynamiskt, dock har jag fortfarande ej lyckats läsa in dessa. | Livecoding (2.A) | 18:00-21:30 | 3 Tim 30 Min |
-----
+********
 **Total spenderad tid: 18 Timmar.**
 
 
