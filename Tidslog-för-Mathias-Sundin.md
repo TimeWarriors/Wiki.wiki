@@ -82,5 +82,5 @@ Iteration 4, vecka 7
 |15/2|Individuellt|Provade IFTTT Rest_API mot en server(har bara provat mot localhost innan)|12:00 - 15:00|3|
 |15/2|Individuellt|Sammanställde allas tidsloggar för förra veckan|15:00 - 15:15|0.25|
 |…|…|…|…|…|
-||||Summa|17.75|
+||||Summa|-|
 ||||Tid totalt i projektet|65|
