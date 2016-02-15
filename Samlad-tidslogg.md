@@ -43,4 +43,18 @@
 |Tid totalt i projektet|225.25|
 
 
+### Iteration 3, vecka 6
+
+|Namn|Tid(tim)|
+|------|----------:|
+|Mathias Sundin|17.75|
+|Jonas Tornfors|17|
+|Lucas Wik|17.5|
+|Anton Larsson|16.75|
+|Richard Söderman|15|
+|Wictor Kihlbaum|18|
+|…|…|
+|Summa|102|
+|Tid totalt i projektet|327.25|
+
 
