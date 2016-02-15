@@ -58,7 +58,11 @@ Iteration 4, vecka 6
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
 |8/2|Handledning|Grupp handledning|09:15 - 09:30|15min|	
-|1/2|Arbete|Arbetat med att refakturera timelamp|11:00 - 17:00|30min|	
+|9/2|gruppmöte|våran kund kom in och pratade lite med oss|15:00 - 16:00|1tim|	
+|10/2|Arbete|Arbetat med att refakturera timelamp|11:00 - 17:00|6tim|	
+|11/2|Arbete|Arbetat med att refakturera timelamp|12:00 - 17:00|5tim|	
+|12/2|gruppmöte|vi hadde ett grupp möte med gruppen för att gå igenom vad folk gjort|11:40 - 12:25|45min|	
+|12/2|gruppmöte|vi hadde ett grupp möte med gruppen för att gå igenom vad folk gjort|14:00 - 17:00|2tim|	
 |…|…|…|…|…|
-||||Summa|20|
-||||Tid totalt i projektet|35|
+||||Summa|15|
+||||Tid totalt i projektet|50|
