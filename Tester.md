@@ -22,7 +22,8 @@ Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 |-----|-----|--------|-----------|----------:|-------|
 |getTodaysSchedule(id)|man får tillbaka dagens schema för det man specificerade |man får ett object med dagens schema|fungerar|2016-02-14|richard söderman|
 |getSchedule(id)|man får tillbaka schemat för det man specificerade|man får ett object med dagens schema|fungerar|2016-02-14|richard söderman|
-|search(id)|man söker på ett rum eller kurs eller något annat och man får tillbaka alla matchande resultat|fungerar|2016-02-14|richard söderman|
+|search(id)|man söker på ett rum eller kurs eller något annat och man får tillbaka alla matchande resultat|man får tillbaka ett object innehållande resultatet man sökte på|fungerar|2016-02-14|richard söderman|
+||||||
 
 **live coding api**
 
