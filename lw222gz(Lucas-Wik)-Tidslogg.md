@@ -31,4 +31,10 @@
 ||12/2 - (IFTTT rest API) Richard tipsade om att använda web sockets till api:et, jag hade ingen aningin om vad det redigt var för något. Kollade upp en guide och implementerade det så att nu kan vi uppdatera div:arna i real tid via socket.js scriptet i klienten.|Klar|2h 5min(14:00-16:05)|
 ||14/2 - (Dokumentation) Jag och Jonas satt å uppdaterade dokumentationen om kraven, tester och påbörjade nästa veckas iterations plan som vi färdigställer imorgon.|---|1h(19:00-20:00)|
 |||Summa: |17h 35min|
+|…|…|…|…|
+|Vecka 7(Iteration 4)|15/2 - handledar möte|---|30min(9:15-9:45)|
+||15/2 - Dokumentation, uppdaterade iterationsplan, test dokumentation mm.|---|1h(9:45-10:45)|
+||15/2 - Enhetstester, uppdaterade mitt test script så att det inte är i behov utav manuell testning, det enda som behövs är att scriptet körs.|---|2h 15min(10:45-13:00)|
+||15/2 - IFTTT/TimeLamp, började fundera över hur man ska göra den här busy saken och tror att göra det till sin egna modul lär bli enklast, har kollat runt lite på richards kod, gjort en branch och ett script jag knappt börjat skriva i.|Påbörjat|1h 15min(13:00-14:15)| 
+|||Summa: |?|
 |||Tid totalt i projektet|-|
