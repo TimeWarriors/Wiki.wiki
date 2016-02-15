@@ -20,15 +20,16 @@ Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
 |-----|-----|--------|-----------|----------:|-------|
-||||||
-||||||
+|getRoomSchedule(id)|man får tillbaka dagens schema för det man specificerade |man får ett object med dagens schema|fungerar|2016-02-14|richard söderman|
+|getSchedule(id)|man får tillbaka schemat för det man specificerade|man får ett object med dagens schema|fungerar|2016-02-14|richard söderman|
+|search(id)|man söker på ett rum eller kurs eller något annat och man får tillbaka alla matchande resultat|fungerar|2016-02-14|richard söderman|
 
 **live coding api**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
 |-----|-----|--------|-----------|----------:|-------|
-|getTodaysRoomSchedule(roomId)|man får tillbaka dagens schema för rummet man specificerade |man får ett object med dagens schema|fungerar|2016-02-08||
-|getRoomSchedule(roomId)|man får tillbaka schemat för rummet man specificerade|man får ett object med dagens schema|fungerar|2016-02-08||
+||||||
+||||||
 
 **timeLamp**
 
