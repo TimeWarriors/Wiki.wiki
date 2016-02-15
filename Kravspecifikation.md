@@ -45,15 +45,7 @@
 |6 - Settings för krav 5|3|Settings fil för modul krav 5.|Klar|
 
 
-**IFTTT REST api**
 
-<u>Beroende utav riskerna (ID): 13<u/>
-
-|Krav|Baskrav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1 - ID|2, 3, 5|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Påbörjat (Ej testat)|
-|2 - Skicka status|2, 3, 5|API:et ska kunna skicka en status som representerar en användares närvaro.|Påbörjat (Ej testat)|
-|3 - Busy status|2, 3, 5|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Ej påbörjad|
 
 ***
 
@@ -67,6 +59,17 @@
 |----|-------|------|----------:|----------:|
 |1.A - Display|--|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Påbörjad|
 |1.B - Display|--|Om en användare har en föreläsning och är i skolan så ska den personen få en gul status som indikerar att de är i skolan men inte tillgänglig.|---|
+
+
+**IFTTT REST api**
+
+<u>Beroende utav riskerna (ID): 13<u/>
+
+|Krav|Baskrav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 - ID|2, 3, 5|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Påbörjat (Ej testat)|
+|2 - Skicka status|2, 3, 5|API:et ska kunna skicka en status som representerar en användares närvaro.|Påbörjat (Ej testat)|
+|3 - Busy status|2, 3, 5|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Ej påbörjad|
 
 
 **Livecoding.tv**
