@@ -14,3 +14,12 @@
 * <strike>En elev vill prata med en lärare och kollar därför på tavlan där lamporna lyser beroende på om lärarna är tillgängliga eller ej.
  * Lampan fungerar inte och eleven vet inte om läraren är tillgänglig eller ej -> fail
  * Läraren informerar inte systemet att dem är i/lämnat skolan och lampan visar då fel status -> fail</strike>
+
+
+##Slack
+###Use case 1
+ * 1 En lärare håller en föreläsning ser en kommentar på en skärm i klassrummer
+ * 1.A Det är en kommentar med en #? som indikerar en fråga som läraren gör sitt bästa att svara på. -> Success.
+ * 1.B Det är en kommentar med en #! som indikerar ett problem med streamen, läraren gör sitt bästa för att ta hand om situationen. -> Success.
+ * 1.C Läraren är blind och ser inte kommentaren. -> Fail.
+ * 1.D Skärmen är trasig och läraren ser inte kommentaren. -> Fail.
