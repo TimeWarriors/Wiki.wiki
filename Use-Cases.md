@@ -9,8 +9,8 @@
  * Lampan fungerar ej och läraren vet ej om allt är som det ska -> fail
  * Lampan informerar inte korrekt. Läraren förlitar sig för mycket på lampan och tror att allt är som det ska -> fail
 
-##Blink(1) mk2
+<strike>##Blink(1) mk2
 ###Use case 1
 * En elev vill prata med en lärare och kollar därför på tavlan där lamporna lyser beroende på om lärarna är tillgängliga eller ej.
  * Lampan fungerar inte och eleven vet inte om läraren är tillgänglig eller ej -> fail
- * Läraren informerar inte systemet att dem är i/lämnat skolan och lampan visar då fel status -> fail
+ * Läraren informerar inte systemet att dem är i/lämnat skolan och lampan visar då fel status -> fail</strike>
