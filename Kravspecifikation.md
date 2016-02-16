@@ -77,7 +77,7 @@
 |----|-------|------|----------:|----------:|
 |1 - ID|2, 3, 5|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Klart|
 |2 - Skicka status|2, 3, 5|API:et ska kunna skicka en status som representerar en användares närvaro.|Klart|
-|3 - Busy status|2, 3, 5|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Ej påbörjad|
+|3 - Busy status|2, 3, 5|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Påbörjat|
 
 
 
@@ -122,9 +122,9 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-| 1 – Livecoding stream status|Läsa statusen av en föreläsnings stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
-| 2.A - Läsa chatt|Läsa av meddelande ifrån chatten i en stream.|---|
-| 2.B - Läsa hashtags|I de lästa meddelanderna så ska man kunna läsa av speciella hashtags som i tur ska ha effekt på lamporna.|---|
+|<strike> 1 – Livecoding stream status|<strike>Läsa statusen av en föreläsnings stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
+| <strike>2.A - Läsa chatt|<strike>Läsa av meddelande ifrån chatten i en stream.|---|
+|<strike> 2.B - Läsa hashtags|<strike>I de lästa meddelanderna så ska man kunna läsa av speciella hashtags som i tur ska ha effekt på lamporna.|---|
 
 
 
