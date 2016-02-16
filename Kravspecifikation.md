@@ -72,15 +72,7 @@
 |3 - Busy status|2, 3, 5|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Ej påbörjad|
 
 
-**Livecoding.tv**
 
-<u>Beroende utav riskerna (ID): 12</u>
-
-|Krav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1 – Livecoding stream status|Läsa statusen av en föreläsnings stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
-|2.A - Läsa chatt|Läsa av meddelande ifrån chatten i en stream.|---|
-|2.B - Läsa hashtags|I de lästa meddelanderna så ska man kunna läsa av speciella hashtags som i tur ska ha effekt på lamporna.|---|
 
 
 
@@ -112,5 +104,18 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 |----|-------|------|----------:|----------:|
 |<strike>1 – Status av skärmdelning|<strike>Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|<strike>(forskning)Påbörjat|
 |<strike>2 - Status av ljuddelning|<strike>Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|<strike>Ej påbörjat|
+
+
+**'placeholder'Livecoding.tv har blivit stryket för att en 45 åring satt och spammade en kanal med kukar.**
+
+**<strike>Livecoding.tv</strike>**
+
+<u><strike>Beroende utav riskerna (ID): 12</strike></u>
+
+|Krav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1 – Livecoding stream status|Läsa statusen av en föreläsnings stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
+|2.A - Läsa chatt|Läsa av meddelande ifrån chatten i en stream.|---|
+|2.B - Läsa hashtags|I de lästa meddelanderna så ska man kunna läsa av speciella hashtags som i tur ska ha effekt på lamporna.|---|
 
 	
