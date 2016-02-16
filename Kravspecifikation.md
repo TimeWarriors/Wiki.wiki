@@ -120,10 +120,13 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 
 <u><strike>Beroende utav riskerna (ID): 12</strike></u>
 
+<strike>
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|<strike> 1 – Livecoding stream status|Läsa statusen av en föreläsnings stream på livecoding.tv med hjälp utav <strike>livecoding.tv's API|---|<strike>
-| 2.A - Läsa chatt|Läsa av meddelande ifrån chatten i en stream.|---|<strike>
-| 2.B - Läsa hashtags|I de lästa meddelanderna så ska man kunna läsa av speciella hashtags som i tur ska ha effekt på <strike>lamporna.|---|<strike>
+| 1 – Livecoding stream status|Läsa statusen av en föreläsnings stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
+| 2.A - Läsa chatt|Läsa av meddelande ifrån chatten i en stream.|---|
+| 2.B - Läsa hashtags|I de lästa meddelanderna så ska man kunna läsa av speciella hashtags som i tur ska ha effekt på lamporna.|---|
+
+</strike>
 
 	
