@@ -23,3 +23,13 @@
  * 1.B Det är en kommentar med en #! som indikerar ett problem med streamen, läraren gör sitt bästa för att ta hand om situationen. -> Success.
  * 1.C Läraren är blind och ser inte kommentaren. -> Fail.
  * 1.D Skärmen är trasig och läraren ser inte kommentaren. -> Fail.
+
+###Use case 2
+ * En i slack chatten spammar och är allmänt irriterande.
+ * Slack bot'n bannar dem under en viss tid och situatioen är omhändetagen. -> Success.
+
+##Närvaro klienten
+###Use case 1 
+ * 1. En elev går till närvaro skärmen för att se om läraren han/hon söker efter.
+ * 2.A Skärmen är avstängd och eleven får inte datan han/hon inte söker efter. -> Fail.
+ * 2.B Skärmen gör sitt jobb och visar statusen av alla registrerade lärare. -> Success.
