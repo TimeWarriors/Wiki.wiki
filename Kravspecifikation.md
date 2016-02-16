@@ -45,7 +45,13 @@
 |6 - Settings för krav 5|3|Settings fil för modul krav 5.|Klar|
 
 
+**Slack Reader**
 
+|Krav|Baskrav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1.A - Läsa chat|8|Kunna läsa av en slack chat i en föreläsnings sal|Påbörjat|
+|1.B - Läsa hashtags|8|Kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|Ej påbörjat|
+|2 - Slack (bot)polis|9|En slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|Ej påbörjat|
 
 ***
 
