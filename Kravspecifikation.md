@@ -75,9 +75,9 @@
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 - ID|2, 3, 5|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Klart|
-|2 - Skicka status|2, 3, 5|API:et ska kunna skicka en status som representerar en användares närvaro.|Klart|
-|3 - Busy status|2, 3, 5|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Påbörjat|
+|1 - ID|3, 5, 10|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Klart|
+|2 - Skicka status|3, 5, 10|API:et ska kunna skicka en status som representerar en användares närvaro.|Klart|
+|3 - Busy status|3, 5, 10|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Påbörjat|
 
 
 
