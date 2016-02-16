@@ -36,5 +36,6 @@
 ||15/2 - Dokumentation, uppdaterade iterationsplan, test dokumentation mm.|---|1h(9:45-10:45)|
 ||15/2 - Enhetstester, uppdaterade mitt test script så att det inte är i behov utav manuell testning, det enda som behövs är att scriptet körs.|---|2h 15min(10:45-13:00)|
 ||15/2 - IFTTT/TimeLamp, började fundera över hur man ska göra den här busy saken och tror att göra det till sin egna modul lär bli enklast, har kollat runt lite på richards kod, gjort en branch och ett script jag knappt börjat skriva i.|Påbörjat|1h 15min(13:00-14:15)| 
+||16/2 - Dokumentation och möte med gruppen, gick igenom kund mötet och uppdaterade dokumentationen med gruppen.|---|1h (10:00-11:00)|
 |||Summa: |?|
 |||Tid totalt i projektet|-|
