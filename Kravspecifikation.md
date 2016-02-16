@@ -106,7 +106,7 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 |<strike>2 - Status av ljuddelning|<strike>Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|<strike>Ej påbörjat|
 
 
-**'placeholder'Livecoding.tv har blivit stryket för att en 45 åring satt och spammade en kanal med kukar.**
+**Livecoding.tv har blivit stryket för att kunden har ändrat sig.**
 
 **<strike>Livecoding.tv</strike>**
 
