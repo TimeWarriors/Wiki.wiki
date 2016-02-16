@@ -65,8 +65,8 @@
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1.A - Display|--|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Påbörjad|
-|1.B - Display|--|Om en användare har en föreläsning och är i skolan så ska den personen få en gul status som indikerar att de är i skolan men inte tillgänglig.|---|
+|1.A - Display|3, 5, 10|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Påbörjad|
+|1.B - Display|3, 5, 10|Om en användare har en föreläsning och är i skolan så ska den personen få en gul status som indikerar att de är i skolan men inte tillgänglig.|---|
 
 
 **IFTTT REST api**
