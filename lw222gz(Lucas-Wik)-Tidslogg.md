@@ -37,5 +37,6 @@
 ||15/2 - Enhetstester, uppdaterade mitt test script så att det inte är i behov utav manuell testning, det enda som behövs är att scriptet körs.|---|2h 15min(10:45-13:00)|
 ||15/2 - IFTTT/TimeLamp, började fundera över hur man ska göra den här busy saken och tror att göra det till sin egna modul lär bli enklast, har kollat runt lite på richards kod, gjort en branch och ett script jag knappt börjat skriva i.|Påbörjat|1h 15min(13:00-14:15)| 
 ||16/2 - Dokumentation och möte med gruppen, gick igenom kund mötet och uppdaterade dokumentationen med gruppen.|---|1h (10:00-11:00)|
+||16/2 - IFTTT rest API (3-Busy status), har börjat skriva scriptet för att sätta en användares status till busy, använder Richards TimeEdit modul för att kunna läsa av ifrån TimeEdit. Har också skaffat kunskap om hur det funkar med node-schedule för att kunna göra events som sker vid en viss tid (läsa in schemat dagligen för att skapa events.). Och efter disskusion i morse så kom vi till slutsatsen att vi inte behövde ha API:et och klienten i samma repo som TimeLamp eftersom de inte längre har en connection när blink lampan togs bort så vi delade upp det i ett nytt repo. Vi kommer nu att arbeta i det repot istället.|Påbörjat|5h(12:25-17:25)|
 |||Summa: |?|
 |||Tid totalt i projektet|-|
