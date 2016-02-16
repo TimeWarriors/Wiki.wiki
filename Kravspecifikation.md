@@ -47,6 +47,8 @@
 
 **Slack Reader**
 
+<u>Beroende utav riskerna (ID): 14<u/>
+
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
 |1.A - Läsa chat|8|Kunna läsa av en slack chat i en föreläsnings sal|Påbörjat|
