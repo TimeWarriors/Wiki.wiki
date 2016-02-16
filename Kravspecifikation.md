@@ -8,14 +8,14 @@
 
 <u>Beroende utav riskerna (ID): 1, 8</u>
 
-|Krav|Beskrivning|Status|
+|Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – Lyser|Lampan ska kunna lysa i olika färger, ändra ljusstyrka och en varnings blink.|Klar|
-|2 – Bokningar/Föreläsningar|Lampan styrs utifrån bokningar och föreläsningar|Ej påbörjat|
-|3 - Live stream|Lampan styrs även utifrån om live streamen skulle brytas|Ej påbörjat|
-|4 – Närliggande bokningar|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
-|5 – Passivt läge/Avstängning|Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|Ej påbörjat|
-|6 - ID|Lampan ska ha ett ID|Klar|
+|1 – Lyser|1, 3, 6, 7|Lampan ska kunna lysa i olika färger, ändra ljusstyrka och en varnings blink.|Klar|
+|2 – Bokningar/Föreläsningar|1, 3, 6, 7|Lampan styrs utifrån bokningar och föreläsningar|Ej påbörjat|
+|3 - Live stream|1, 3, 6, 7|Lampan styrs även utifrån om live streamen skulle brytas|Ej påbörjat|
+|4 – Närliggande bokningar|1, 3, 6, 7|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
+|5 – Passivt läge/Avstängning|1, 3, 6, 7|Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|Ej påbörjat|
+|6 - ID|1, 3, 6, 7|Lampan ska ha ett ID|Klar|
 
 
 **TimeEdit**
