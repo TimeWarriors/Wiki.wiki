@@ -4,10 +4,10 @@
  * Lampan fungerar ej och personen kan inte se om rummet är ledigt eller ej -> fail
  * API:t mot schemat får fel information eller så är schemat inte uppdaterat och lampan kan då visa fel status på rummet -> fail
 
-###Use case 2
-* En lärare håller en föreläsning som ska sändas på nätet och ser via lampan om streamen är ok.
+###<strike>Use case 2
+* <strike>En lärare håller en föreläsning som ska sändas på nätet och ser via lampan om streamen är ok.
  * Lampan fungerar ej och läraren vet ej om allt är som det ska -> fail
- * Lampan informerar inte korrekt. Läraren förlitar sig för mycket på lampan och tror att allt är som det ska -> fail
+ * Lampan informerar inte korrekt. Läraren förlitar sig för mycket på lampan och tror att allt är som det ska -> fail</strike>
 
 ##<strike>Blink(1) mk2
 ###<strike>Use case 1
