@@ -14,8 +14,8 @@
 
 <h2>Vecka 4</h2>
 
-| Datum | Arbete | Klockslag | Spenderad tid |
-| --- | --- | --- | --- |
+| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| --- | --- | --- | --- | --- |
 | 25/1 | Första handledningsmötet har avhandlats. Under mötet gick vi igenom föregående veckas arbete samt gruppens nuvarande läge i arbetet. Vi gick även igenom det arbete som skall utföras för denna vecka. | 09:15-09:45 | 30 Min |
 | 25/1 | Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade även en individuell tidslog för projektet. | 10:00-12:00 | 2 Tim |
 | 26/1 | Rapportläsning av tidigare gruppers projektarbeten. | X | 19:00-20:00 | 1 Tim |
