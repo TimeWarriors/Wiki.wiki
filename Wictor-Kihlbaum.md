@@ -5,7 +5,7 @@
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 19/1 | Kursintroduktion samt gruppindelning. | X | 09:15-10:00 | 45 Min |
-| 20/1 | Första möte med gruppens kontaktperson Johan Leitet. Grundidé presenterades och diskuterades. | 08:15-09:00 | 45 Min |
+| 20/1 | Första möte med gruppens kontaktperson Johan Leitet. Grundidé presenterades och diskuterades. | X | 08:15-09:00 | 45 Min |
 | 20/1 | Gruppmöte med diskussion kring uppläggning av arbete samt rollfördelning. Eventuella risker och problem vilka kan tänkas uppstå under projektets process diskuterades även. | X | 09:00-11:00 | 2 Tim |
 | 21/1 | En projektplan har sammanfattats. En risklista med diverse punkter har påbörjats. Utöver detta har även en allmän diskussion kring nästkommande veckas planer hållits. | X | 13:00-14:30 | 1 Tim 30 Min |
 
