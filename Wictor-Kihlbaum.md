@@ -64,6 +64,9 @@
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 15/2 | Handledarmöte med gruppen. | X | 09:15-09:45 | 30 Min |
+| 16/2 | Gruppmöte där Mathias och Anton gick igenom dagens kontaktmöte. All funktionalitet, så som streamstatus och chatutläsning, för samtliga streaming-tjänster har strukits. För min del innebär detta att stryka arbetet med LiveCoding. | X | 10:00-10:30 | 30 Min |
+| 16/2 | Gruppen redigerar den del av dokumentationen som kräver uppdatering utefter de nya ställda kraven. | X | 10:30-11:15 | 45 Min |
+| 16/2 | Jag påbörjar arbete med Slack-funktionalitet och instudering av Slacks API-dokumentation. Jag lyckas få ut samtliga kanaler med tillhörande information. Jag kan koppla samman kursnamn med tillhörande kanals ID. Jag kan returnera de senaste meddelandena från en specifik kurskanal. |  | 12:30-15:30 | 3 Tim |
 
 
 **Total spenderad tid: X**
