@@ -62,7 +62,7 @@
 
 <h2>Vecka 7</h2>
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
-| --- | --- | --- | --- | --- |
+| --- | ------: | --- | --- | --- |
 | 15/2 | Handledarmöte med gruppen. | X | 09:15-09:45 | 30 Min |
 | 15/2 | Jag fortsätter arbetet med att skrapa de dynamiskt renderade meddelandena. Jag har kommit fram till att Zombie inte löser detta åt mig. Zombie laddar in dynamiskt innehåll, dock bara till en viss gräns. Chat-meddelandena ingår inte i detta. Jag försöker istället med en kombination av PhantomJS och CasperJS som är ett NodeJS UI för PhantomJS då detta egentligen inte är en anpassad modul för NodeJS. CasperJS slutade uppdateras för ca 3 år sedan. Efter detta finner jag modulen JQueroGo vilken kombinerar JQuery, PhantomJS och NodeJS. Modulen verkade riktigt bra, dock fungerade inte detta heller trots direkt kopia av exempelkod. Jag fick svarstatus 426 vid försök till inloggning som har något med WebSockets att göra. Om jag försökte skrapa HTTPS-sidor blev det även fel vid "SSL-handshaking". Jag fortsätter leta efter fler alternativ. | LiveCoding (2.A) | 10:00-18:00 | 8 Tim |
 | 16/2 | Jag fortsätter leta efter alternativ för att skrapa meddelandena. Jag hittar modulen "Horseman" vilken verkar riktigt bra. Det verkar vara en liknande variant av JQueryGo. Modulen är även nyligen uppdaterad. Jag ska testa denna senare idag efter gruppmötet. | LiveCoding (2.A) | 08:00-08:30 | 30 Min |
