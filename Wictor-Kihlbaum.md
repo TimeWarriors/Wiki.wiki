@@ -3,7 +3,7 @@
 <h2>Vecka 3</h2>
 
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
-| ---- | ---- | ----------- | -------- | ------------ |
+| --- | --- | --- | --- | --- |
 | 19/1 | Kursintroduktion samt gruppindelning. | X | 09:15-10:00 | 45 Min |
 | 20/1 | Första möte med gruppens kontaktperson Johan Leitet. Grundidé presenterades och diskuterades. | X | 08:15-09:00 | 45 Min |
 | 20/1 | Gruppmöte med diskussion kring uppläggning av arbete samt rollfördelning. Eventuella risker och problem vilka kan tänkas uppstå under projektets process diskuterades även. | X | 09:00-11:00 | 2 Tim |
