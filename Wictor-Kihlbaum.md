@@ -29,18 +29,18 @@
 
 
 <h2>Vecka 5</h2>
-| Datum | Arbete | Klockslag | Spenderad tid |
-| --- | --- | --- | --- |
-| 1/2 | Gruppmöte med handledare. Feedback på gruppens samtliga dokumentation togs upp. Risklista och projektplan var i behov av uppdatering. Baskrav samt risker skall ges ID:n. | 09:15-09:45 | 30 Min |
-| 1/2 | Redigering av layout i individuell tidslog. | 10:00-10:15 | 15 Min |
-| 1/2 | Instudering av Blink(1)-dokumentation. | 10:30-11:15 | 45 Min |
-| 1/2 | Jag har uppdaterat gruppens risklista och dess layout. Ytterligare information rörande varje enskild risk har tillförts. | 11:30-14:30 | 3 Tim |
-| 2/2 | Jag har registrerat mig på LiveCoding i syfte att börja arbeta mot deras API. Vidare har jag studerat den tillhörande API-dokumentationen. | 10:30-12:00 | 1 Tim 30 Min |
-| 2/2 | Modulen "Request" har installerats i syfte att läsa in status på streams från LiveCoding. En första test-funktion för att läsa in data från streams har kodats. Utöver detta har tillhörande dokumentation lästs på GitHub. | 12:30-15:15 | 2 Tim 45 Min |
-| 4/2 | Jag och Lucas har nu fått tillgång till att börja använda LiveCoding API:et. Jag har skapat en exempel-applikation som genererat oss en API-nyckel. Testfunktionen har uppdaterats och fungerar nu korrekt med API-nyckeln. Information om en användare samt dennes stream kan nu hämtas. Däribland statusen på huruvida streamen är live eller ej. | 12:00-13:45 | 1 Tim 45 Min |
-| 5/2 | Milstenspresentationer med de olika grupperna och deras arbeten. | 08:45-9:45 | 1 Tim |
-| 5/2 | Risklista har uppdaterats. En Top 5-lista över högprioriterade risker har lagts till. | 11:30-11:45 | 15 Min |
-| 5/2 | Gruppen har sammanställt ett Peer-review-dokument för Grupp 0. | 10:00-13:30 | 3 Tim 30 Min |
+| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| --- | --- | --- | --- | --- |
+| 1/2 | Gruppmöte med handledare. Feedback på gruppens samtliga dokumentation togs upp. Risklista och projektplan var i behov av uppdatering. Baskrav samt risker skall ges ID:n. | X | 09:15-09:45 | 30 Min |
+| 1/2 | Redigering av layout i individuell tidslog. | X | 10:00-10:15 | 15 Min |
+| 1/2 | Instudering av Blink(1)-dokumentation. | Blink(1) mk2 (1) | 10:30-11:15 | 45 Min |
+| 1/2 | Jag har uppdaterat gruppens risklista och dess layout. Ytterligare information rörande varje enskild risk har tillförts. | X | 11:30-14:30 | 3 Tim |
+| 2/2 | Jag har registrerat mig på LiveCoding i syfte att börja arbeta mot deras API. Vidare har jag studerat den tillhörande API-dokumentationen. | LiveCoding (1, 2.A) | 10:30-12:00 | 1 Tim 30 Min |
+| 2/2 | Modulen "Request" har installerats i syfte att läsa in status på streams från LiveCoding. En första test-funktion för att läsa in data från streams har kodats. Utöver detta har tillhörande dokumentation lästs på GitHub. | LiveCoding (1) | 12:30-15:15 | 2 Tim 45 Min |
+| 4/2 | Jag och Lucas har nu fått tillgång till att börja använda LiveCoding API:et. Jag har skapat en exempel-applikation som genererat oss en API-nyckel. Testfunktionen har uppdaterats och fungerar nu korrekt med API-nyckeln. Information om en användare samt dennes stream kan nu hämtas. Däribland statusen på huruvida streamen är live eller ej. | LiveCoding (1) | 12:00-13:45 | 1 Tim 45 Min |
+| 5/2 | Milstenspresentationer med de olika grupperna och deras arbeten. | X | 08:45-9:45 | 1 Tim |
+| 5/2 | Risklista har uppdaterats. En Top 5-lista över högprioriterade risker har lagts till. | X | 11:30-11:45 | 15 Min |
+| 5/2 | Gruppen har sammanställt ett Peer-review-dokument för Grupp 0. | X | 10:00-13:30 | 3 Tim 30 Min |
 
 **Total spenderad tid: 15 Tim 15 Min.**
 
