@@ -66,5 +66,8 @@ Iteration 4, vecka 7
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
 |15/2|Möte med handledaren|Hade möte med handledaren och fick bra feedback om arbetet|9:15 - 9:45|0.5|
-||||Summa|17.25h|
+|15/2|Arbete med projekt|Refakturering av TimeLamp reprot och även planer till block i block lösningen|10:00 - 15:00|5|
+|16/2|Möte med kund|Pratade om vad vi gjort och fick feedback och nya uppgifter och krav|9:15 - 9:45|0.5|
+|16/2|Arbete med projekt|Suttit med Richard och jobbat vidare med vår block i block lösning och börjar bli klara med den. Sedan har vi också jobbat med de nya överfadeningskraven som kunden ville ha.|10:00 - 16:00|6|
+||||Summa|12|
 ||||Tid totalt i projektet|53 timmar|
