@@ -70,6 +70,6 @@
 | 16/2 | Gruppen redigerar den del av dokumentationen som kräver uppdatering utefter de nya ställda kraven. | X | 10:30-11:15 | 45 Min |
 | 16/2 | Jag påbörjar arbete med Slack-funktionalitet och instudering av Slacks API-dokumentation. Jag lyckas få ut samtliga kanaler med tillhörande information. Jag kan koppla samman kursnamn med tillhörande kanals ID. Jag kan returnera de senaste meddelandena från en specifik kurskanal. | Slack Reader (1.A) | 12:30-15:30 | 3 Tim |
 | 17/2 | Jag har fortsatt utveckla kring SlackReader. Jag kan nu få ut de senaste skickade meddelandena som skickats efter en specifik tidpunkt (starttid på föreläsning/stream). Jag kan även sortera ut de senaste meddelandena vilka skickats sedan senaste "chat-check". De nya meddelandena söks igenom efter tillåtna hashtags och sparas undan för vidare behandling. | Slack Reader (1.A) | 09:00-12:15, 16:00-19:00 | 6 Tim 15 Min |
-
+| 18/2 | ... | Slack Reader (1.A) | 10:30- | ... |
 
 **Total spenderad tid: X**
