@@ -43,8 +43,8 @@ Om buggar upptäcks dokumenteras de och läggs in nästa iterationsplan.
 **colorTimeConverter**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
-|-----|-----|--------|-----------|----------:|-------|
-|getColor(startTime, endTime, currentTime, startColor, endColor)|Med korrekt inskickade parametrar bör denna funktion returnera ett färgvärde av typen hue. Denna färgkod ska vara av samma färg som om man låtit lampan fadea från starttiden tills den tid som är nu(currentTime som är tid kvar tills endtime).|Efter inskickade parametrar och sen testningar i lightHandlern genom att sätta en lampa som om den redan fadeat i 4 sekunder samt en timeout på 4 sekunder för att återuppta efter 4 sekunder och den andra att fadea över 10 så har lamporna efter 4 sekunder samma färg och fadear tillsammans över till slutfärgen. Färgen kan jag inte utskilja och det verkar därför fungera.|fungerar|2016-02-12|JT|
+|-----|-----|--------|-----------|----------|-------|
+|getColor(startTime, endTime, currentTime, startColor, endColor)|Testkod har skrivits som förväntar sig ett visst resultat från funktionen. Funktionen returnerar det förväntade resultatet och det fungerar därmed. Jag har även testat detta genom att jämföra den uträknade huekoden genom att fadea lampan över en timme och den andra inställd på att börja efter en halvtimme och ha en färg uträknad av funktionen. Jag märker ingen skillnad på de olika färgerna när den första lampan har kört i en halvtimme och då fadeat över till en annan färg. De fadear sedan över tillsammans till den slutgiltiga färgen.|fungerar|2016-02-12|JT|
 
 **IFTTT REST api**
 
