@@ -2,7 +2,7 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
-|Kontakt|Kundmöte|-|1h 30min|1h 30m|
+|Kontakt|Kundmöte|[Kundmöte 3](https://docs.google.com/document/d/1txn2EHOZnQm-5XWsUtNSK28Kje9C2C5_ziogRF71NUw/edit#heading=h.7s7n58dmuzy6)|1h 30min|1h 30m|
 |Möte|Handledarmöte|---|6h|3h|
 |TimeLamp refakturering forts.|fortsättning på refaktureringen av TimeLamp||4h||
 |IFTTT|Är en lärare i skolan och håller i en undervisning så ska lärarens status sättas som upptagen|...|10h|…|
