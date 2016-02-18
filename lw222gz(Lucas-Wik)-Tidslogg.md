@@ -1,3 +1,6 @@
+**Dokumentationen i tidsloggen är kladdig och huvudsakligen för mig att förstå när det kommer till vissa specifika saker, sen vecka 6 har jag börjat med titlat som täcker området jag spenderade tid i.**
+
+
 |Vecka|Arbete|Status|Spenderad tid|
 |----|-------|------|----------:|
 |Vecka 3(Iteraton 0)|19/1 - Introduktion och gruppmöte med de de flesta i vår grupp **upp** och gick igenom roller, bokade möte med kunden, tänkte över olika tider för handledare möten. |Klar|2h(9:15 - 11:15)|
@@ -38,5 +41,7 @@
 ||15/2 - IFTTT/TimeLamp, började fundera över hur man ska göra den här busy saken och tror att göra det till sin egna modul lär bli enklast, har kollat runt lite på richards kod, gjort en branch och ett script jag knappt börjat skriva i.|Påbörjat|1h 15min(13:00-14:15)| 
 ||16/2 - Dokumentation och möte med gruppen, gick igenom kund mötet och uppdaterade dokumentationen med gruppen.|---|1h (10:00-11:00)|
 ||16/2 - IFTTT rest API (3-Busy status), har börjat skriva scriptet för att sätta en användares status till busy, använder Richards TimeEdit modul för att kunna läsa av ifrån TimeEdit. Har också skaffat kunskap om hur det funkar med node-schedule för att kunna göra events som sker vid en viss tid (läsa in schemat dagligen för att skapa events.). Och efter disskusion i morse så kom vi till slutsatsen att vi inte behövde ha API:et och klienten i samma repo som TimeLamp eftersom de inte längre har en connection när blink lampan togs bort så vi delade upp det i ett nytt repo. Vi kommer nu att arbeta i det repot istället.|Påbörjat|5h(12:25-17:25)|
+||18/2 - Dokumentation, jag å gruppen satt och förberedde vår presentation inför imorgon, gick också igenom lite av dokumentationen yttligare en gång eftersom vi fick en ny krav uppdatering igår.|---|2h (10:00-12:00)|
+||18/2 - IFTTT rest API (3-Busy status), fortssatte jobba med busy status är nästan klar, har ett problem dock, den skriver ju nu över för bara en användare när 2 stycken events händer EXAKT samtidigt, tror jag vet varför då den skriver över den första uppdateringen med den andra uppdaterningen|Påbörjad|4h (12:00-16:00)
 |||Summa: |?|
 |||Tid totalt i projektet|-|
