@@ -1,7 +1,8 @@
 Vad vi kommer änvända:
 
 **APIer**
-* LiveCoding
+* <strike>LiveCoding</strike>
+* Slack
 * Philips HUE
 
 **Driftsättning**
