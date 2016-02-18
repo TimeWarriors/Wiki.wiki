@@ -53,7 +53,7 @@ Iteration 2, vecka 5
 ||||Tid totalt i projektet|35|
 
 
-Iteration 4, vecka 6
+Iteration 3, vecka 6
 
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
@@ -68,8 +68,7 @@ Iteration 4, vecka 6
 ||||Tid totalt i projektet|50|
 
 
-
-Iteration 5, vecka 7
+Iteration 4, vecka 7
 
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
