@@ -81,6 +81,10 @@ Iteration 4, vecka 7
 |15/2|Individuellt|Ändrade med CSS på klient-sidan för IFTTT Rest_API|09:45 - 12:00|2.25|
 |15/2|Individuellt|Provade IFTTT Rest_API mot en server(har bara provat mot localhost innan)|12:00 - 15:00|3|
 |15/2|Individuellt|Sammanställde allas tidsloggar för förra veckan|15:00 - 15:15|0.25|
+|16/2|Kundmöte|Vi gick igenom hur långt vi var komna, samt att vi fick nya krav ifrån vår kund.|09:15 - 09:45|0.5|
+|16/2|Grupparbete|Vi diskuterade de nya kraven, samt att vi uppdaterade våra dokumentation efter alla nya krav ifrån kunden.|09:45 - 11:15|1.5|
+|16/2|Individuellt|Jag satt & försökte få upp en NodeJS-Server så att vi kan testa vår kod/funktionalitet live istället för att köra det lokalt. Detta utan framgång!|12:30 - 14:30|2|
+|16/2|Individuellt|Satt med IFTT Rest_API & ändrade lite i koden, samt att jag kollade på den sista CSSen.|14:30 - 15:30|1|
 |…|…|…|…|…|
 ||||Summa|-|
 ||||Tid totalt i projektet|65|
