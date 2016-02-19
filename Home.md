@@ -11,6 +11,8 @@ Kundansvarig närvar, för tillfället 2 stycken.
 <br>
   **Gruppmöte** sker efter varje handledarmöte & kundmöte.<br>
 Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
+<br>
+  **Freeze** sker varje fredag. Det betyder att vi inte skriver ny kod utan går igenom den kod som redan har gjorts och fixar i ordning den.
 
 ***
 
