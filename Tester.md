@@ -7,7 +7,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 **lightHandler**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
-|-----|-----|--------         |-----------|----------:|-------|
+|-----|-----|--------|-----------|----------:|-------|
 |changeColor(lampId, r, g, b)|skickas en ny färg in så ska lampan byta färg|lampan byter färg|fungerar|2016-02-9|JT|
 |changeColor(lampId, r, g, b, secondsToChange)|skickas en ny färg in och en parameter för hur lång tid det ska ta att ändra färg så ska lampan fadea färg över den specificerade tiden|lampan byter färg|fungerar|2016-02-09|JT|
 |changeBrightness(lampId, brightness)|skickas en ny brightness(0-255) ska ljusstyrkan ändras|ljusstyrkan ändras. Denna funktion har även testats med en testkod som skriver ut resultatet i konsolen. Testkodens resultat var lyckat |fungerar|2016-02-18|JT|
