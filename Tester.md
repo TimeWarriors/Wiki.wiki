@@ -50,7 +50,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
 |-----|-------|--------|-----------|----------|-------|
-|app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.)Det förväntade resultatet är att presence statuesen får sitt motsatta värde (true/ false) beroende på vad som redan står i .json filen.|Lyckades.|Fungerar|12/2|LW|
+|app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.)Det förväntade resultatet är att presence statuesen får sitt motsatta värde (true/ false) beroende på vad som redan står i .json filen.|Med ny kod så är det en bugg med socket emit.|Fungerar inte|19/2|LW|
 |app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.) Testet går ut på att se vad som händer när en variabel i public_data objektet inte finns där den ska finnas.|Inte testat ännu.|
 |Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|Klar|2016-02-15|MS|
 |-----|-------|--------|-----------|----------|-------|
