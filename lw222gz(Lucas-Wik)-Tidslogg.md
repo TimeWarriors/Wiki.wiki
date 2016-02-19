@@ -45,6 +45,6 @@
 ||18/2 - IFTTT rest API (3-Busy status), fortssatte jobba med busy status är nästan klar, har ett problem dock, den skriver ju nu över för bara en användare när 2 stycken events händer EXAKT samtidigt, tror jag vet varför då den skriver över den första uppdateringen med den andra uppdaterningen|Påbörjad|4h (12:00-16:00)|
 ||19/2 - Presentation, var på Elaboration presentation.|---|2h 30min(8:30 - 11:00)|
 ||19/2 - Dokumentation, uppdaterade vår dokumenatation yttligare en bit (gjorde också ett snabbt test på mitt API, det misslyckades tyvärr.)|---|1h (11:00-12:00)|
-||19/2 - Skrev peer review till grupp 0, Jag, Jonas, Richard och Mathias skrev snabbt ihop en peer review till grupp 0|50min(14:40-15:30)|
+||19/2 - Skrev peer review till grupp 0, Jag, Jonas, Richard och Mathias skrev snabbt ihop en peer review till grupp 0|---|50min(14:40-15:30)|
 |||Summa: |?|
 |||Tid totalt i projektet|-|
