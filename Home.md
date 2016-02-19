@@ -30,6 +30,8 @@ Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
 
 [Testrapporter](https://github.com/TimeWarriors/Wiki/wiki/Tester)
 
+[UML diagrams](https://github.com/TimeWarriors/Wiki/wiki/UML-diagrams)
+
 
 **Iteration & Tidsrapporter**
 
