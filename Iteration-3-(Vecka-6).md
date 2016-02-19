@@ -4,7 +4,7 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |----|-------|------|----------:|----------:|
 |Kontakt|Kundmöte - https://docs.google.com/document/d/1NKtBLAXoYObYwUAjY-RpWGVXg5B413ge14A5b4UlarU/edit#|-|1h 30min|1h|
 |Möte|Handledarmöte|---|6h|1h 30min|
-|Dokumentation/ Forskning/ Prototyp|Tidssamling för forskning samt dokumentationen för gruppen|---|20h|13h 35min|
+|Dokumentation/ Forskning/ Prototyp|Tidssamling för forskning samt dokumentationen för gruppen|---|20h|25h 20min|
 |IFTTT REST api|Starta att göra ett REST api som lärare kan kalla på via IFTTT, siktar på att vara klara med det.|Påbörjat|40h|12h 30min|
 |TimeLamp: refakturering|Efter diskussion med kunden och en bugg som vi kommer stöta på så måste den kod vi har refaktureras. |Påbörjat|30h|11h|
 |LightHandler: nya funktioner|Efter diskussion med kunden så inser vi nu att det behöver finnas en snyggare fade mellan två färger. |klart|5h|9h 35m|
