@@ -11,5 +11,6 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |IFTTT klient sida|En sida ska skapas där lärarnas status synes. Är de i skolan eller ej och om de är upptagna(har en föreläsning/lektion). Denna ska jobba mot lärarnas scheman och det ifttt api:t som är skapat||12h||
 |Enhetstester|Påbörja skapandet av enhetstester.||6h||
 |Slackreader - 1.A - Läsa chat |Vi ska med hjälp av slacks api kunna få ut meddelanden ur en slack-kanal||2h||
+|LightHandler|Refakturering av nuvarande funktioner och nya funktioner som kan behövas av andra delar i projektet ||4h|3h 30m|
 |||Summa||?|
 |||Tid totalt i projektet||?|
