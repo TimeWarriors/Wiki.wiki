@@ -1,8 +1,8 @@
 * ALLA krav är beroende utav riskerna (ID): 2, 3, 4, 5, 6, 7
 
 ### Hög Prio
- 
 
+Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet.   
 
 **Philips hue**
 
