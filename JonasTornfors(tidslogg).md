@@ -74,7 +74,7 @@
 |||Tid totalt i projektet|56h 15m|
 
 ***
-#Iteration 3 (17h) 
+#Iteration 4 () 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||15/2|handledarmöte|9:15-9:45(30m)|
@@ -84,6 +84,10 @@
 ||15/2|css för klient-sidan|15:40-17:10(1h 30m)|
 ||16/2|genomgång av kundmöte. Att läsa av streams ska inte längre användas. Istället ska slack användas.|10:00-11:00(1h)|
 ||16/2|Mer css för ifttt klienten med Mathias. Lagt till en saturation funktion i lighthandler då lampans saturation sänks när man fysiskt stänger av den. Testat färgerna på lampan.|12:00-15:30(3h 30m)|
-||18/2|…|…|
+||18/2|1) Ändrade med gruppen vår iterationsplan utifrån nya krav och förberett oss för presentationen imorgon. 2) La till ett test för saturation i testkoden för lighthandler. Pga att man gör anrop mot huben så kan testerna ge fel resultat fixade det därför med fula timers... vi kom därför fram till att vi ska använda något ramverk för tester istället för att det ska bli mycket lättare. 3) setWarning i lighthandler tar nu en färg som den ändrar till innan den blinkar för att sedan ändra tillbaka till vad den hade. Detta för att det ska bli lättare för Wictor att använda. La även till en funktion som tar ut en specifik lampa istället för alla lampor. |10:15-15:15(5h)|
+||19/2|Presentationer för elaboration|8:30-11:00(2h 30m)|
+||19/2|Dokumentationen uppdaterad tillsammans med gruppen|11:00-12:00(1h)|
+||19/2|Peer review|14:30-15:30(1h)|
+||19/2|Har med Mathias och Lucas uppdaterad äldre dokumentation som inte stämmer.|15:30-16:00(30m)|
 |||Summa||
 |||Tid totalt i projektet||
