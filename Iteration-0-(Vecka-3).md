@@ -9,7 +9,7 @@
 |Möte|Planeringsmöte|Påbörjad|3|	
 |…|…|…|…|
 |||Summa|5|
-|||Tid totalt i projektet|-|
+|||Tid totalt i projektet|5|
 
 **Rapport**
 
