@@ -69,5 +69,6 @@ Iteration 4, vecka 7
 |15/2|Arbete med projekt|Refakturering av TimeLamp reprot och även planer till block i block lösningen|10:00 - 15:00|5|
 |16/2|Möte med kund|Pratade om vad vi gjort och fick feedback och nya uppgifter och krav|9:15 - 9:45|0.5|
 |16/2|Arbete med projekt|Suttit med Richard och jobbat vidare med vår block i block lösning och börjar bli klara med den. Sedan har vi också jobbat med de nya överfadeningskraven som kunden ville ha.|10:00 - 16:00|6|
-||||Summa|12|
-||||Tid totalt i projektet|53 timmar|
+|17/2|Arbete med projekt|Jobbade med Richard på TimeLamp reprot och fick klart mycket. Funktionaliteten är nu nästan komplett och nästa steg blir att koppla mot riktigt schema och testa ljuset|10:00 - 14:30|4.5|
+||||Summa|16.5|
+||||Tid totalt i projektet|69.5 timmar|
