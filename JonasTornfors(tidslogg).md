@@ -74,7 +74,7 @@
 |||Tid totalt i projektet|56h 15m|
 
 ***
-#Iteration 4 () 
+#Iteration 4 (21h 45m) 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||15/2|handledarmöte|9:15-9:45(30m)|
@@ -89,5 +89,5 @@
 ||19/2|Dokumentationen uppdaterad tillsammans med gruppen|11:00-12:00(1h)|
 ||19/2|Peer review|14:30-15:30(1h)|
 ||19/2|Har med Mathias och Lucas uppdaterad äldre dokumentation som inte stämmer.|15:30-16:00(30m)|
-|||Summa||
-|||Tid totalt i projektet||
+|||Summa|21h 45m|
+|||Tid totalt i projektet|78h|
