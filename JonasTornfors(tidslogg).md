@@ -72,3 +72,18 @@
 |…|…|…|…|
 |||Summa|17|
 |||Tid totalt i projektet|56h 15m|
+
+***
+#Iteration 3 (17h) 
+|Krav|Datum|Beskrivning|Tid|
+|----|-------|------|----------:|
+||15/2|handledarmöte|9:15-9:45(30m)|
+||15/2|skrev tester mot lighthandler som kollar så att changeBrightness, changeColorWithHue och On fungerar som de ska. Även skrivit ett litet test mot colorTimeConverter som kollar att uträkningen sker korrekt.|9:45-13:45(4h)|
+|Närvaro klient - 1.A - Display|15/2|Fixade appen do i mobilen för att testa mot Lucas och Mathias ifttt klient och api. Vi fann en bugg på klient sidan som beror på att divarna har samma div tagg och färgen ändras då inte på korrekt användare.|13:45-14:30(45m)|
+|närvaro klient - 1.A - Display |15/2|Mathias och jag fixade i ordning div-taggarna så att ovan nämnd bugg inte längre sker. La till fler klasser för css.|14:30-15:00(30m)|
+||15/2|css för klient-sidan|15:40-17:10(1h 30m)|
+||16/2|genomgång av kundmöte. Att läsa av streams ska inte längre användas. Istället ska slack användas.|10:00-11:00(1h)|
+||16/2|Mer css för ifttt klienten med Mathias. Lagt till en saturation funktion i lighthandler då lampans saturation sänks när man fysiskt stänger av den. Testat färgerna på lampan.|12:00-15:30(3h 30m)|
+||18/2|…|…|
+|||Summa||
+|||Tid totalt i projektet||
