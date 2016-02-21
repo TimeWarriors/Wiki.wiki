@@ -75,6 +75,8 @@ Iteration 4, vecka 7
 |15/2|Handledning|Grupp handledning|09:15 - 09:45|30min|	
 |15/2|Arbete|Arbetade med att refakturera timelamp|10:00 - 16:00|6tim|	
 |16/2|Arbete|Arbetade med att refakturera timelamp|10:00 - 15:00|5tim|	
+|19/2|Grupparbete|gick igenom documentation och små fixade lite|11:00 - 12:00|1tim|	
+|21/2|Arbete|Arbetade med att refakturera timelamp|13:00 - 18:00|5tim|
 |…|…|…|…|…|
-||||Summa||
-||||Tid totalt i projektet||
+||||Summa|17|
+||||Tid totalt i projektet|67|
