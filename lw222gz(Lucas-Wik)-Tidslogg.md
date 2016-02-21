@@ -46,5 +46,5 @@
 ||19/2 - Presentation, var på Elaboration presentation.|---|2h 30min(8:30 - 11:00)|
 ||19/2 - Dokumentation, uppdaterade vår dokumenatation yttligare en bit (gjorde också ett snabbt test på mitt API, det misslyckades tyvärr.)|---|1h (11:00-12:00)|
 ||19/2 - Skrev peer review till grupp 0, Jag, Jonas, Richard och Mathias skrev snabbt ihop en peer review till grupp 0|---|50min(14:40-15:30)|
-|||Summa: |?|
+|||Summa: |21h 20min|
 |||Tid totalt i projektet|-|
