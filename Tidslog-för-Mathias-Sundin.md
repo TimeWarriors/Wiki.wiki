@@ -22,15 +22,15 @@ Iteration 0, vecka 3
 
 Iteration 1, vecka 4
 
-|Datum|Uppgift|Notis|Klockan|Tid(h)|
-|----|-------|------|------|----------:|
-|25/1|Handledarmöte|Första mötet med våran handledare. Vi gick igenom vad vi hade gjort förra veckan & berättade om våran uppgift.|09:15 - 09:45|0.5|
-|25/1|Grupparbete|Skrivit vision, risklista & kollat på kodexempel.|09:45 - 12:00|2.75|
-|26/1|Självständigt arbete|Läst på om NodeJS|10:15 - 15:00|4.75|
-|29/1|Kundmöte|Gick igenom visionen med kunden samt diskuterade olika krav som har dykt upp sedan senaste mötet|11:00 - 11:45|0.75|
-|29/1|Kundmöte/Självständigt arbete|Skrev en rapport på kundmötet & la upp det på Github|12:00 - 13:00|1|
-|29/1|Grupparbete/Självständigt arbete|Installerade/satte upp utvecklingsmiljö, samt småtester mot Blink(1)|13:00 - 15:30|2.5|
-|30/1|Grupparbete|Prototype & tester på Blink(1)|12:30 - 15:30|3|	
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
+|----|-------|------|------|------|----------:|
+|25/1|Handledarmöte||Första mötet med våran handledare. Vi gick igenom vad vi hade gjort förra veckan & berättade om våran uppgift.|09:15 - 09:45|0.5|
+|25/1|Grupparbete||Skrivit vision, risklista & kollat på kodexempel.|09:45 - 12:00|2.75|
+|26/1|Självständigt arbete||Läst på om NodeJS|10:15 - 15:00|4.75|
+|29/1|Kundmöte||Gick igenom visionen med kunden samt diskuterade olika krav som har dykt upp sedan senaste mötet|11:00 - 11:45|0.75|
+|29/1|Kundmöte/Självständigt arbete||Skrev en rapport på kundmötet & la upp det på Github|12:00 - 13:00|1|
+|29/1|Grupparbete/Självständigt arbete||Installerade/satte upp utvecklingsmiljö, samt småtester mot Blink(1)|13:00 - 15:30|2.5|
+|30/1|Grupparbete||Prototype & tester på Blink(1)|12:30 - 15:30|3|	
 |…|…|…|…|…|
 ||||Summa|15.25|
 ||||Tid totalt i projektet|21.5|
