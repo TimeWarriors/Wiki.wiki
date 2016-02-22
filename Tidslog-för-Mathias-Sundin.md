@@ -87,7 +87,7 @@ Iteration 4, vecka 7
 |16/2|Individuellt|IFTTT_C - 3, 5, 10|Satt med IFTT Rest_API & ändrade lite i koden, samt att jag kollade på den sista CSSen.|14:30 - 15:30|1|
 |18/2|Grupparbete||Gruppen satt med dokumentation & förberedde en presentation för Peer Preview.|10:00 - 12:00|2|
 |18/2|Individuellt/Research|Slack_R - 8, 9|Satt & läste på om Slacks API för att ha kunskap om de nya kraven som kom i veckan. Var även med & löste problem i andras kod|12:00 - 15:00|3|
-|19/2|Grupparbete/Allmänt|Redovisade elaboration & förde anteckningar på de andras presentationer.||08:30 - 11:00|2.5|
+|19/2|Grupparbete/Allmänt||Redovisade elaboration & förde anteckningar på de andras presentationer.||08:30 - 11:00|2.5|
 |19/2|Grupparbete||Satt med dokumentation med gruppen|11:00 - 12:30|1.5|
 |19/2|Grupparbete||Satt med dokumentation med gruppen|14:45 - 15:30|0.75|
 |…|…|…|…|…|…|
