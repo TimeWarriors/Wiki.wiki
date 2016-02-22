@@ -5,7 +5,7 @@
 
 Iteration 0, vecka 3
 
-|Datum|Uppgift|Notis|Klockan|Tid(h)|
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
 |----|-------|------|------|------|----------:|
 |19/1|Introduktion||Kursintroduktion med gruppindelning|09:00 - 10:00|1|
 |19/1|Grupparbete||Möte med gruppen, fördelade ut roller & gick allämnt igenom viktiga saker.|10:00 - 11:00|1|
