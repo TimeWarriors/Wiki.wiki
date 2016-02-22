@@ -3,6 +3,7 @@
 |Kontakt|Kundmöte||1h 30min|---|
 |Handledarmöte|Möte med handledaren|---|6h|1h 40min|
 |Dokumentation, extra möten, forskning|Tid spenderat på något av titel ämnerna.|---|25h|---|
+|IFTTT, 1.1 - Status (refaktorering)|På sättet det är uppbyggt nu så skulle det ske en bugg om 2 personer gör status calls EXAKT samtidigt. För att undvika att detta ska hände så måste denna delen refaktoreras.|Klar|8h|6h|
 |IFTTT, 3-Busy status|Fortsätta med uppgiften och se till att testa funktionaliteten.|Påbörjad|15h|---|
 |TimeLamp, 5 - timeLamp_modules/ TimeLamp refakturering|Bygga färgschemat för lamporna.|Påbörjad|20h|---|
 |SlackReader, 1.B - Läsa Hashtags|Fortsätta jobba med slack reader.|Påbörjad|?|---|
