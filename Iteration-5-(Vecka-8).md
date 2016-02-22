@@ -8,4 +8,5 @@
 |SlackReader, 1.B - Läsa Hashtags|Fortsätta jobba med slack reader.|Påbörjad|?|---|
 |Testning|Kolla upp om testramverk. Siktar på implementation denna veckan.|---|30h|---|
 |Freeze Friday|Gå igenom veckan, refakturera, testa, planera.|---|30h|---|
-|----|----|----|----|----|
+|||Summa||?|
+|||Tid totalt i projektet||?|
