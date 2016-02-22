@@ -10,7 +10,7 @@ Iteration 0, vecka 3
 |19/1|Introduktion||Kursintroduktion med gruppindelning|09:00 - 10:00|1|
 |19/1|Grupparbete||Möte med gruppen, fördelade ut roller & gick allämnt igenom viktiga saker.|10:00 - 11:00|1|
 |20/1|Kundmöte||Gruppen hade sitt första möte med kunden för att gå igenom kraven & vilken uppgift kunden har beställt utav gruppen.|08:15 - 09:00|0.75|
-|20/1|Grupparbete/Personligt arbete|1, 3, 6, 7|Kollade igenom API:er & gick igenom struktur & risker med projektet i gruppen.|09:00 - 11:00|2|
+|20/1|Grupparbete/Personligt arbete|HUE - 1, 3, 6, 7|Kollade igenom API:er & gick igenom struktur & risker med projektet i gruppen.|09:00 - 11:00|2|
 |21/1|Grupparbete||Möte med gruppen där vi gjorde projektplan, påbörjade högrisklista. Jag satt även & la upp vår Wiki på Github.|13:00 - 14:30|1.5|	
 |…|…|…|…|…|
 ||||Summa|6.25|
@@ -30,7 +30,7 @@ Iteration 1, vecka 4
 |29/1|Kundmöte||Gick igenom visionen med kunden samt diskuterade olika krav som har dykt upp sedan senaste mötet|11:00 - 11:45|0.75|
 |29/1|Kundmöte/Självständigt arbete||Skrev en rapport på kundmötet & la upp det på Github|12:00 - 13:00|1|
 |29/1|Grupparbete/Självständigt arbete||Installerade/satte upp utvecklingsmiljö, samt småtester mot Blink(1)|13:00 - 15:30|2.5|
-|30/1|Grupparbete||Prototype & tester på Blink(1)|12:30 - 15:30|3|	
+|30/1|Grupparbete|Blink - 1, 2, 3, 4, 5|Prototype & tester på Blink(1)|12:30 - 15:30|3|	
 |…|…|…|…|…|
 ||||Summa|15.25|
 ||||Tid totalt i projektet|21.5|
