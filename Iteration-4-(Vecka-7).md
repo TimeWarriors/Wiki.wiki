@@ -11,7 +11,7 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |TimeLamp(Philips Hue - 5)|Passivt läge. Vid en tidpunkt på dagen så ska lamporna sättas i ett passivt läge där de inte lyser lika starkt. En annan tidpunkt ska de tas ur passivt läge och då lysa normalt.||1h||
 |IFTTT klient sida|En sida ska skapas där lärarnas status synes. Är de i skolan eller ej och om de är upptagna(har en föreläsning/lektion). Denna ska jobba mot lärarnas scheman och det ifttt api:t som är skapat||12h|13h|
 |Enhetstester|Påbörja skapandet av enhetstester.||6h|8h 45min|
-|Slackreader - 1.A - Läsa chat |Vi ska med hjälp av slacks api kunna få ut meddelanden ur en slack-kanal||2h||
+|Slackreader - 1.A - Läsa chat |Vi ska med hjälp av slacks api kunna få ut meddelanden ur en slack-kanal||2h|3h|
 |LightHandler|Refakturering av nuvarande funktioner och nya funktioner som kan behövas av andra delar i projektet ||4h|3h 30m|
 |LightHandler|Behöver refakturera lite för att enklare kunna använda varningsfunktionen i slackreader.||2h|2h 30m|
 |||Summa||?|
