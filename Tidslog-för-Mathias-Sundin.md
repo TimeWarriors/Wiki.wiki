@@ -32,8 +32,8 @@ Iteration 1, vecka 4
 |29/1|Grupparbete/Självständigt arbete|Blink - 1, 2, 3, 4, 5|Installerade/satte upp utvecklingsmiljö, samt småtester mot Blink(1)|13:00 - 15:30|2.5|
 |30/1|Grupparbete|Blink - 1, 2, 3, 4, 5|Prototype & tester på Blink(1)|12:30 - 15:30|3|	
 |…|…|…|…|…|
-||||Summa|15.25|
-||||Tid totalt i projektet|21.5|
+|||||Summa|15.25|
+|||||Tid totalt i projektet|21.5|
 
 Iteration 2, vecka 5
 
