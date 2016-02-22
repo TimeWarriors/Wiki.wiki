@@ -93,10 +93,10 @@ Iteration 4, vecka 7
 |19/2|Grupparbete||Satt med dokumentation med gruppen|14:45 - 15:30|0.75|
 |…|…|…|…|…|…|
 |||||Summa|20.75|
-|||||Tid totalt i projektet|65|
+|||||Tid totalt i projektet|85.75|
 
 
-Iteration 4, vecka 7
+Iteration 5, vecka 8
 
 |Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
 |----|-------|------|------|------|----------:|
