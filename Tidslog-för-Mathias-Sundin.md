@@ -75,21 +75,21 @@ Iteration 3, vecka 6
 
 Iteration 4, vecka 7
 
-|Datum|Uppgift|Notis|Klockan|Tid(h)|
-|----|-------|------|------|----------:|
-|15/2|Handledarmöte|Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna.|09:15 - 09:45|0.5|
-|15/2|Individuellt|Ändrade med CSS på klient-sidan för IFTTT Rest_API|09:45 - 12:00|2.25|
-|15/2|Individuellt|Provade IFTTT Rest_API mot en server(har bara provat mot localhost innan)|12:00 - 15:00|3|
-|15/2|Individuellt|Sammanställde allas tidsloggar för förra veckan|15:00 - 15:15|0.25|
-|16/2|Kundmöte|Vi gick igenom hur långt vi var komna, samt att vi fick nya krav ifrån vår kund.|09:15 - 09:45|0.5|
-|16/2|Grupparbete|Vi diskuterade de nya kraven, samt att vi uppdaterade våra dokumentation efter alla nya krav ifrån kunden.|09:45 - 11:15|1.5|
-|16/2|Individuellt|Jag satt & försökte få upp en NodeJS-Server så att vi kan testa vår kod/funktionalitet live istället för att köra det lokalt. Detta utan framgång!|12:30 - 14:30|2|
-|16/2|Individuellt|Satt med IFTT Rest_API & ändrade lite i koden, samt att jag kollade på den sista CSSen.|14:30 - 15:30|1|
-|18/2|Grupparbete|Gruppen satt med dokumentation & förberedde en presentation för Peer Preview.|10:00 - 12:00|2|
-|18/2|Individuellt/Research|Satt & läste på om Slacks API för att ha kunskap om de nya kraven som kom i veckan. Var även med & löste problem i andras kod|12:00 - 15:00|3|
-|19/2|Grupparbete/Allmänt|Redovisade elaboration & förde anteckningar på de andras presentationer.|08:30 - 11:00|2.5|
-|19/2|Grupparbete|Satt med dokumentation med gruppen|11:00 - 12:30|1.5|
-|19/2|Grupparbete|Satt med dokumentation med gruppen|14:45 - 15:30|0.75|
-|…|…|…|…|…|
-||||Summa|20.75|
-||||Tid totalt i projektet|65|
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
+|----|-------|------|------|------|----------:|
+|15/2|Handledarmöte||Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna.|09:15 - 09:45|0.5|
+|15/2|Individuellt|IFTTT_C - 3, 5, 10|Ändrade med CSS på klient-sidan för IFTTT Rest_API|09:45 - 12:00|2.25|
+|15/2|Individuellt|IFTTT_C , IFTTT_A|Provade IFTTT Rest_API mot en server(har bara provat mot localhost innan)|12:00 - 15:00|3|
+|15/2|Individuellt||Sammanställde allas tidsloggar för förra veckan|15:00 - 15:15|0.25|
+|16/2|Kundmöte||Vi gick igenom hur långt vi var komna, samt att vi fick nya krav ifrån vår kund.|09:15 - 09:45|0.5|
+|16/2|Grupparbete||Vi diskuterade de nya kraven, samt att vi uppdaterade våra dokumentation efter alla nya krav ifrån kunden.|09:45 - 11:15|1.5|
+|16/2|Individuellt|IFTTT_C , IFTTT_A|Jag satt & försökte få upp en NodeJS-Server så att vi kan testa vår kod/funktionalitet live istället för att köra det lokalt. Detta utan framgång!|12:30 - 14:30|2|
+|16/2|Individuellt|IFTTT_C - 3, 5, 10|Satt med IFTT Rest_API & ändrade lite i koden, samt att jag kollade på den sista CSSen.|14:30 - 15:30|1|
+|18/2|Grupparbete||Gruppen satt med dokumentation & förberedde en presentation för Peer Preview.|10:00 - 12:00|2|
+|18/2|Individuellt/Research|Slack_R - 8, 9|Satt & läste på om Slacks API för att ha kunskap om de nya kraven som kom i veckan. Var även med & löste problem i andras kod|12:00 - 15:00|3|
+|19/2|Grupparbete/Allmänt|Redovisade elaboration & förde anteckningar på de andras presentationer.||08:30 - 11:00|2.5|
+|19/2|Grupparbete||Satt med dokumentation med gruppen|11:00 - 12:30|1.5|
+|19/2|Grupparbete||Satt med dokumentation med gruppen|14:45 - 15:30|0.75|
+|…|…|…|…|…|…|
+|||||Summa|20.75|
+|||||Tid totalt i projektet|65|
