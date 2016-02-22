@@ -43,10 +43,10 @@ Iteration 2, vecka 5
 |1/2|Grupparbete||Jag/vi kompletterade all dokumentation som vi hade missat|09:45 - 11:00|1.25|
 |1/2|Kund||Åkte med kunden för att inhandla tekniken som vi jobbar mot|11:00 - 12:00|1|
 |2/2|Kundmöte||Vi gick igenom hur långt vi hade kommit & gick även igenom frågor som vi hade funderingar kring. Vi fick även en genomgång av kunden vart de hade installerat tekniken som vi skulle jobba mot|09:15 - 10:00|1|
-|2/2|Grupparbete||Har installerat Philips Hue på mobilen & testade mot deras debugger-sida via deras API|10:00 - 13:00|3|
-|2/2|Grupparbete||Vi gjorde egna funktioner i vår kod då vi nu kan stänga av & på lampan, samt ändra färg. Vi gjorde även en konverterare som räknar om xy till rgb. |13:00 - 14:30|1.5|
+|2/2|Grupparbete|HUE - 1, 5, 6|Har installerat Philips Hue på mobilen & testade mot deras debugger-sida via deras API|10:00 - 13:00|3|
+|2/2|Grupparbete|HUE - 1|Vi gjorde egna funktioner i vår kod då vi nu kan stänga av & på lampan, samt ändra färg. Vi gjorde även en konverterare som räknar om xy till rgb. |13:00 - 14:30|1.5|
 |2/2|Grupparbete||Renskrev rapporten från kundmötet(3). |14:30 - 15:00|0.5|
-|3/2|Grupparbete||Vi kollade vad som hände om vi tog bort en lampa ur huben(vilket värde den nya lampan fick). Vi kollade även upp om det fanns pattern för Philips Hue, som gjorde att den blinkade av sig själv. Detta löste vi med egen kod senare under eftermiddagen i en toggle-funktion. Vi gjorde även en funktion som gör att vi kan ändra brightness på lampan.  När vi vara klara med våra funktioner så ändrade vi dom till prototype-funktioner & gjorde en ny scriptfil som testar våra funktioner för lamporna.|11:30 - 16:00|4.5|
+|3/2|Grupparbete|HUE - 6|Vi kollade vad som hände om vi tog bort en lampa ur huben(vilket värde den nya lampan fick). Vi kollade även upp om det fanns pattern för Philips Hue, som gjorde att den blinkade av sig själv. Detta löste vi med egen kod senare under eftermiddagen i en toggle-funktion. Vi gjorde även en funktion som gör att vi kan ändra brightness på lampan.  När vi vara klara med våra funktioner så ändrade vi dom till prototype-funktioner & gjorde en ny scriptfil som testar våra funktioner för lamporna.|11:30 - 16:00|4.5|
 |4/2|Grupparbete||Förberedde en presentation för Peer Review|12:00 - 13:00|1|
 |5/2|Grupparbete||Kom lite tidigare än övriga gruppmedlemmar för att sätta upp tekniken & testa demo-koden för presentationen. Under detta block så höll jag även i en demo av hur långt vi hade kommit & tittade på övriga gruppers presentationer.|8:00 - 09:45|1.75|
 |5/2|Grupparbete/ Självständigt arbete||Gjorde en Peer Review på grupp0's presentation & Github-Wiki. Uppdaterade även våran egna wiki.|10:00 - 13:30|3.5|
@@ -56,22 +56,22 @@ Iteration 2, vecka 5
 
 Iteration 3, vecka 6
 
-|Datum|Uppgift|Notis|Klockan|Tid(h)|
-|----|-------|------|------|----------:|
-|8/2|Handledarmöte|Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna.|09:15 - 09:30|0.25|
-|8/2|Grupparbete/Research|Diskuterade nya features till system, samt så gjorde jag research på streamingtjänsterna som vi ska jobba mot.|09:30 - 13:15|3.75|
-|9/2|Kundmöte|Vi gick igenom med kunden hur långt vi hade kommit & kom även med ideér som vi hade kommit fram till. Kunden tyckte dessa var bra & godkände ideérna som nya krav. Vi fick även nya krav som kunden hade tänkt på själv.|10:15 - 10:45|0.5|
-|9/2|Gruppmöte|Vi gick igenom kundmötet med gruppen & diskuterade de nya kraven.|10:45 - 12:00|1.25|
-|9/2|Individuellt|Börja implementera kod för de nya kraven.|12:00 - 13:30|1.5|
-|9/2|Individuellt|Gruppen upptäckte en bugg eller ett problem som skulle uppstå om vi fortsatte att koda på den ingågna vägen. Jag började då anteckna lösningar & gjorde beräkningar på hur vi skulle lösa problemet.|13:30 - 15:00|1.5|
-|9/2|Kundmöte|Kunden besökte oss för att se en demo på vad vi har åstadkommit. Vi diskuterade även på olika lösningar & problem med kunden. |15:00 - 16:30|1|
-|11/2|Individuellt/Research|Gjorde research på de andra gruppmedlemmarnas problem för att hjälpa dom.|12:30 - 14:00|1.5|
-|11/2|Grupparbete|Vi gick igenom feedback som vi hade fått ifrån en annan grupp.|14:00 - 14:45|0.75|
-|12/2|Gruppmöte|Vi gick igenom hur långt varje ansvarsområde hade kommit & vi diskuterade även fram en lösning på buggen/problemet som vi kom fram till under veckan. Detta gjordes för att få fram en konkret lösning som alla var med på.|11:00- 13:00|2|
-|13/2|Individuellt|Implementerade kod på klient-sidan för IFTTT, samt att jag satt & bråka med GitHub(löst sig nu)|12:15- 16:00|3.75|
-|…|…|…|…|…|
-||||Summa|17.75|
-||||Tid totalt i projektet|65|
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
+|----|-------|------|------|------|----------:|
+|8/2|Handledarmöte||Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna.|09:15 - 09:30|0.25|
+|8/2|Grupparbete/Research|Livecoding - 1, 2, 3|Diskuterade nya features till system, samt så gjorde jag research på streamingtjänsterna som vi ska jobba mot.|09:30 - 13:15|3.75|
+|9/2|Kundmöte||Vi gick igenom med kunden hur långt vi hade kommit & kom även med ideér som vi hade kommit fram till. Kunden tyckte dessa var bra & godkände ideérna som nya krav. Vi fick även nya krav som kunden hade tänkt på själv.|10:15 - 10:45|0.5|
+|9/2|Gruppmöte||Vi gick igenom kundmötet med gruppen & diskuterade de nya kraven.|10:45 - 12:00|1.25|
+|9/2|Individuellt|HUE - 1, 2, 3, 4, 5, 6|Börja implementera kod för de nya kraven.|12:00 - 13:30|1.5|
+|9/2|Individuellt||Gruppen upptäckte en bugg eller ett problem som skulle uppstå om vi fortsatte att koda på den ingågna vägen. Jag började då anteckna lösningar & gjorde beräkningar på hur vi skulle lösa problemet.|13:30 - 15:00|1.5|
+|9/2|Kundmöte||Kunden besökte oss för att se en demo på vad vi har åstadkommit. Vi diskuterade även på olika lösningar & problem med kunden. |15:00 - 16:30|1|
+|11/2|Individuellt/Research||Gjorde research på de andra gruppmedlemmarnas problem för att hjälpa dom.|12:30 - 14:00|1.5|
+|11/2|Grupparbete||Vi gick igenom feedback som vi hade fått ifrån en annan grupp.|14:00 - 14:45|0.75|
+|12/2|Gruppmöte||Vi gick igenom hur långt varje ansvarsområde hade kommit & vi diskuterade även fram en lösning på buggen/problemet som vi kom fram till under veckan. Detta gjordes för att få fram en konkret lösning som alla var med på.|11:00- 13:00|2|
+|13/2|Individuellt|IFTTT_C - 3, 5, 10|Implementerade kod på klient-sidan för IFTTT, samt att jag satt & bråka med GitHub(löst sig nu)|12:15- 16:00|3.75|
+|…|…|…|…|…|…|
+|||||Summa|17.75|
+|||||Tid totalt i projektet|65|
 
 Iteration 4, vecka 7
 
