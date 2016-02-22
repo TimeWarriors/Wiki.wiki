@@ -5,7 +5,7 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |Kontakt|Kundmöte|[Kundmöte 3](https://docs.google.com/document/d/1txn2EHOZnQm-5XWsUtNSK28Kje9C2C5_ziogRF71NUw/edit#heading=h.7s7n58dmuzy6)|1h 30min|1h 30m|
 |Möte|Handledarmöte|---|6h|3h|
 |Dokumentation, forskning, extra möten|Spenderat tid i nått av titel ämnerna.|---|30h|---|
-|TimeLamp refakturering forts.|fortsättning på refaktureringen av TimeLamp||10h|15.5|
+|TimeLamp refakturering forts.|fortsättning på refaktureringen av TimeLamp||10h|26.5|
 |IFTTT|Är en lärare i skolan och håller i en undervisning så ska lärarens status sättas som upptagen|...|10h|…|
 |TimeLamp/LightHandler(Philips Hue - 2)|Lampan ska fadea över utifrån vad schemat säger.|…|…|…|
 |TimeLamp(Philips Hue - 5)|Passivt läge. Vid en tidpunkt på dagen så ska lamporna sättas i ett passivt läge där de inte lyser lika starkt. En annan tidpunkt ska de tas ur passivt läge och då lysa normalt.||1h||
