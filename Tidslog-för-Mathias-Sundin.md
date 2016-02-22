@@ -73,6 +73,7 @@ Iteration 3, vecka 6
 |||||Summa|17.75|
 |||||Tid totalt i projektet|65|
 
+
 Iteration 4, vecka 7
 
 |Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
@@ -92,4 +93,16 @@ Iteration 4, vecka 7
 |19/2|Grupparbete||Satt med dokumentation med gruppen|14:45 - 15:30|0.75|
 |…|…|…|…|…|…|
 |||||Summa|20.75|
+|||||Tid totalt i projektet|65|
+
+
+Iteration 4, vecka 7
+
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
+|----|-------|------|------|------|----------:|
+|22/2|Handledarmöte||Vi gick igenom vad vi kunde förbättra i vår dokumentation.|09:15 - 09:30|0.25|
+|22/2|Individuellt/Dokumentation||Förbättrade dokumentationen|09:30 - 10:30|1|
+|22/2|Individuellt/Dokumentation||Förbättrade dokumentationen|12:30 - 14:00|1.5|
+|…|…|…|…|…|…|
+|||||Summa|-|
 |||||Tid totalt i projektet|65|
