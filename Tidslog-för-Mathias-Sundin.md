@@ -38,7 +38,7 @@ Iteration 1, vecka 4
 Iteration 2, vecka 5
 
 |Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
-|----|-------|------|------|----------:|
+|----|-------|------|------|------|----------:|
 |1/2|Handledarmöte||Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna. Vi fick även kritik för att vi hade missat en del saker i vår dokumentation|09:15 - 09:45|0.5|
 |1/2|Grupparbete||Jag/vi kompletterade all dokumentation som vi hade missat|09:45 - 11:00|1.25|
 |1/2|Kund||Åkte med kunden för att inhandla tekniken som vi jobbar mot|11:00 - 12:00|1|
