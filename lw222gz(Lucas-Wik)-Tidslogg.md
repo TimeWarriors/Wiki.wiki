@@ -47,4 +47,8 @@
 ||19/2 - Dokumentation, uppdaterade vår dokumenatation yttligare en bit (gjorde också ett snabbt test på mitt API, det misslyckades tyvärr.)|---|1h (11:00-12:00)|
 ||19/2 - Skrev peer review till grupp 0, Jag, Jonas, Richard och Mathias skrev snabbt ihop en peer review till grupp 0|---|50min(14:40-15:30)|
 |||Summa: |21h 20min|
+|…|…|…|…|
+|Vecka 8(Iteration 5)|22/2 - Handledare möte|---|20min(9:15-9:35)|
+||22/2 - Dokumentation, uppdaterade iteration 4 med spenderad tider och skrev Iteration 5 med gruppen.|---|45min(9:35-10:20)|
+||22/2 - IFTTT - 1.1 status, gjorde refakturering för hur statusar hanteras eftersom jag kom på att om det sker 2 eller fler calls exakt samtidigt förra veckan så skrivs bara en av dem in.|klar|6h(10:20-16:20)|
 |||Tid totalt i projektet|-|
