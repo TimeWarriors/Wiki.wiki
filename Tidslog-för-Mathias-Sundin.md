@@ -10,7 +10,7 @@ Iteration 0, vecka 3
 |19/1|Introduktion||Kursintroduktion med gruppindelning|09:00 - 10:00|1|
 |19/1|Grupparbete||Möte med gruppen, fördelade ut roller & gick allämnt igenom viktiga saker.|10:00 - 11:00|1|
 |20/1|Kundmöte||Gruppen hade sitt första möte med kunden för att gå igenom kraven & vilken uppgift kunden har beställt utav gruppen.|08:15 - 09:00|0.75|
-|20/1|Grupparbete/Personligt arbete|HUE - 1, 3, 6, 7|Kollade igenom API:er & gick igenom struktur & risker med projektet i gruppen.|09:00 - 11:00|2|
+|20/1|Grupparbete/Personligt arbete|HUE - 1, 3, 6|Kollade igenom API:er & gick igenom struktur & risker med projektet i gruppen.|09:00 - 11:00|2|
 |21/1|Grupparbete||Möte med gruppen där vi gjorde projektplan, påbörjade högrisklista. Jag satt även & la upp vår Wiki på Github.|13:00 - 14:30|1.5|	
 |…|…|…|…|…|
 ||||Summa|6.25|
@@ -37,19 +37,19 @@ Iteration 1, vecka 4
 
 Iteration 2, vecka 5
 
-|Datum|Uppgift|Notis|Klockan|Tid(h)|
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
 |----|-------|------|------|----------:|
-|1/2|Handledarmöte|Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna. Vi fick även kritik för att vi hade missat en del saker i vår dokumentation|09:15 - 09:45|0.5|
-|1/2|Grupparbete|Jag/vi kompletterade all dokumentation som vi hade missat|09:45 - 11:00|1.25|
-|1/2|Kund|Åkte med kunden för att inhandla tekniken som vi jobbar mot|11:00 - 12:00|1|
-|2/2|Kundmöte|Vi gick igenom hur långt vi hade kommit & gick även igenom frågor som vi hade funderingar kring. Vi fick även en genomgång av kunden vart de hade installerat tekniken som vi skulle jobba mot|09:15 - 10:00|1|
-|2/2|Grupparbete|Har installerat Philips Hue på mobilen & testade mot deras debugger-sida via deras API|10:00 - 13:00|3|
-|2/2|Grupparbete|Vi gjorde egna funktioner i vår kod då vi nu kan stänga av & på lampan, samt ändra färg. Vi gjorde även en konverterare som räknar om xy till rgb. |13:00 - 14:30|1.5|
-|2/2|Grupparbete|Renskrev rapporten från kundmötet(3). |14:30 - 15:00|0.5|
-|3/2|Grupparbete|Vi kollade vad som hände om vi tog bort en lampa ur huben(vilket värde den nya lampan fick). Vi kollade även upp om det fanns pattern för Philips Hue, som gjorde att den blinkade av sig själv. Detta löste vi med egen kod senare under eftermiddagen i en toggle-funktion. Vi gjorde även en funktion som gör att vi kan ändra brightness på lampan.  När vi vara klara med våra funktioner så ändrade vi dom till prototype-funktioner & gjorde en ny scriptfil som testar våra funktioner för lamporna.|11:30 - 16:00|4.5|
-|4/2|Grupparbete|Förberedde en presentation för Peer Review|12:00 - 13:00|1|
-|5/2|Grupparbete|Kom lite tidigare än övriga gruppmedlemmar för att sätta upp tekniken & testa demo-koden för presentationen. Under detta block så höll jag även i en demo av hur långt vi hade kommit & tittade på övriga gruppers presentationer.|8:00 - 09:45|1.75|
-|5/2|Grupparbete/ Självständigt arbete|Gjorde en Peer Review på grupp0's presentation & Github-Wiki. Uppdaterade även våran egna wiki.|10:00 - 13:30|3.5|
+|1/2|Handledarmöte||Vi gick igenom vad vi hade gjort förra veckan & hur långt vi var komna. Vi fick även kritik för att vi hade missat en del saker i vår dokumentation|09:15 - 09:45|0.5|
+|1/2|Grupparbete||Jag/vi kompletterade all dokumentation som vi hade missat|09:45 - 11:00|1.25|
+|1/2|Kund||Åkte med kunden för att inhandla tekniken som vi jobbar mot|11:00 - 12:00|1|
+|2/2|Kundmöte||Vi gick igenom hur långt vi hade kommit & gick även igenom frågor som vi hade funderingar kring. Vi fick även en genomgång av kunden vart de hade installerat tekniken som vi skulle jobba mot|09:15 - 10:00|1|
+|2/2|Grupparbete||Har installerat Philips Hue på mobilen & testade mot deras debugger-sida via deras API|10:00 - 13:00|3|
+|2/2|Grupparbete||Vi gjorde egna funktioner i vår kod då vi nu kan stänga av & på lampan, samt ändra färg. Vi gjorde även en konverterare som räknar om xy till rgb. |13:00 - 14:30|1.5|
+|2/2|Grupparbete||Renskrev rapporten från kundmötet(3). |14:30 - 15:00|0.5|
+|3/2|Grupparbete||Vi kollade vad som hände om vi tog bort en lampa ur huben(vilket värde den nya lampan fick). Vi kollade även upp om det fanns pattern för Philips Hue, som gjorde att den blinkade av sig själv. Detta löste vi med egen kod senare under eftermiddagen i en toggle-funktion. Vi gjorde även en funktion som gör att vi kan ändra brightness på lampan.  När vi vara klara med våra funktioner så ändrade vi dom till prototype-funktioner & gjorde en ny scriptfil som testar våra funktioner för lamporna.|11:30 - 16:00|4.5|
+|4/2|Grupparbete||Förberedde en presentation för Peer Review|12:00 - 13:00|1|
+|5/2|Grupparbete||Kom lite tidigare än övriga gruppmedlemmar för att sätta upp tekniken & testa demo-koden för presentationen. Under detta block så höll jag även i en demo av hur långt vi hade kommit & tittade på övriga gruppers presentationer.|8:00 - 09:45|1.75|
+|5/2|Grupparbete/ Självständigt arbete||Gjorde en Peer Review på grupp0's presentation & Github-Wiki. Uppdaterade även våran egna wiki.|10:00 - 13:30|3.5|
 |…|…|…|…|…|
 ||||Summa|19.5|
 ||||Tid totalt i projektet|47.25|
