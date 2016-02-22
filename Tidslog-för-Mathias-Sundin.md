@@ -13,8 +13,8 @@ Iteration 0, vecka 3
 |20/1|Grupparbete/Personligt arbete|HUE - 1, 3, 6|Kollade igenom API:er & gick igenom struktur & risker med projektet i gruppen.|09:00 - 11:00|2|
 |21/1|Grupparbete||Möte med gruppen där vi gjorde projektplan, påbörjade högrisklista. Jag satt även & la upp vår Wiki på Github.|13:00 - 14:30|1.5|	
 |…|…|…|…|…|
-||||Summa|6.25|
-||||Tid totalt i projektet|6.25|
+|||||Summa|6.25|
+|||||Tid totalt i projektet|6.25|
 
 
 
@@ -105,4 +105,4 @@ Iteration 5, vecka 8
 |22/2|Individuellt/Dokumentation||Förbättrade dokumentationen|12:30 - 14:00|1.5|
 |…|…|…|…|…|…|
 |||||Summa|-|
-|||||Tid totalt i projektet|65|
+|||||Tid totalt i projektet|85.75|
