@@ -103,6 +103,7 @@ Iteration 5, vecka 8
 |22/2|Handledarmöte||Vi gick igenom vad vi kunde förbättra i vår dokumentation.|09:15 - 09:30|0.25|
 |22/2|Individuellt/Dokumentation||Förbättrade dokumentationen|09:30 - 10:30|1|
 |22/2|Individuellt/Dokumentation||Förbättrade dokumentationen|12:30 - 14:00|1.5|
+|22/2|Individuellt/Dokumentation||Gjorde research på test-ramverk, samt implementerade kod efter deras tutorials|14:00 - 15:30|1.5|
 |…|…|…|…|…|…|
 |||||Summa|-|
 |||||Tid totalt i projektet|85.75|
