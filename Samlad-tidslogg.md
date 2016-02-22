@@ -58,3 +58,18 @@
 |Tid totalt i projektet|327.25|
 
 
+### Iteration 4, vecka 7
+
+|Namn|Tid(tim)|
+|------|----------:|
+|Mathias Sundin|20.75|
+|Jonas Tornfors|21.75|
+|Lucas Wik|21.5|
+|Anton Larsson|16.5|
+|Richard Söderman|17|
+|Wictor Kihlbaum|27.25|
+|…|…|
+|Summa|124.75|
+|Tid totalt i projektet|452|
+
+
