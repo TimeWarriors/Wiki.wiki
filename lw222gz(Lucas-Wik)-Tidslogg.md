@@ -51,4 +51,5 @@
 |Vecka 8(Iteration 5)|22/2 - Handledare möte|---|20min(9:15-9:35)|
 ||22/2 - Dokumentation, uppdaterade iteration 4 med spenderad tider och skrev Iteration 5 med gruppen.|---|45min(9:35-10:20)|
 ||22/2 - IFTTT - 1.1 status, gjorde refakturering för hur statusar hanteras eftersom jag kom på att om det sker 2 eller fler calls exakt samtidigt förra veckan så skrivs bara en av dem in.|klar|6h(10:20-16:20)|
+||23/2 - IFTTT - 3 och 3.1, Är svagt förkyld så har inte kunnat göra allt för mycket idag men har refakturerat scheduleHandler så att den nu istället ska lägga upp ett event för varje tid som ett event händer på, alltså att alla som börjar eller slutar ett schemalagt event vid te x 15:15 får alla sina statusar ändrarde i ett och samma anrop istället för att alla har varsitt. Måste dock testas imorgon, inget har gjorts i själva API:et än heller för att kunna ta emot detta anropet.|Påbörjad|3h 30min(13:00-16:30)|
 |||Tid totalt i projektet|-|
