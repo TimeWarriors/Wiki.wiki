@@ -1,6 +1,6 @@
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
-|Kontakt|Kundmöte||1h 30min|---|
+|Kontakt|Kundmöte|[Kundmöte 6](https://docs.google.com/document/d/14Ev2cyXp1A_e_28PiR-UR5sBLa-jI1m__zwjKUGFiPQ/edit#heading=h.f3fgrv5f0kq)|1h 30min|---|
 |Handledarmöte|Möte med handledaren|---|6h|1h 40min|
 |Dokumentation, extra möten, forskning|Tid spenderat på något av titel ämnerna.|---|25h|---|
 |IFTTT, 1.1 - Status (refaktorering)|På sättet det är uppbyggt nu så skulle det ske en bugg om 2 personer gör status calls EXAKT samtidigt. För att undvika att detta ska hände så måste denna delen refaktoreras.|Klar|8h|6h|
