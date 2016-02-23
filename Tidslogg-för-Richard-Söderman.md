@@ -80,3 +80,14 @@ Iteration 4, vecka 7
 |…|…|…|…|…|
 ||||Summa|17|
 ||||Tid totalt i projektet|67|
+
+Iteration 5, vecka 8
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|22/2|Handledning|Grupp handledning|09:15 - 09:30|15min|	
+|22/2|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|13:00 - 16:00|3tim|
+|22/2|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|18:00 - 21:00|3tim|
+|…|…|…|…|…|
+||||Summa|17|
+||||Tid totalt i projektet|67|
