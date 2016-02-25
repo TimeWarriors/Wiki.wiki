@@ -1,4 +1,4 @@
-**Dokumentationen i tidsloggen är kladdig och huvudsakligen för mig att förstå när det kommer till vissa specifika saker, sen vecka 6 har jag börjat med titlat som täcker området jag spenderade tid i.**
+**Då jag var väldigt slarvig i början av projektet med min tidslogg så kan tydliga förbättringar börja ses vid början av Iteration 3.**
 
 
 |Vecka|Arbete|Krav/ Arbetsområde|Spenderad tid|
