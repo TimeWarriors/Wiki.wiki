@@ -54,5 +54,5 @@
 ||23/2 - Är svagt förkyld så har inte kunnat göra allt för mycket idag men har refakturerat scheduleHandler så att den nu istället ska lägga upp ett event för varje tid som ett event händer på, alltså att alla som börjar eller slutar ett schemalagt event vid te x 15:15 får alla sina statusar ändrarde i ett och samma anrop istället för att alla har varsitt. Måste dock testas imorgon, inget har gjorts i själva API:et än heller för att kunna ta emot detta anropet.|IFTTT - 3 och 3.1|3h 30min(13:00-16:30)|
 ||24/2 - Fortfarande lite sjuk så var ingen produktiv idag heller men testade lite av gårdagens implementation och fixade så att settings filen skrivs över så all data sparas korrekt. Måste nu bara skriva test kod för det jag har refakturerat denna veckan samt är det lite små saker här och där (consol.logs, vad de som jobbar på klienten vill ha med skickat i io.emit etc...) men tänkte ta det nästa gång vi alla är i skolan och jag är frisk.|IFTTT - 3 och 3.1|1h(10:00-11:00)|
 ||25/2 - Fixade snabbt så att socket emitsen skickar med behövd data för klienten.|IFTTT - 3 och 3.1|50min(10:40 - 11:30)|
-|||Tid totalt i projektet|-|
 ||25/2 - Gjorde en välbehövlig omstrukturering av min tidslogg.|Dokumentation|30min (11:30-12:00)|
+|||Tid totalt i projektet|-|
