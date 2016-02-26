@@ -80,6 +80,8 @@ Iteration 5, vecka 8
 |22/2|Handledarmöte|Vi hade möte med handledaren och fick feedback på det vi gjort|9:15 - 9:30|0.25|
 |22/2|Arbete med projektet|Fortsatt jobba med TimeLamp och fick klar den igår, nu ska vi bara refakturera koden och se till att allt fungerar rätt|9:30 - 14:30|5|
 |23/2|Kundmöte|Vi visade kunden hur det gick och fick nytt att göra, bara lite finslipningar av föregående krav|9:15 - 10:00|0.75|
-|23/2|Arbete med projektet|------|------|----------:|
+|23/2|Arbete med projektet|Jobbade vidare med timeLamp och den är redo för att testas i salar. Ska lägga till nightMode på lampan med.|10:00 - 14:30|4.5|
+|25/2|Dokumentation|Uppdaterat lite dokumentation.|10:00 - 12:00|2|
+|26/2|Dokumentation|Skrivit i min personliga dokumentation och planerat inför nästa vecka då vi ska börja med tv skärmen|11:00 - 14:00|3|
 ||||Summa|16.5|
-||||Tid totalt i projektet|69.5 timmar|
+||||Tid totalt i projektet|86 timmar|
