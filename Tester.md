@@ -32,41 +32,71 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 ***
 
-**timeEditApi**
+##timeEditApi
 
-|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
-|-----|-----|--------|-----------|----------:|-------|
-|getTodaysSchedule(id)|man får tillbaka dagens schema för det man specificerade |man får ett object med dagens schema|fungerar|2016-02-14|richard söderman|
-|getSchedule(id)|man får tillbaka schemat för det man specificerade|man får ett object med dagens schema|fungerar|2016-02-14|richard söderman|
-|search(id)|man söker på ett rum eller kurs eller något annat och man får tillbaka alla matchande resultat|man får tillbaka ett object innehållande resultatet man sökte på|fungerar|2016-02-14|richard söderman|
-||||||
+**Översikt**
 
-**live coding api**
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+|1. getTodaysSchedule(id) |fungerar|2016-02-14|richard söderman|
+|2. getSchedule(id) |rungerar|2016-02-14|richard söderman|
+|3. search(id) |fungerar|2016-02-14|richard söderman|
 
-|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
-|-----|-----|--------|-----------|----------:|-------|
-||||||
-||||||
+**Detaljerade resultat**
 
-**timeLamp**
-
-|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
-|-----|-----|--------|-----------|----------:|-------|
-||||||
-||||||
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-----|--------|
+|1. getTodaysSchedule(id)|man får tillbaka dagens schema för det man specificerade |man får ett object med dagens schema|
+|2. getSchedule(id)|man får tillbaka schemat för det man specificerade|man får ett object med dagens schema|
+|3. search(id)|man söker på ett rum eller kurs eller något annat och man får tillbaka alla matchande resultat|man får tillbaka ett object innehållande resultatet man sökte på|
+||||
 
 
-**colorTimeConverter**
+##timeLamp
+
+**Översikt**
+
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+|||||
+
+**Detaljerade resultat**
+
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-----|----|
+||||
+
+
+
+##colorTimeConverter
+
+**Översikt**
+
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+|1. getColor(startTime, endTime, currentTime, startColor, endColor)|fungerar|2016-02-22|JT|
+
+**Detaljerade resultat**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
 |-----|-----|--------|-----------|----------|-------|
-|getColor(startTime, endTime, currentTime, startColor, endColor)|getColor returnerar ett hue-värde som är samma som om lampan har fadeat i x minuter|Testkod har skrivits som förväntar sig ett visst resultat från funktionen. Funktionen returnerar det förväntade resultatet och det fungerar därmed. Jag har även testat detta genom att jämföra den uträknade huekoden genom att fadea lampan över en timme och den andra inställd på att börja efter en halvtimme och ha en färg uträknad av funktionen. Jag märker ingen skillnad på de olika färgerna när den första lampan har kört i en halvtimme och då fadeat över till en annan färg. De fadear sedan över tillsammans till den slutgiltiga färgen.|fungerar|2016-02-12|JT|
+|1. getColor(startTime, endTime, currentTime, startColor, endColor)|getColor returnerar ett hue-värde som är samma som om lampan har fadeat i x minuter|Ett mocha-test har skrivit för att kolla så att funktionen returnerar ett förväntat värde. Jag har även testat detta genom att jämföra den uträknade huekoden genom att fadea lampan över en timme och den andra inställd på att börja efter en halvtimme och ha en färg uträknad av funktionen. Jag märker ingen skillnad på de olika färgerna när den första lampan har kört i en halvtimme och då fadeat över till en annan färg. De fadear sedan över tillsammans till den slutgiltiga färgen.|fungerar|2016-02-22|JT|
 
-**IFTTT REST api**
+##IFTTT REST api
 
-|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
-|-----|-------|--------|-----------|----------|-------|
-|app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.)Det förväntade resultatet är att presence statuesen får sitt motsatta värde (true/ false) beroende på vad som redan står i .json filen.|Med ny kod så är det en bugg med socket emit.|Fungerar inte|19/2|LW|
-|app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.) Testet går ut på att se vad som händer när en variabel i public_data objektet inte finns där den ska finnas.|Inte testat ännu.|
-|Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|Klar|2016-02-15|MS|
-|-----|-------|--------|-----------|----------|-------|
+**Översikt**
+
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+|1. app.post('/update/:id/:presence', function(req, res)...|Fungerar ej|2016-02-19|LW|
+|2. app.post('/update/:id/:presence', function(req, res)...|ej testad|||
+|3. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-02-15|MS|
+
+**Detaljerade resultat**
+
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-------|--------|
+|1. app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.)Det förväntade resultatet är att presence statuesen får sitt motsatta värde (true/ false) beroende på vad som redan står i .json filen.|Med ny kod så är det en bugg med socket emit.|
+|2. app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.) Testet går ut på att se vad som händer när en variabel i public_data objektet inte finns där den ska finnas.|Inte testat ännu.|
+|3. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|
+|-----|-------|--------|
