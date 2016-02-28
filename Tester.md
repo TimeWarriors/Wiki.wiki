@@ -4,7 +4,7 @@ Om det inte är specificerat i testerna så sker alla tester manuellt.
 
 Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa iterationsplan om de är stora.
 
-lightHandler
+##lightHandler
 
 **Översikt**
 
