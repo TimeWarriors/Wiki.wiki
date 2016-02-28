@@ -13,7 +13,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |4. toggleWarning(lampId, bool, blinkrate)|Fungerar|2016-02-09|JT|
 |5. setWarning(lampId, blinkrate, seconds, hue)|Fungerar|2016-02-22|JT|
 |6. changeColorWithHue(lampId, hue, secondsToChange) |Fungerar|2016-02-26|JT|
-|7. changeSaturation(lampId, saturation) |Fungerar||JT|
+|7. changeSaturation(lampId, saturation) |Fungerar|2016-02-26|JT|
 |-----|-----|----|-------|
 
 
