@@ -4,7 +4,9 @@ Om det inte är specificerat i testerna så sker alla tester manuellt.
 
 Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa iterationsplan om de är stora.
 
-**lightHandler**
+lightHandler
+
+**Översikt**
 
 |Funktion|Status|Senast Testad|testad av|
 |-----|-----|----|-------|
@@ -16,7 +18,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |6. changeColorWithHue(lampId, hue, secondsToChange) |Fungerar|2016-02-26|JT|
 |7. changeSaturation(lampId, saturation) |Fungerar|2016-02-26|JT|
 
-
+**Detaljerade resultat**
 
 |Funktion|Förväntat resultat|Verkligt resultat|
 |-----|-----|----|
