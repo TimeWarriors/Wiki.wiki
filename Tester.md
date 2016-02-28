@@ -30,6 +30,8 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |6. changeColorWithHue(lampId, hue, secondsToChange)|Man ska kunna ändra färg på lampan med en hue kod.|Färgen ändras med med korrekt inparametrar. Denna funktion har testats med en testkod skriven i mocha. |
 |7. changeSaturation(lampId, saturation)|Man ska kunna ändra färgmättnaden|Färgmättnaden ändras korrekt. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
 
+***
+
 **timeEditApi**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
