@@ -6,16 +6,27 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 **lightHandler**
 
-|Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
-|-----|-----|----|----|----------:|-------|
-|changeColor(lampId, r, g, b)|skickas en ny färg in så ska lampan byta färg|lampan byter färg|fungerar|2016-02-9|JT|
-|changeColor(lampId, r, g, b, secondsToChange)|skickas en ny färg in och en parameter för hur lång tid det ska ta att ändra färg så ska lampan fadea färg över den specificerade tiden|lampan byter färg|fungerar|2016-02-09|JT|
-|changeBrightness(lampId, brightness)|skickas en ny brightness(0-255) ska ljusstyrkan ändras|ljusstyrkan ändras. Denna funktion har även testats med en testkod som skriver ut resultatet i konsolen. Testkodens resultat var lyckat |fungerar|2016-02-18|JT|
-|On(lampId, bool)|skickas lampId tillsammans med true/false så ska lampan sättas på eller av|lampan sätts på eller stängs av beroende på vad man skickar in. Denna funktion har även testats med en testkod som skriver ut resultatet i konsolen. Testkodens resultat var lyckat|fungerar|2016-02-18|JT|
-|toggleWarning(lampId, bool, blinkrate(optional))|man sa kunna sätta igång och stänga av en varningsfunktion som gör att lampan pulserar/blinkar|lampan blinkar/pulserar och den går att stänga av med samma funktion|fungerar|2016-02-09|JT|
-|setWarning(lampId, blinkrate, seconds)|man ska kunna sätta lampan på att pulsera/blinka under x antal sekunder.|lampan pulserar så snabbt och länge som specificerat|fungerar|2016-02-09|JT|
-|changeColorWithHue(lampId, hue, secondsToChange)|Man ska kunna ändra färg på lampan med en hue kod.|Färgen ändras med med korrekt inparametrar. Denna funktion har även testats med en testkod som skriver ut resultatet i konsolen. Testkodens resultat var lyckat|fungerar|2016-02-18|JT|
-|changeSaturation(lampId, saturation)|Man ska kunna ändra färgmättnaden|Färgmättnaden ändras korrekt. Denna funktion har även testats med en testkod som skriver ut resultatet i konsolen. Testkodens resultat var lyckat|fungerar|2016-02-18|JT|
+|Funktion|Status|Senast Testad|testad av|
+|1. changeColor(lampId, r, g, b)|Fungerar|2016-02-9|JT|
+|2. changeBrightness(lampId, brightness)|Fungerar|2016-02-26|JT|
+|3. On(lampId, bool)|Fungerar|2016-02-18|JT|
+|4. toggleWarning(lampId, bool, blinkrate)|Fungerar|2016-02-09|JT|
+|5. setWarning(lampId, blinkrate, seconds, hue)|Fungerar|2016-02-22|JT|
+|6. changeColorWithHue(lampId, hue, secondsToChange) |Fungerar|2016-02-26|JT|
+|7. changeSaturation(lampId, saturation) |Fungerar||JT|
+|-----|-----|----|-------|
+
+
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-----|----|
+|1. changeColor(lampId, r, g, b,secondsToChange)|skickas en ny färg in så ska lampan byta. Lampan ska även byta färg över den specificerade tiden|lampan byter färg över den tid man angett|
+|2. changeBrightness(lampId, brightness)|skickas en ny brightness(0-255) ska ljusstyrkan ändras|ljusstyrkan ändras. Denna funktion testas även mot en testkod skriven med mocha. Testkodens resultat var lyckat |
+|3. On(lampId, bool)|skickas lampId tillsammans med true/false så ska lampan sättas på eller av|lampan sätts på eller stängs av beroende på vad man skickar in. Denna funktion har även testats med en testkod som skriver ut resultatet i konsolen. Testkodens resultat var lyckat|
+|4. toggleWarning(lampId, bool, blinkrate(optional))|man sa kunna sätta igång och stänga av en varningsfunktion som gör att lampan pulserar/blinkar|lampan blinkar/pulserar och den går att stänga av med samma funktion|fungerar|2016-02-09|JT|
+|5. setWarning(lampId, blinkrate, seconds, hue)|man ska kunna sätta lampan på att pulsera/blinka under x antal sekunder. Den ska blinka i den hue man anger för att sedan byta tillbaka|lampan pulserar så snabbt, länge och i den färg som man specificerat och byter sedan tillbaka till korrekt färg|
+|6. changeColorWithHue(lampId, hue, secondsToChange)|Man ska kunna ändra färg på lampan med en hue kod.|Färgen ändras med med korrekt inparametrar. Denna funktion har testats med en testkod skriven i mocha. |
+|7. changeSaturation(lampId, saturation)|Man ska kunna ändra färgmättnaden|Färgmättnaden ändras korrekt. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
+
 **timeEditApi**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
