@@ -7,6 +7,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 **lightHandler**
 
 |Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
 |1. changeColor(lampId, r, g, b)|Fungerar|2016-02-9|JT|
 |2. changeBrightness(lampId, brightness)|Fungerar|2016-02-26|JT|
 |3. On(lampId, bool)|Fungerar|2016-02-18|JT|
@@ -14,7 +15,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |5. setWarning(lampId, blinkrate, seconds, hue)|Fungerar|2016-02-22|JT|
 |6. changeColorWithHue(lampId, hue, secondsToChange) |Fungerar|2016-02-26|JT|
 |7. changeSaturation(lampId, saturation) |Fungerar|2016-02-26|JT|
-|-----|-----|----|-------|
+
 
 
 |Funktion|Förväntat resultat|Verkligt resultat|
