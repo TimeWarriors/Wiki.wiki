@@ -80,7 +80,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
 |-----|-----|--------|-----------|----------|-------|
-|1. getColor(startTime, endTime, currentTime, startColor, endColor)|getColor returnerar ett hue-värde som är samma som om lampan har fadeat i x minuter|Ett mocha-test har skrivit för att kolla så att funktionen returnerar ett förväntat värde. Jag har även testat detta genom att jämföra den uträknade huekoden genom att fadea lampan över en timme och den andra inställd på att börja efter en halvtimme och ha en färg uträknad av funktionen. Jag märker ingen skillnad på de olika färgerna när den första lampan har kört i en halvtimme och då fadeat över till en annan färg. De fadear sedan över tillsammans till den slutgiltiga färgen.|fungerar|2016-02-22|JT|
+|1. getColor(startTime, endTime, currentTime, startColor, endColor)|getColor returnerar ett hue-värde som är samma som om lampan har fadeat i x minuter|Ett mocha-test har skrivit för att kolla så att funktionen returnerar ett förväntat värde. Testet lyckas|fungerar|2016-02-22|JT|
 
 ##IFTTT REST api
 
