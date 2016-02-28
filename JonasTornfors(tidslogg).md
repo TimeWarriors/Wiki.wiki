@@ -107,5 +107,6 @@
 ||23/2|test mot changeColorWithHue med mocha. Fick ut något konstigt felmeddelande när testet failar. Hade missat ett return som man tydligen skulle ha om det misslyckades.(return done() istället för done() som när testet lyckas)|14:30-16:45(2h 15m)|
 ||25/2|Mer tester i lightHandler. Testet mot changeSaturation buggar av någon anledning och visar ofta fel resultat. Försökt fixa men får den inte att fungera bra, kommenterade därför ut den så länge.|14:00-16:30(2h 30m)|
 ||26/2|Försökt att få testerna att sluta fungera. Därför kollat igenom de olika testkoderna och funktionerna för att försöka lista ut varför vissa tester buggar. Gjorde en console.log och då verkade allt fungera bättre av någon anledning som jag inte vet... testerna kraschar nu betydligt mindre men det händer fortfarande lite då och då. Antagligen pga att de api anrop man gör mot hue tar lite tid. Det fungerar i alla fall betydligt bättre nu.|13:00-15:30(2h 30m)|
-|||Summa|16h 30m|
-|||Tid totalt i projektet|94h 30m|
+||28/2|Gjort om layouten på testerna. Tog lite längre tid pga att proppen gick i huset två gånger så att jag fick börja om...|13:00-14:00, 15:45-16:30(1h 30m)|
+|||Summa|18h|
+|||Tid totalt i projektet|96h|
