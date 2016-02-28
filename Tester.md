@@ -10,7 +10,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 |Funktion|Status|Senast Testad|testad av|
 |-----|-----|----|-------|
-|1. changeColor(lampId, r, g, b)|Fungerar|2016-02-9|JT|
+|1. changeColor(lampId, r, g, b)|Fungerar|2016-02-09|JT|
 |2. changeBrightness(lampId, brightness)|Fungerar|2016-02-26|JT|
 |3. On(lampId, bool)|Fungerar|2016-02-18|JT|
 |4. toggleWarning(lampId, bool, blinkrate)|Fungerar|2016-02-09|JT|
