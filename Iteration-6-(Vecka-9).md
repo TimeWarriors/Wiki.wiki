@@ -1,4 +1,7 @@
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
-|Kontakt|Kundmöte|[Kundmöte 6](https://docs.google.com/document/d/14Ev2cyXp1A_e_28PiR-UR5sBLa-jI1m__zwjKUGFiPQ/edit#heading=h.f3fgrv5f0kq)|1h 30min|2h|
-|Handledarmöte|Möte med handledaren|---|6h|1h 40min|
+|Kontakt|Kundmöte|---|1h 30min|---|
+|Handledarmöte|Möte med handledaren|---|6h|2h|
+|Dokumentation, forskning, extramöten|Tid spenderat på något av titel ämnerna.|---|20h|---|
+|Testning|Fortsatt manuell/ enhetstestning|---|20h|---|
+|IFTTT: 3.2 - Stad, (refaktorering) 3 - Busy Status|Så som det blir tänkt nu så måste alla användare göra 2 stycken IFTTT request, en för Växjö och en för Kalmar, så måste uppdatera post metoden. Därefter måste också det också ske lite refaktorering på kod jag skrev förra veckan i server.js|Ej påbörjad|4h|---|
