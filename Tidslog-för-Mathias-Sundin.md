@@ -109,7 +109,6 @@ Iteration 5, vecka 8
 |23/2|Indivuduellt||CSS|14:15-16:00|1.75|
 |25/2|Individuellt||Satt med client-sidan för IFTTT_ReSTAPI.|12:00-15:00|3|
 |26/2|Research||Läste på & kom med förslag & ideér till de övriga gruppmedlemmarna.|12:00-14:00|2|
-
 |…|…|…|…|…|…|
 |||||Summa|15.25|
 |||||Tid totalt i projektet|101|
