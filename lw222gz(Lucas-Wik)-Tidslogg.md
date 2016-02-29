@@ -55,4 +55,12 @@
 ||24/2 - Fortfarande lite sjuk så var ingen produktiv idag heller men testade lite av gårdagens implementation och fixade så att settings filen skrivs över så all data sparas korrekt. Måste nu bara skriva test kod för det jag har refakturerat denna veckan samt är det lite små saker här och där (consol.logs, vad de som jobbar på klienten vill ha med skickat i io.emit etc...) men tänkte ta det nästa gång vi alla är i skolan och jag är frisk.|IFTTT - 3 och 3.1|1h(10:00-11:00)|
 ||25/2 - Fixade snabbt så att socket emitsen skickar med behövd data för klienten.|IFTTT - 3 och 3.1|50min(10:40 - 11:30)|
 ||25/2 - Gjorde en välbehövlig omstrukturering av min tidslogg.|Dokumentation|30min (11:30-12:00)|
+|||Summa|12h 55min|
+|…|…|…|…|
+|Vecka 9 (Iteration 6)|29/2 - Handledar möte|Handledar möte|15min (9:15-9:30)|
+||29/2 - Gjorde välbehövd refaktorering, tog hand om säkerhets risker och gjorde koden allmänt lättare.|IFTTT, 3 och 3.1 refaktorering|2h 30min(9:30-12:00)|
+||29/2 - Började testa att skriva lite mocha testning, funkar ok men har fortfarande ett problem då min server ger socket hang up error. Måste ta reda på varför detta sker imorgon.|Testning|2h (12:00-14:00)|
+|||Summa|?|
+|…|…|…|…|
 |||Tid totalt i projektet|-|
+
