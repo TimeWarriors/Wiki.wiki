@@ -104,6 +104,12 @@ Iteration 5, vecka 8
 |22/2|Individuellt/Dokumentation||Förbättrade dokumentationen|09:30 - 10:30|1|
 |22/2|Individuellt/Dokumentation||Förbättrade dokumentationen|12:30 - 14:00|1.5|
 |22/2|Individuellt/Dokumentation||Gjorde research på test-ramverk, samt implementerade kod efter deras tutorials|14:00 - 15:30|1.5|
+|23/2|Grupparbete||Gick igenom kundmötet.|10:00-11:00|1|
+|23/2|Indivuduellt||Gjorde en mockup på de nya kraven då jag fortfarande väntar på den nya server-koden.|11:00-14:15|3.25|
+|23/2|Indivuduellt||CSS|14:15-16:00|1.75|
+|25/2|Individuellt||Satt med client-sidan för IFTTT_ReSTAPI.|12:00-15:00|3|
+|26/2|Research||Läste på & kom med förslag & ideér till de övriga gruppmedlemmarna.|12:00-14:00|2|
+
 |…|…|…|…|…|…|
-|||||Summa|-|
-|||||Tid totalt i projektet|85.75|
+|||||Summa|15.25|
+|||||Tid totalt i projektet|101|
