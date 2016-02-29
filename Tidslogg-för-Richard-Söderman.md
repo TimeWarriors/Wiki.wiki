@@ -90,5 +90,5 @@ Iteration 5, vecka 8
 |22/2|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|18:00 - 21:00|3tim|
 |23/2|Kundmöte|möte med kund|09:15 - 10:00|45tim|
 |…|…|…|…|…|
-||||Summa|17|
+||||Summa|7|
 ||||Tid totalt i projektet|67|
