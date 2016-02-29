@@ -2,7 +2,7 @@
 
 <h1>Individuell Tidslog</h1>
 
-<h2>(#Vecka-3)</h2>
+<h2>(#Vecka 3)</h2>
 
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
