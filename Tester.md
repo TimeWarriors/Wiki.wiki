@@ -88,14 +88,13 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 |Funktion|Status|Senast Testad|testad av|
 |-----|-----|----|-------|
-|1. app.post('/update/:id/:presence', function(req, res)...|Fungerar ej|2016-02-19|LW|
-|2. app.post('/update/:id/:presence', function(req, res)...|ej testad|||
-|3. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-02-15|MS|
+|1. app.post('/update/:id/:city/:presence', function(req, res)...|Fungerar|2016-03-01|LW|
+|2. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-02-15|MS|
 
 **Detaljerade resultat**
 
 |Funktion|Förväntat resultat|Verkligt resultat|
 |-----|-------|--------|
-|1. app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.)Det förväntade resultatet är att presence statuesen får sitt motsatta värde (true/ false) beroende på vad som redan står i .json filen.|Med ny kod så är det en bugg med socket emit.|
-|2. app.post('/update/:id/:presence', function(req, res)...|(Detta testet körs inte manuellt utan har ett test script som gör ett test anrop.) Testet går ut på att se vad som händer när en variabel i public_data objektet inte finns där den ska finnas.|Inte testat ännu.|
-|3. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|
+|1.|(Enhetstest) Vid inskickning av korrekta parametrar så ska användaren läggas till i en kö|När ett korrekt id skickas in så läggs användaren in i kön.|
+|1.|(Enhetstest) Vid inskickning av felaktiga parametrar så ska användaren inte läggas till i kön.|När ett felaktigt id skickas in så läggs användaren inte till i kön.|
+|2. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|
