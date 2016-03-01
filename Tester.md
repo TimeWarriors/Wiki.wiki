@@ -89,7 +89,9 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |Funktion|Status|Senast Testad|testad av|
 |-----|-----|----|-------|
 |1. app.post('/update/:id/:city/:presence', function(req, res)...|Fungerar|2016-03-01|LW|
-|2. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-02-15|MS|
+|2. app.get('/', function(req, res)...|Fungerar|2016-03-01|LW|
+|3. app.get("/userData", function(req, res)...|EJ TESTAT|||
+|4. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-02-15|MS|
 
 **Detaljerade resultat**
 
@@ -97,4 +99,6 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |-----|-------|--------|
 |1.|(Enhetstest) Vid inskickning av korrekta parametrar så ska användaren läggas till i en kö|När ett korrekt id skickas in så läggs användaren in i kön.|
 |1.|(Enhetstest) Vid inskickning av felaktiga parametrar så ska användaren inte läggas till i kön.|När ett felaktigt id skickas in så läggs användaren inte till i kön.|
-|2. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|
+|2.|(Enhetstest) Vid en get av sidan så ska statusenkoden vara 200|När en get körs av klienten så är statuskoden 200|
+|3.|(Enhetstest) Vid en get av denna URL:en så ska en array skickas tillbaka som innehåller objeckt|EJ TESTAT|
+|4. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|
