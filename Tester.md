@@ -88,17 +88,34 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 |Funktion|Status|Senast Testad|testad av|
 |-----|-----|----|-------|
-|1. app.post('/update/:id/:city/:presence', function(req, res)...|Fungerar|2016-03-01|LW|
-|2. app.get('/', function(req, res)...|Fungerar|2016-03-01|LW|
-|3. app.get("/userData", function(req, res)...|EJ TESTAT|||
+|1. Server|---|---|---|
+|1.1 app.post('/update/:id/:city/:presence', function(req, res)...|Fungerar|2/3-16|LW|
+|1.2 app.get('/', function(req, res)...|Fungerar|2/3-16|LW|
+|1.3 app.get("/userData", function(req, res)...|Fungerar|2/3-16|LW|
+|2. queueHandler|---|---|---|
+|2.1 handelQueue(changes)|Fungerar|2/3-16|LW| 
+|2.2 AddToQueue(user)|Fungerar|2/3-16|LW| 
+|3. scheduleHandler|---|---|---|
+|3.1 getUserSchedule(user)|Fungerar|2/3-16|LW|
+|3.2 InitiateTimers()|Fungerar|1/3-16|LW|
+|3.3 scheduleEvents(scheduledEvents, fileName)|Fungerar|1/3-16|LW|
 |4. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-02-15|MS|
 
 **Detaljerade resultat**
 
 |Funktion|Förväntat resultat|Verkligt resultat|
 |-----|-------|--------|
-|1.|(Enhetstest) Vid inskickning av korrekta parametrar så ska användaren läggas till i en kö|När ett korrekt id skickas in så läggs användaren in i kön.|
-|1.|(Enhetstest) Vid inskickning av felaktiga parametrar så ska användaren inte läggas till i kön.|När ett felaktigt id skickas in så läggs användaren inte till i kön.|
-|2.|(Enhetstest) Vid en get av sidan så ska statusenkoden vara 200|När en get körs av klienten så är statuskoden 200|
-|3.|(Enhetstest) Vid en get av denna URL:en så ska en array skickas tillbaka som innehåller objeckt|EJ TESTAT|
+|1.1|(Enhetstest) Vid inskickning av korrekta parametrar så ska användaren läggas till i en kö|När ett korrekt id skickas in så läggs användaren in i kön.|
+|1.1|(Enhetstest) Vid inskickning av felaktiga parametrar så ska användaren inte läggas till i kön.|När ett felaktigt id skickas in så läggs användaren inte till i kön.|
+|1.2|(Enhetstest) Vid en get av sidan så ska statusenkoden vara 200|När en get körs av klienten så är statuskoden 200|
+|1.3|(Enhetstest) Vid en get av denna URL:en så ska en array skickas tillbaka som innehåller objeckt|EJ TESTAT|
+|2.1|(Enhetstest) Vid inskickning av data där addedCount är större eller lika med 1 och updateTimer är undefined så ska en timer initieras|Då addedCount var större eller lika med 1 och updateTimer är undefined så initerades en timer.|
+|2.1|(Enhetstest) Vid inskickning av data där addedCount är större eller lika med 1 och updateTimer är definerat så ska en timer inte initieras|Då addedCount var större eller lika med 1 och updateTimer är definerat så initierades inte en timer.|
+|2.1|(Enhetstest) Vid inskickning av data där addedCount är lägre eller lika med 0 och updateTimer är undefined så ska en timer inte initieras|Då addedCount var lägre eller lika med 0 och updateTimer är undefined så initierades inte en timer.|
+|2.1|(Enhetstest) Vid inskickning av data där addedCount är lägre eller lika med 0 och updaterTImer är definerat så ska en timer inte initieras|Då addedCount vad lägre eller lika med 0 och updateTimer är defined så initierades inte en timer.|
+|2.2|(Enhetstest) Vid inskickning av 2 användare vid exakt samma tidspunkt så ska båda läggas till i kön.|Då ett timat event lägger till 2 användare vid samma tid fast i 2 olika anrop så las båda till i kön.|
+|3.1|(Manuellet test) Då namnet på en användare inte hittas så ska ett fel loggas.|Vid körning av metoden då användarens namn inte hittas så fångas felet och loggas.|
+|3.1|(Manuellt test) Då namnet på en användare hittas så ska ett array värde läggas till på user objektet som innehåller alla deras bokningar för dagen.|När timeEdit API:et lyckas hitta användarens namn så läggs en array till på user objektet som innehåller all boknings data för dagen, därefter retuneras hela objektet.|
+|3.2|(Manuellt test) Utav användning av metod 3.1 så ska den dagligen vid en bestämd tid skapa en array i följande format: [{time: 12:00, events: [{id: userID, room: scheduledRoomToBeIn}, ...]}, ...] som skickas till metod 3.3|Vid den bestämda reaccurance reglen så skickar metoden lyckat en rätt strukturerad array till medtod 3.3|
+|3.3|(Manuellt test) Utan användning av data från medtod 3.2 så ska events skapas som körs vid den givna tiden och ändrar statusen på alla användare som är registrerarde på det eventet. TIPS: Att hård koda in tiden kan vara buggigt då den senaste bindade datan för eventet används.|Vid den givna tiden så skrev den över korrekt data för korrekta användare.|
 |4. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|
