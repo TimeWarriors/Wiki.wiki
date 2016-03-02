@@ -65,6 +65,8 @@
 ||1/3 - La snabbt till så man nu också kan skicka in en stad i update callsen, tog samt bort busy statusen eftersom den inte behövs.|IFTTT 3.2 - Stad|1h(12:00-13:00)|
 ||1/3 - Fortsatte att skriva lite enhets tester och lära mig hur mocha fungerar. Känner att detta är MYCKET mer effektivt än att sitta och skriva ett test script som jag gjorde innan för att testa. Har också manuellt testat för dagens nya refaktorering/ implementation.|Testning|2h 20min(13:00-15:20)|
 ||1/3 - Uppdaterade test dokumentationen för IFTTT då Jonas gjorde en bättre struktur utav det förra veckan.|Dokumentation|20min(15:20-15:40)|
+||2/3 - Skrev mer tester och gjort manuella tester för de metoder jag inte kunde testa.|Testning|3h(12:45-15:45)|
+||2/3 - Uppdaterade test dokumentationen med flera tester och mera detaljerat på de manuella testerna som genomfördes igår.|Dokumentation|40min (15:45-16:25)|
 |||Summa|?|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
