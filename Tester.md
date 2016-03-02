@@ -108,7 +108,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |1.1|(Enhetstest) Vid inskickning av korrekta parametrar så ska användaren läggas till i en kö|När ett korrekt id skickas in så läggs användaren in i kön.|
 |1.1|(Enhetstest) Vid inskickning av felaktiga parametrar så ska användaren inte läggas till i kön.|När ett felaktigt id skickas in så läggs användaren inte till i kön.|
 |1.2|(Enhetstest) Vid en get av sidan så ska statusenkoden vara 200|När en get körs av klienten så är statuskoden 200|
-|1.3|(Enhetstest) Vid en get av denna URL:en så ska en array skickas tillbaka som innehåller objeckt|EJ TESTAT|
+|1.3|(Enhetstest) Vid en get av denna URL:en så ska en array skickas tillbaka som innehåller objeckt|Då man hämtar den publika datan så är den i array format.|
 |2.1|(Enhetstest) Vid inskickning av data där addedCount är större eller lika med 1 och updateTimer är undefined så ska en timer initieras|Då addedCount var större eller lika med 1 och updateTimer är undefined så initerades en timer.|
 |2.1|(Enhetstest) Vid inskickning av data där addedCount är större eller lika med 1 och updateTimer är definerat så ska en timer inte initieras|Då addedCount var större eller lika med 1 och updateTimer är definerat så initierades inte en timer.|
 |2.1|(Enhetstest) Vid inskickning av data där addedCount är lägre eller lika med 0 och updateTimer är undefined så ska en timer inte initieras|Då addedCount var lägre eller lika med 0 och updateTimer är undefined så initierades inte en timer.|
