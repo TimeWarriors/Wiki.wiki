@@ -67,6 +67,9 @@
 ||1/3 - Uppdaterade test dokumentationen för IFTTT då Jonas gjorde en bättre struktur utav det förra veckan.|Dokumentation|20min(15:20-15:40)|
 ||2/3 - Skrev mer tester och gjort manuella tester för de metoder jag inte kunde testa.|Testning|3h(12:45-15:45)|
 ||2/3 - Uppdaterade test dokumentationen med flera tester och mera detaljerat på de manuella testerna som genomfördes igår.|Dokumentation|40min (15:45-16:25)|
+||3/3 - Implementerade den dagliga reseten av presence statusen, funderade vart den skulle passa som bästa och det görs samtidigt som när det skapas events för användares schemalagda events.|IFTTT 1.2 - Reset|30min (11:30-12:00)|
+||3/3 - Gjorde lite finishing touches och funderade över att ha en settings fil där en admin kan skriva in meddelanden som anges då en lärare är i skolan men inte har något på schemat, men lär det vara. Skrev också ett tillfälligt test i som anropas i server.js för att hjälpa testning på klienten när en sal sätts på en användare.|IFTTT| 3h (12:00-15:00)|
+||4/3 - Uppdaterade README filen för IFTTT repot med en installtions och bruk anvisningar. Samt så skrev jag en väldigt detaljerad guide för att koppla upp någon emot IFTTT.|Dokumentation|45min (15:00-15:45)|
 |||Summa|?|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
