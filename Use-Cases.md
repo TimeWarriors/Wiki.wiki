@@ -33,3 +33,9 @@
  * 1. En elev går till närvaro skärmen för att se om läraren han/hon söker efter.
  * 2.A Skärmen är avstängd och eleven får inte datan han/hon inte söker efter. -> Fail.
  * 2.B Skärmen gör sitt jobb och visar statusen av alla registrerade lärare. -> Success.
+
+##TimeLamp
+###Use case 1 
+* 1. En elev är ett geni och kommer på en jätte bra ny funktion till lamp systemet och får tillstånd att göra sin egna modul till den.
+* 2.A Vårt modul system fungerar ej och det sker inte korrekt implementation. -> Fail
+* 2.B Eleven gör sin modul och får den implementerad och Johan lägger in den i systemet. -> Sucess
