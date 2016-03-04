@@ -70,6 +70,7 @@
 ||3/3 - Implementerade den dagliga reseten av presence statusen, funderade vart den skulle passa som bästa och det görs samtidigt som när det skapas events för användares schemalagda events.|IFTTT 1.2 - Reset|30min (11:30-12:00)|
 ||3/3 - Gjorde lite finishing touches och funderade över att ha en settings fil där en admin kan skriva in meddelanden som anges då en lärare är i skolan men inte har något på schemat, men lär det vara. Skrev också ett tillfälligt test i som anropas i server.js för att hjälpa testning på klienten när en sal sätts på en användare.|IFTTT| 3h (12:00-15:00)|
 ||4/3 - Uppdaterade README filen för IFTTT repot med en installtions och bruk anvisningar. Samt så skrev jag en väldigt detaljerad guide för att koppla upp en användare emot IFTTT. Också uppdaterat testdokumentationen en del.|Dokumentation|1h 10min (15:00-16:10)|
+||5/3 - Skrev om testet åt klienten då jag upptäckte det jag skrev igår var helt fel och fungerade ej. Samt var det en snabb hotfix i queueHandler då Jonas kom på att om en lärare lämnar skol området under ett schemalagt event (ex. tidigt avslut, blir sjuk på plats etc.) så har fortfarande läraren en sal under sitt namn då de inte är på skol området. Hotfixen var dock bara att lägga till en rad i queueHandler.|Testning|30min(11:15-11:45)|
 |||Summa|?|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
