@@ -11,10 +11,10 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
 |1 – Lyser|1, 3, 6, 7|Lampan ska kunna lysa i olika färger, ändra ljusstyrka och en varnings blink.|Klar|
-|2 – Bokningar/Föreläsningar|1, 3, 6, 7|Lampan styrs utifrån bokningar och föreläsningar|Ej påbörjat|
-|3 - Live stream|1, 3, 6, 7|Lampan styrs även utifrån om live streamen skulle brytas|Ej påbörjat|
-|4 – Närliggande bokningar|1, 3, 6, 7|Lampan startas igen på morgonen på en satt tid|Ej påbörjat|
-|5 – Passivt läge/Avstängning|1, 3, 6, 7|Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|Ej påbörjat|
+|2 – Bokningar/Föreläsningar|1, 3, 6, 7|Lampan styrs utifrån bokningar och föreläsningar|Klar|
+|<strike>3 - Live stream|<strike>1, 3, 6, 7|<strike>Lampan styrs även utifrån om live streamen skulle brytas|<strike>Ej påbörjat|
+|<strike>4 – Närliggande bokningar|<strike>1, 3, 6, 7|<strike>Lampan startas igen på morgonen på en satt tid|<strike>Ej påbörjat|
+|5 – Passivt läge/Avstängning|1, 3, 6, 7|Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|Påbörjad|
 |6 - ID|1, 3, 6, 7|Lampan ska ha ett ID|Klar|
 
 
@@ -66,8 +66,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1.A - Display|3, 5, 10|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Påbörjad|
-|1.B - Display|3, 5, 10|Om en användare har en föreläsning och är i skolan så ska den personen få en gul status som indikerar att de är i skolan men inte tillgänglig.|---|
+|1.A - Display|3, 5, 10|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Klar|
+|1.B - Display|3, 5, 10|Om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|Klar|
+|1.C CSS|3, 5, 10|Styla klienten med CSS|Påbörjad|
 
 
 **IFTTT REST api**
