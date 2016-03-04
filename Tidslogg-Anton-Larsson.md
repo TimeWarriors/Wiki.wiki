@@ -95,6 +95,6 @@ Iteration 6, vecka 9
 |1/3|Kundmöte och demo|Vi hade kundmöte och även en leverans i form av en demo|9:15 - 10:30|1.25|
 |1/3|TimeLamp|Fortsatt arbete med timeLamp och har nu bara tester och nightMode kvar till lampan|10:30 - 15:30|5|
 |3/3|SlackTV/PC|Påbörjat "klienten" för slack tv / pc som kommer presentera frågor för föreläsaren|12:00 - 15:30|3.5|
-|4/3|SlackTV||------|----------:|
-||||Summa|15|
-||||Tid totalt i projektet|86 timmar|
+|4/3|SlackTV|Jobbat vidare med slackTV och fått upp en bra grund|12:00 - 15:00|3|
+||||Summa|18|
+||||Tid totalt i projektet|104 timmar|
