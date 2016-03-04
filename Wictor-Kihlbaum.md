@@ -90,11 +90,11 @@
 <h2>Vecka 9</h2>
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
-| 29/2 |  |  |  |
-| 1/3 |  |  |  |
-| 2/3 |  |  |  |
-| 3/3 |  |  |  |
-| 4/3 | Boten har uppdaterats. Boten besvarar nu samtliga skickade tillåtna hashtags med passande meddelanden. En test-profilbild har även lagts till. Lamporna fungerar felfritt när en hashtag har skickats, de pulserar och lyser i korrekta färger. Utöver detta har koden generellt sätt refaktorerats. | 10:30-15:15 | 4 Tim 45 Min |
+| 29/2 | Handledningsmöte med gruppen. Ett kort möte med god feedback. | X | 09:15-09:30 | 15 Min |
+| 1/3 | Den nya "async/await"-funktionaliteten tillhörande ES7 stöds dessvärre inte av Node än. Jag har därför installerat modulen "async/await" för NodeJS för att göra min kod betydligt mer lättläslig. Syntaxen blir i princip densamma. | X |  |  |
+| 2/3 |  |  |  |  |
+| 3/3 |  |  | 12:00-17:15 | 5 Tim 15 Min |
+| 4/3 | Boten har uppdaterats. Boten besvarar nu samtliga skickade tillåtna hashtags med passande meddelanden. En test-profilbild tillhörandes boten har även lagts till. Lamporna fungerar felfritt när en hashtag har skickats, de pulserar och lyser i korrekta färger. Utöver detta har koden generellt sätt refaktorerats. | SlackReader (1.B) | 10:30-15:15 | 4 Tim 45 Min |
 
 
 **Total spenderad tid: X**
