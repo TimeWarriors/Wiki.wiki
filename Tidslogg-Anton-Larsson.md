@@ -85,3 +85,16 @@ Iteration 5, vecka 8
 |25/2|Dokumentation|Skrivit i min personliga dokumentation och planerat inför nästa vecka då jag ska börja med tv skärmen|11:00 - 14:00|3|
 ||||Summa|16.5|
 ||||Tid totalt i projektet|86 timmar|
+
+Iteration 6, vecka 9
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|29/2|Handledarmöte|Vi hade möte med handledaren och fick feedback på det vi gjort|9:15 - 9:30|0.25|
+|29/2|TimeLamp|Jobbade med timeLamp och är nästan klara med funktionaliteten|9:30 - 14:30|5|
+|1/3|Kundmöte och demo|Vi hade kundmöte och även en leverans i form av en demo|9:15 - 10:30|1.25|
+|1/3|TimeLamp|Fortsatt arbete med timeLamp och har nu bara tester och nightMode kvar till lampan|10:30 - 15:30|5|
+|3/3|SlackTV/PC|Påbörjat "klienten" för slack tv / pc som kommer presentera frågor för föreläsaren|12:00 - 15:30|3.5|
+|4/3|SlackTV||------|----------:|
+||||Summa|15|
+||||Tid totalt i projektet|86 timmar|
