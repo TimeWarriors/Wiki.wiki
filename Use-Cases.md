@@ -34,6 +34,11 @@
  * 2.A Skärmen är avstängd och eleven får inte datan han/hon inte söker efter. -> Fail.
  * 2.B Skärmen gör sitt jobb och visar statusen av alla registrerade lärare. -> Success.
 
+##IFTTT API
+###Use case 1 
+* 1.A En lärare blir registrerad i settings filen och gör en setup via IFTTT och är registrerat i systemet. -> Success
+* 1.B En lärare vill inte bli registrerad i systemet och blir utesluten från settings filen. -> Fail
+
 ##TimeLamp
 ###Use case 1 
 * 1. En elev är ett geni och kommer på en jätte bra ny funktion till lamp systemet och får tillstånd att göra sin egna modul till den.
