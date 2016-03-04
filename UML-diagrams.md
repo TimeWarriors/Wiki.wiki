@@ -5,4 +5,4 @@
 ![Image of the main system uml diagram](http://i.imgur.com/gNY1Aff.png)
 
 ## SlackReader UML diagram (This is too be implemented in the Main System diagram)
-![Slackreader UML diagram](http://i.imgur.com/5BsSJmE.png)
+![Slackreader UML diagram](http://i.imgur.com/THNza70.png)
