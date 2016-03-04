@@ -85,3 +85,16 @@
 | 28/2 | Jag fortsatte arbetet med att införa funktionalitet rörande en "SlackBot" som ska kontrollera dels vad som skrivs men också hur mycket var och en skriver. Utöver detta refaktorerade jag den hitintills skrivna koden. | SlackReader (2.SlackBot) | 16:15-22:00 | 5 Tim 45 Min |
 
 **Total spenderad tid: 15 Timmar 30 Minuter.**
+
+
+<h2>Vecka 9</h2>
+| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| --- | --- | --- | --- | --- |
+| 29/2 |  |  |  |
+| 1/3 |  |  |  |
+| 2/3 |  |  |  |
+| 3/3 |  |  |  |
+| 4/3 | Boten har uppdaterats. Boten besvarar nu samtliga skickade tillåtna hashtags med passande meddelanden. En test-profilbild har även lagts till. Lamporna fungerar felfritt när en hashtag har skickats, de pulserar och lyser i korrekta färger. Utöver detta har koden generellt sätt refaktorerats. | 10:30-15:15 | 4 Tim 45 Min |
+
+
+**Total spenderad tid: X**
