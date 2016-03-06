@@ -116,7 +116,7 @@
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||29/2|handledarmöte|9:15-9:30(15m)|
-||29/2|La till prmises i lightHandler och refakturerade sedan testerna enligt ändringarna. Testerna fungerar nu betydligt bättre|10:15-13:30(3h 15m)|
+||29/2|La till promises i lightHandler och refakturerade sedan testerna enligt ändringarna. Testerna fungerar nu betydligt bättre|10:15-13:30(3h 15m)|
 ||1/3|Visat delar i applikationen för Johan, Fixat buggar i socket för ifttt klienten med Mathias.|10:00-11:30(1h 30m)|
 ||1/3|Rensat upp oanvänd kod och kommentarer i lightHandler. Även skrivit in tiderna på förra veckans iteration och även lite vad som ska göras i denna|12:30-14:30(2h)|
 ||1/3|Hjälpt Lucas med mocha och Wictor lite med slackreader|14:30-15:30(1h)|
