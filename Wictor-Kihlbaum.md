@@ -99,4 +99,4 @@
 | 4/3 | Boten har uppdaterats. Boten besvarar nu samtliga skickade tillåtna hashtags med passande meddelanden. En test-profilbild tillhörande boten har även lagts till. Lamporna fungerar felfritt när en hashtag har skickats, de pulserar och lyser i korrekta färger. Vid uppstart av SlackReader har funktionalitet implementerats för att hämta och spara samtliga användares namn/id tillhörande CoursePress-teamet för att bland annat kunna inkludera denna information vid Bot-svar i chatten. Utöver detta har koden generellt sätt refaktorerats. | SlackReader (1.B) | 10:30-15:15 | 4 Tim 45 Min |
 
 
-**Total spenderad tid: X**
+**Total spenderad tid: 25 Timmar.**
