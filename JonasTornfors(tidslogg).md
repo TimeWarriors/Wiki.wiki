@@ -110,3 +110,22 @@
 ||28/2|Gjort om layouten på testernas dokumentation. Tog lite längre tid pga att proppen gick i huset två gånger så att jag fick börja om...|13:00-14:00, 15:45-16:30(1h 30m)|
 |||Summa|18h|
 |||Tid totalt i projektet|96h|
+
+***
+#Iteration 6 (24h) 
+|Krav|Datum|Beskrivning|Tid|
+|----|-------|------|----------:|
+||29/2|handledarmöte|9:15-9:30(15m)|
+||29/2|La till prmises i lightHandler och refakturerade sedan testerna enligt ändringarna. Testerna fungerar nu betydligt bättre|10:15-13:30(3h 15m)|
+||1/3|Visat delar i applikationen för Johan, Fixat buggar i socket för ifttt klienten med Mathias.|10:00-11:30(1h 30m)|
+||1/3|Rensat upp oanvänd kod och kommentarer i lightHandler. Även skrivit in tiderna på förra veckans iteration och även lite vad som ska göras i denna|12:30-14:30(2h)|
+||1/3|Hjälpt Lucas med mocha och Wictor lite med slackreader|14:30-15:30(1h)|
+||1/3|Ingen ny kod men har omformaterat koden i lightHandler för att den ska vara mer lättläst|16:15-17:45(1h 30m)|
+||2/3|Kollat igenom vad som behöver göras. Har därför läst igenom Mathias kod som jag ska ta över medan han är bortrest. Detta för att lättare kunna sätta mig in i det senare. Även hjälpt Lucas med lite småsaker i mocha-testerna|13:00-14:30(1h 30m)|
+||2/3|Readme för lightHandler. Försökt göra den så tydlig som möjligt.|14:30-17:00|
+|Närvaro Klient|3/3|Testapplikationen i ifttt klienten hade slutat fungera. Visade sig vara en ändring i server.js av Lucas. Lagt till css för när någon är i växjö. Utökat testapplikationen för även kunna ändra deras position till Växjö. Tog bort node_modules ur repot som var uppe på github av någon anledning. Fixade package.json som hade ett namn med mellanslag vilket gjorde att npm install inte fungerade. "name" i package är nu "IFTTT_rest_API" istället för "IFTTT rest API". Fixad diverse kod-konflikter som hade uppstått mellan Lucas och Mathias kod.|12:00-16:30(4h30m)|
+||3/3|Slackreader med Wictor. Problem med att skicka meddelanden. Vi måste använda oss av utf-8 encoding. Testat kommandon i chatten|16:30-17:00(30m)|
+|Närvaro Klient|3/3|Lucas skapade en test funktion åt mig så jag kan testa att ändra rum på en lärare när jag implementerat det. Har nu implementerat det också.|11:00-13:30(2h 30m)|
+|Närvaro Klient|3/3|CSS för att få allt att passa på sidan. Skalar just nu bara på bredd. Behöver även skala det på höjd. Kommer nog behöva skriva i javascriptet en liten kod som ändrar höjd, bredd antal rader och kolumner beroende på antal bilder. Fungerar just nu okej i porträttvy. Den behöver även fungera bra i landskapsvy|13:30-16:30(3h)|
+|||Summa|24h|
+|||Tid totalt i projektet|120h|
