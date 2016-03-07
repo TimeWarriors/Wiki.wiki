@@ -105,5 +105,6 @@
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 7/3 | Handledningsmöte med gruppen. Vi fick bl.a. feedback om att dokumentera samtliga beroenden. | X | 09:15-09:45 | 30 Min |
+| 7/3 | Implementerat EventEmitter för att skicka vidare en användares fråga från 'MessageHandler'. ... |  | 10:00-14:30 | 4 Tim 30 Min |
 
 **Total spenderad tid: X**
