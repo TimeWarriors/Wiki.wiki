@@ -73,3 +73,32 @@
 |Tid totalt i projektet|452|
 
 
+### Iteration 5, vecka 8
+
+|Namn|Tid(tim)|
+|------|----------:|
+|Mathias Sundin|15.25|
+|Jonas Tornfors|18|
+|Lucas Wik|13|
+|Anton Larsson|16.5|
+|Richard Söderman|7|
+|Wictor Kihlbaum|15.5|
+|…|…|
+|Summa|85.25|
+|Tid totalt i projektet|537.25|
+
+
+### Iteration 6, vecka 9
+
+|Namn|Tid(tim)|
+|------|----------:|
+|Mathias Sundin|7|
+|Jonas Tornfors|24|
+|Lucas Wik|23.5|
+|Anton Larsson|18|
+|Richard Söderman|22|
+|Wictor Kihlbaum|25|
+|…|…|
+|Summa|119.5|
+|Tid totalt i projektet|656.75|
+
