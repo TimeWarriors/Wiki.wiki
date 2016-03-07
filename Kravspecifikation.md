@@ -57,6 +57,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |1.C - Display|8|Meddelanden ska visas på en skärm i salen där föreläsningen hålls. |Påbörjat|
 |2 - Slack (bot)polis|9|En slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|Påbörjat|
 
+**Slack Reader Client**
+
+|Krav|Baskrav|Beskrivning|Status|
+|----|-------|------|----------:|----------:|
+|1. PC view|8|En vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-viewn|Påbörjad|
+|2. TV view|8|En vy för läraren som har föreläsning där hashtag meddelanden highlightas.|Ej påbörjad|
+|3. Unik klient|8|Då det kan vara 2 föreläsningar i 2 olika salar så ska dessa visa helt olika data.|Ej påbörjad|
+
 ***
 
 ### Låg Prio
