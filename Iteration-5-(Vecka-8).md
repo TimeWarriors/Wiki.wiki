@@ -6,7 +6,7 @@
 |IFTTT, 1.1 - Status (refaktorering)|På sättet det är uppbyggt nu så skulle det ske en bugg om 2 personer gör status calls EXAKT samtidigt. För att undvika att detta ska hände så måste denna delen refaktoreras.|Klar|8h|7h|
 |IFTTT, 3-Busy, 3.1-Sal status|Fortsätta med uppgift 3 och se till att testa funktionaliteten, därefter så ska man kunna  läsa salen för ett shcemalagt event på en lärare.|Påbörjad|15h|5h 20min|
 |TimeLamp, 5 - timeLamp_modules/ TimeLamp refakturering|Bygga färgschemat för lamporna.|Påbörjad|20h|9.5|
-|SlackReader, 1.B - Läsa Hashtags|Fortsätta jobba med slack reader.|Påbörjad|18h|15h|
+|SlackReader, 1.B - Läsa Hashtags|Fortsätta jobba med slack reader.|Slutfört|18h|15h|
 |Testning|Kolla upp och implementera tester med testramverk. Siktar på implementation denna veckan.|---|30h|15h 15m|
 |||Summa||?|
 |||Tid totalt i projektet||?|
