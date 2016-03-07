@@ -74,5 +74,7 @@
 ||5/3 - Då vi behövde göra ett UML diagram för slack reader tog jag, Wictor och Anton och gick igenom hur det skulle bli uppbygt/ är uppbyggt och gjorde en första version av det. Just nu så är diagrammet brytit ut för sig själv då det egentligen ska vara med i Main System diagrammet men det kommer att sättas ihop vid senare datum. Gjorde också en update på IFTTT API:et's UML diagram. Har också tatt en allmän koll på vår dokumentation då jag har uppdaterat lite use cases, krav mm.|Dokumentation|3h 30min(11:45-15:15)|
 |||Summa|23h 30min|
 |…|…|…|…|
+|Vecka 10 (Iteration 7)||||
+|||Summa|?|
+|…|…|…|…|
 |||Tid totalt i projektet|-|
-
