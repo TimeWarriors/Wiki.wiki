@@ -80,11 +80,11 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |----|-------|------|----------:|----------:|
 |1 - ID|3, 5, 10|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Klart|
 |1.1 - Status|3, 5, 10|Varje användare ska kunna skicka in en status (true/false) så vi kan uppdatera deras närvaro status.|Klar|
-|1.2 - Reset|3, 5, 10|En reset av alla statusar ska ske vid klockan 5 på morgonen|Ej påbörjad|
+|1.2 - Reset|3, 5, 10|En reset av alla statusar ska ske vid klockan 5 på morgonen|Klar|
 |2 - Skicka status|3, 5, 10|API:et ska kunna skicka en status som representerar en användares närvaro.|Klart|
 |3 - Busy status|3, 5, 10|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Klar|
 |3.1 - Sal|3, 5, 10|Samtidigt som en lärare är i busy status så ska det också visas vilken sal de är bokade på i schemat.|Klar|
-|3.2 - Stad|3, 5, 10|API:et ska också spara data om vilken stad personen befinner sig i som senare skickas till klienten.|Ej påbörjad|
+|3.2 - Stad|3, 5, 10|API:et ska också spara data om vilken stad personen befinner sig i som senare skickas till klienten.|Klar|
 
 
 
