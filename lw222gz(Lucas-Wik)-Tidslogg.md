@@ -74,7 +74,9 @@
 ||5/3 - Då vi behövde göra ett UML diagram för slack reader tog jag, Wictor och Anton och gick igenom hur det skulle bli uppbygt/ är uppbyggt och gjorde en första version av det. Just nu så är diagrammet brytit ut för sig själv då det egentligen ska vara med i Main System diagrammet men det kommer att sättas ihop vid senare datum. Gjorde också en update på IFTTT API:et's UML diagram. Har också tatt en allmän koll på vår dokumentation då jag har uppdaterat lite use cases, krav mm.|Dokumentation|3h 30min(11:45-15:15)|
 |||Summa|23h 30min|
 |…|…|…|…|
-|Vecka 10 (Iteration 7)||||
+|Vecka 10 (Iteration 7)|7/3 - Yttligare ett handledarmöte som gick bra. Disskuterade mest hur redo vi är för publish denna veckan.|Handledar möte|25min(9:15-9:40)|
+||7/3 - Började med att uppdatera IFTTT's UML diagram genom att rätta lite fel samt att jag gjorde en dokumentation om hur det funkar i sekvens. Varit lite här och där och snabb hjälpt med IFTTT klienten, diskussion om hur vi ska ha kommunikation mellan slackReader och slackReader klienten mm.|Dokumentation/ forskning|2h 20min(9:40-12:00)|
+||7/3 - Suttit med Anton och byggt upp grunden för slack reader klienten, då vi har fått restrukturera om på det befintliga och fastnade lite på dumma misstag som berodde på att scriptsen var inlänkade i headern, inte i slutet av bodyn.|Slack Reader Client|3h 25min(12:00-15:25)|
 |||Summa|?|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
