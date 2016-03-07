@@ -72,7 +72,7 @@
 ||4/3 - Uppdaterade README filen för IFTTT repot med en installtions och bruk anvisningar. Samt så skrev jag en väldigt detaljerad guide för att koppla upp en användare emot IFTTT. Också uppdaterat testdokumentationen en del.|Dokumentation|1h 10min (15:00-16:10)|
 ||5/3 - Skrev om testet åt klienten då jag upptäckte det jag skrev igår var helt fel och fungerade ej. Samt var det en snabb hotfix i queueHandler då Jonas kom på att om en lärare lämnar skol området under ett schemalagt event (ex. tidigt avslut, blir sjuk på plats etc.) så har fortfarande läraren en sal under sitt namn då de inte är på skol området. Hotfixen var dock bara att lägga till en rad i queueHandler.|Testning|30min(11:15-11:45)|
 ||5/3 - Då vi behövde göra ett UML diagram för slack reader tog jag, Wictor och Anton och gick igenom hur det skulle bli uppbygt/ är uppbyggt och gjorde en första version av det. Just nu så är diagrammet brytit ut för sig själv då det egentligen ska vara med i Main System diagrammet men det kommer att sättas ihop vid senare datum. Gjorde också en update på IFTTT API:et's UML diagram. Har också tatt en allmän koll på vår dokumentation då jag har uppdaterat lite use cases, krav mm.|Dokumentation|3h 30min(11:45-15:15)|
-|||Summa|?|
+|||Summa|23h 30min|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
 
