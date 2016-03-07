@@ -43,6 +43,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |4.B – class timeeditDAL|3| Man ska kunna hämta cache data|klart|
 |5 – timeLamp_moduels|3| man ska kunna ändra färg på lampor med hjälp av information från timeedit|påbörjat|
 |6 - Settings för krav 5|3|Settings fil för modul krav 5.|Klar|
+|7 - Nightmode|11|färgen på lamporna ska byta färg efter en vis tid.|påbörjat|
 
 
 **Slack Reader**
