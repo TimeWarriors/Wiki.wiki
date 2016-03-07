@@ -98,5 +98,12 @@
 | 3/3 | Vid uppstart av SlackReader hämtas nödvändig information för samtliga kanaler i CoursePress-teamet. Nu har funktionalitet implementerats som efter detta även hämtar och sparar dagens start- och sluttider för en kurs föreläsning. Detta möjliggörs via modulen "timeeditapi" vilken Richard skapat. Kurskoden för önskad föreläsning skickas in, och ut får man dagens tider för just den kursen. Syftet med att spara dessa tider är för att senare kunna kontrollera huruvida en föreläsning är live eller inte när ett meddelande i Slack-chatten skickas. Relevanta meddelanden ska enbart visas om en lektion är live. | SlackReader (1.B) | 13:00-17:15 | 4 Tim 15 Min |
 | 4/3 | Boten har uppdaterats. Boten besvarar nu samtliga skickade tillåtna hashtags med passande meddelanden. En test-profilbild tillhörande boten har även lagts till. Lamporna fungerar felfritt när en hashtag har skickats, de pulserar och lyser i korrekta färger. Vid uppstart av SlackReader har funktionalitet implementerats för att hämta och spara samtliga användares namn/id tillhörande CoursePress-teamet för att bland annat kunna inkludera denna information vid Bot-svar i chatten. Utöver detta har koden generellt sätt refaktorerats. | SlackReader (1.B) | 10:30-15:15 | 4 Tim 45 Min |
 
-
 **Total spenderad tid: 25 Timmar.**
+
+
+<h2>Vecka 10</h2>
+| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| --- | --- | --- | --- | --- |
+| 7/3 | Handledningsmöte med gruppen. Vi fick bl.a. feedback om att dokumentera samtliga beroenden. | X | 09:15-09:45 | 30 Min |
+
+**Total spenderad tid: X**
