@@ -112,3 +112,17 @@ Iteration 5, vecka 8
 |…|…|…|…|…|…|
 |||||Summa|15.25|
 |||||Tid totalt i projektet|101|
+
+
+Iteration 6, vecka 9
+
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
+|----|-------|------|------|------|----------:|
+|29/2|Handledarmöte||Som i vanlig turordning så gick vi igenom hur vi långt vi var gångna.|09:15 - 09:30|0.25|
+|29/2|Individuellt||Ändrade i koden för IFTTT_Client efter de nya reglerna ifrån server-sidan.|10:00 - 13:00|3|
+|1/3|Kundmöte||Gick igenom hur långt vi var gångna, samt att vi pratade om visioner för projektet.|09:15 - 09:45|0.5|
+|1/3|Individuellt||Byggde vidare på IFTTT_Client efter de nya reglerna.|09:45-10:30|0.75|
+|1/3|Individuellt/Kundmöte||Byggde vidare på IFTTT_Client efter de nya reglerna, samt att jag satt & laborerade med funktionerna. Vi visade även upp som grupp hur långt vi hade kommit & visade en demonstration för kunden som kom på besök.|10:30-13:00|2.5|
+|…|…|…|…|…|…|
+|||||Summa|7|
+|||||Tid totalt i projektet|108|
