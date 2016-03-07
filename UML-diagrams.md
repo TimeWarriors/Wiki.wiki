@@ -1,5 +1,5 @@
 ## IFTTT REST Api uml diagram.
-![Image of the IFTTT rest api uml diagram](http://i.imgur.com/m9fEXmC.png)
+![Image of the IFTTT rest api uml diagram](http://i.imgur.com/2ii4MP9.png)
 
 * 0.A : Servern initieras och den i tur initerar queueHandler och scheduleHanlder.
 * 0.B : När queueHandler initieras så skapas också en timer som körs klockan 5 på morgonen varje dag. Denna timern hämtar schemat för alla användare för dagen med hjälp av deras namn i usersettings.json och initerar events för varje tid på dagen en ändring av publik data ska ske.
