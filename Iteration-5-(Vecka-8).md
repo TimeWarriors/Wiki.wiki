@@ -9,4 +9,4 @@
 |SlackReader, 1.B - Läsa Hashtags|Fortsätta jobba med slack reader.|Slutfört|18h|15h|
 |Testning|Kolla upp och implementera tester med testramverk. Siktar på implementation denna veckan.|---|30h|15h 15m|
 |...|...|...|...|...|
-|||Summa|?|?|
+|||Summa|123h 30min|?|
