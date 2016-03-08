@@ -77,6 +77,9 @@
 |Vecka 10 (Iteration 7)|7/3 - Yttligare ett handledarmöte som gick bra. Disskuterade mest hur redo vi är för publish denna veckan.|Handledar möte|25min(9:15-9:40)|
 ||7/3 - Började med att uppdatera IFTTT's UML diagram genom att rätta lite fel samt att jag gjorde en dokumentation om hur det funkar i sekvens. Varit lite här och där och snabb hjälpt med IFTTT klienten, diskussion om hur vi ska ha kommunikation mellan slackReader och slackReader klienten mm.|Dokumentation/ forskning|2h 20min(9:40-12:00)|
 ||7/3 - Suttit med Anton och byggt upp grunden för slack reader klienten, då vi har fått restrukturera om på det befintliga och fastnade lite på dumma misstag som berodde på att scriptsen var inlänkade i headern, inte i slutet av bodyn.|Slack Reader Client|3h 25min(12:00-15:25)|
+||8/3 - Var på kundmöte med hela gruppen.|Kundmöte|30min(9:15-9:45)|
+||8/3 - Gick igenom mina tester igen för IFTTT.|Testning|1h(9:45-10:45)|
+||8/3 - Varit lite över allt och kollat hur det går för folk i de sista delarna, har också gått igenom varje iterations plan tider då det visade sig att vi hade några iterationer vi glömt att skriva in vissa tider i. Den som låg mest back var på 20 odokumenterade timmar i iterations planen som fanns i någons tidslogg.|Dokumentation|3h(10:45-13:45)|
 |||Summa|?|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
