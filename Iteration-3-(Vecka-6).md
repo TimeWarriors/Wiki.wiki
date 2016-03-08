@@ -12,4 +12,3 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |Närvaro klient: 1.A - Display|Få en grund för hela klienten som vi möjlit vis kan visa upp på kundmöte.|Klar|6h|6h 15min|
 |…|…|…|…|…|
 |||Summa|132h 30min|92h 30min|
-|||Tid totalt i projektet||?|
