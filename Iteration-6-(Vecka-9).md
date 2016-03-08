@@ -13,3 +13,5 @@
 |Diagram| Förtydliga diagrammen med en beskrivning i text. |---|---|---|
 |TimeLamp|Avslutande kod för timeLamp|Påbörjad|30h|22h|
 |Slack TV/PC|Startad kod av "klienten" för programet som ska köras på TV samt PC för slack|Påbörjad|10h|9h|
+|...|...|...|...|...|
+|||Summa|?|?|
