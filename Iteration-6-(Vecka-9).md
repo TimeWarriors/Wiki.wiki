@@ -1,5 +1,3 @@
-//6.25 - klient
-
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
 |Kontakt|Kundmöte|---|1h 30min|45min|
