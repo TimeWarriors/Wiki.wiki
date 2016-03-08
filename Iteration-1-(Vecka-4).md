@@ -16,6 +16,7 @@ testas.
 |Möte|Grupp möte, diskutera och dokumentera kravspecifikation samt vision.|Påbörjad|2|2h 15|
 |TimeEdit kommunikation|Sub-grupp 1, Richard och Wictor: Veta hur vi ska få ut tiderna från schemat via ett API eller om de måste använda en annan teknik för att få ut tiderna. Därefter arbeta och testa att få ut data via deras valda metod.|---|20|---|
 |Philips hue: 1 - Lyser|Sub-grupp 2, Lucas, Anton, Mathias och Jonas: Få igång och skaffa förståelse för Philips Hue API samt börja med att kunna byta färg på den givna lampan med hjälp av Node. Detta är väldigt viktigt att få igång så snart som möjligt för om vi inte är säkra på att vi kan byta färger på lampan så kan vi inte redigt testa något annat med säkerhet. Därefter hur det går för sub-grupp 1 så kan någon/ några / alla gå över till deras grupp annars så kan det påbörjas med att börja små koda för huvud delen.|---|20|---|
+||Summa|?|?|
 
 	
 ##NOTE: 
