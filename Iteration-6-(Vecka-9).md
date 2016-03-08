@@ -11,6 +11,6 @@
 |Närvaro klient 1.C |Bättre css som ska vara anpassad för flera olika skärmupplösningar. Just nu fungerar den bara på vissa bildformat(16:9)|Påbörjad|5h|6h 25m|
 |slackReader|Implementera funktionalitet rörande Slacks WebSocket-baserade RTM-API (Real Time Messaging). Påbörja prioritering och "queuing" av meddelanden innehållandes tillåtna hashtags.|Slutfört|20h|25h|
 |TimeLamp|Avslutande kod för timeLamp|Påbörjad|30h|32h|
-|Slack TV/PC|Startad kod av "klienten" för programet som ska köras på TV samt PC för slack|Påbörjad|10h|6½h|
+|Slack TV/PC|Startad kod av "klienten" för programet som ska köras på TV samt PC för slack|Påbörjad|10h|6h 30min|
 |...|...|...|...|...|
 |||Summa|129h 30min|?|
