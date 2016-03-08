@@ -17,7 +17,7 @@ testas.
 |TimeEdit kommunikation|Sub-grupp 1, Richard och Wictor: Veta hur vi ska få ut tiderna från schemat via ett API eller om de måste använda en annan teknik för att få ut tiderna. Därefter arbeta och testa att få ut data via deras valda metod.|---|20|---|
 |Philips hue: 1 - Lyser|Sub-grupp 2, Lucas, Anton, Mathias och Jonas: Få igång och skaffa förståelse för Philips Hue API samt börja med att kunna byta färg på den givna lampan med hjälp av Node. Detta är väldigt viktigt att få igång så snart som möjligt för om vi inte är säkra på att vi kan byta färger på lampan så kan vi inte redigt testa något annat med säkerhet. Därefter hur det går för sub-grupp 1 så kan någon/ några / alla gå över till deras grupp annars så kan det påbörjas med att börja små koda för huvud delen.|---|20|---|
 |...|...|...|...|...|
-|||Summa|?|?|
+|||Summa|43.75h|?|
 
 	
 ##NOTE: 
@@ -31,9 +31,11 @@ Adobe Connect: 1 - Status av skärmdelning
 
 Fortsatt dokumentation
 
+Tid spenderat denna iteration som grupp: 71h 45min
+
 Denna misslyckade iterations planen tar jag ansvar för. / Lucas Wik, 01/2 - 16
+
 
 ###Oförväntade händelser:
 
 - Johan har blivit sjuk så efter att ett planerat kund möte blivit inställt så får vi se hur detta tar effekt på denna iterationens slut resultat. Eftersom vi är i behov av info om vi har tillgång till TimeEdit API samt att vi behöver lampan vi ska skriva emot så är det inte mycket vi kan göra. Självstudier inom node har blivit förslaget till de som känner för det.
-
