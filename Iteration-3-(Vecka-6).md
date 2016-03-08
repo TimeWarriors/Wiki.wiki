@@ -11,4 +11,4 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |LiveCoding|Behöver kunna få ut från en stream om den är igång eller ej. Behöver också kunna se om det skrivits något nytt i chatten.|påbörja|20h|17h|
 |Närvaro klient: 1.A - Display|Få en grund för hela klienten som vi möjlit vis kan visa upp på kundmöte.|Klar|6h|6h 15min|
 |…|…|…|…|…|
-|||Summa|132h 30min|92h 30min|
+|||Summa|128h 30min|102h|
