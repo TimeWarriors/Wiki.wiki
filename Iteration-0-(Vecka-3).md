@@ -11,7 +11,7 @@
 Skattad tid som ska spenderas: (3+1+1) * 6 = 30h
 
                                 Antaltimmar * antal grupp medlemmar
-Tid spenderat denna iteration som grupp: 37h 15min
+Tid spenderat denna iteration som grupp: 37h 45min
 	
 
 **Rapport**
