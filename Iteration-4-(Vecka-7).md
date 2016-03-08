@@ -14,5 +14,4 @@ Den skattade tiden är totala tiden som gruppen spenderar på kravet.
 |Slackreader - 1.A - Läsa chat |Vi ska med hjälp av slacks api kunna få ut meddelanden ur en slack-kanal||2h|3h|
 |LightHandler|Refakturering av nuvarande funktioner och nya funktioner som kan behövas av andra delar i projektet ||4h|3h 30m|
 |LightHandler|Behöver refakturera lite för att enklare kunna använda varningsfunktionen i slackreader.||2h|2h 30m|
-|||Summa||?|
-|||Tid totalt i projektet||?|
+|||Summa|?|?|
