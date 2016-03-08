@@ -8,5 +8,4 @@
 |TimeLamp, 5 - timeLamp_modules/ TimeLamp refakturering|Bygga färgschemat för lamporna.|Påbörjad|20h|15.5|
 |SlackReader, 1.B - Läsa Hashtags|Fortsätta jobba med slack reader.|Slutfört|18h|15h|
 |Testning|Kolla upp och implementera tester med testramverk. Siktar på implementation denna veckan.|---|30h|15h 15m|
-|||Summa||?|
-|||Tid totalt i projektet||?|
+|||Summa|?|?|
