@@ -2,7 +2,7 @@
 |----|-------|------|----------:|----------:|
 |Kontakt|Kundmöte|---|1h 30min|45min|
 |Handledarmöte|Möte med handledaren|---|6h|1h 30min|
-|Dokumentation, forskning, extramöten|Tid spenderat på något av titel ämnerna.|---|20h|14h 10min|
+|Dokumentation, forskning, extramöten|Tid spenderat på något av titel ämnerna.|---|20h|16h|
 |Testning|Fortsatt manuell/ enhetstestning|---|20h|12h|
 |IFTTT: 3.2 - Stad, (refaktorering) 3 - Busy Status, (refaktorering) 3.1 - Sal|Så som det blir tänkt nu så måste alla användare göra 2 stycken IFTTT request, en för Växjö och en för Kalmar, så måste uppdatera post metoden. Därefter måste också det också ske lite refaktorering på kod jag skrev förra veckan i server.js och scheduleHandler.js|Klar|6h|9h|
 |IFTTT: 1.2 - Reset|Det ska ske en daglig reset av presence statusen.|Klar|1h|30min|
