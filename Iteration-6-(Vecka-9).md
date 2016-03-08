@@ -13,4 +13,4 @@
 |TimeLamp|Avslutande kod för timeLamp|Påbörjad|30h|32h|
 |Slack TV/PC|Startad kod av "klienten" för programet som ska köras på TV samt PC för slack|Påbörjad|10h|6h 30min|
 |...|...|...|...|...|
-|||Summa|129h 30min|?|
+|||Summa|129h 30min|119h 30min|
