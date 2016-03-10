@@ -80,6 +80,7 @@
 ||8/3 - Var på kundmöte med hela gruppen.|Kundmöte|30min(9:15-9:45)|
 ||8/3 - Gick igenom mina tester igen för IFTTT.|Testning|1h(9:45-10:45)|
 ||8/3 - Varit lite över allt och kollat hur det går för folk i de sista delarna, har också gått igenom varje iterations plan tider då det visade sig att vi hade några iterationer vi glömt att skriva in vissa tider i. Den som låg mest back var på 20 odokumenterade timmar i iterations planen som fanns i någons tidslogg.|Dokumentation|3h(10:45-13:45)|
+||10/3 - Började på slut presentationen med gruppen.|Dokumentation|2h(12:30-14:30)|
 |||Summa|?|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
