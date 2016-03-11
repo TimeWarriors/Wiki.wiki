@@ -76,13 +76,13 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 |Funktion|Status|Senast Testad|testad av|
 |-----|-----|----|-------|
-|1. getColor(startTime, endTime, currentTime, startColor, endColor)|fungerar|2016-02-22|JT|
+|1. getColor(startTime, endTime, currentTimePassed, startColor, endColor)|fungerar|2016-02-22|JT|
 
 **Detaljerade resultat**
 
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
 |-----|-----|--------|-----------|----------|-------|
-|1. getColor(startTime, endTime, currentTime, startColor, endColor)|getColor returnerar ett hue-värde som är samma som om lampan har fadeat i x minuter|Ett mocha-test har skrivit för att kolla så att funktionen returnerar ett förväntat värde. Testet lyckas|fungerar|2016-02-22|JT|
+|1. getColor(startTime, endTime, currentTimePassed, startColor, endColor)|getColor returnerar ett hue-värde som är samma som om lampan har fadeat i x minuter|Ett mocha-test har skrivit för att kolla så att funktionen returnerar ett förväntat värde. Testet lyckas|fungerar|2016-03-11|JT|
 
 ##IFTTT REST api
 
