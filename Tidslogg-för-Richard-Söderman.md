@@ -94,16 +94,33 @@ Iteration 5, vecka 8
 ||||Tid totalt i projektet|67|
 
 
-Iteration 6, vecka 8
+Iteration 6, vecka 9
 
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
 |29/2|Handledning|Grupp handledning|09:15 - 09:30|15min|	
 |29/2|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|10:00 - 14:00|4tim|
-|1/2|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|10:00 - 16:00|6tim|
-|2/2|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|10:00 - 14:00|4tim|
-|2/2|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|16:00 - 18:00|2tim|
-|3/2|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|10:00 - 16:00|6tim|
+|1/3|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|10:00 - 16:00|6tim|
+|2/3|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|10:00 - 14:00|4tim|
+|2/3|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|16:00 - 18:00|2tim|
+|3/3|Arbete krav TimeLamp 5|Arbetade med att refakturera timelamp|10:00 - 16:00|6tim|
 |…|…|…|…|…|
 ||||Summa|22|
+||||Tid totalt i projektet|89|
+
+
+Iteration 7, vecka 10
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|7/3|Handledning|Grupp handledning|09:15 - 09:40|25min|	
+|7/3|Arbete|Arbetade med att testa Timelamp|10:00 - 14:00|4tim|
+|8/3|Arbete|Arbetade med slack tv client admin sidan|10:00 - 14:00|4tim|
+|8/3|Arbete |Arbetade med slack tv client admin sidan|16:00 - 18:00|2tim|
+|9/3|Arbete |Arbetade med slack tv client admin sidan|11:00 - 15:00|4tim|
+|10/3|Arbete|Arbetade med slack tv client admin sidan|10:00 - 17:00|7tim|
+|11/3|Arbete|Arbetade med slack tv client|12:00 - 16:00|4tim|
+|12/3|Arbete|Arbetade med slack tv client|12:00 - 17:00|5tim|
+|…|…|…|…|…|
+||||Summa||
 ||||Tid totalt i projektet|89|
