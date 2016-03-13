@@ -131,7 +131,7 @@
 |||Tid totalt i projektet|120h|
 
 ***
-#Iteration 7 () 
+#Iteration 7 (15h 45m) 
 |Krav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||7/3|Handledarmöte|9:15-9:45(30m)|
