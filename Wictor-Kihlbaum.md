@@ -110,5 +110,6 @@
 | 8/3 | Jag har fortsatt testning med GSS för att implementera detta för klienten vilken visar status på lärare. En hel del tid gick åt för att läsa dokumentationen och lära sig de olika syntax som GSS stödjer. Det vart en del problem rörande kombinationen av horisontell och vertikal placering av lärare. Jag lyckades dock till slut lösa det genom en kombination av CSS och GSS. | X | 09:45-13:00, 19:15-20:30 | 4 Tim 30 Min |
 | 8/3 | Generell refaktorering och testning av kod samt bot-respons i Slack-chatt. | SlackReader (1) | 14:00-16:00 | 2 Tim |
 | 11/3 | Fix med "cooldowns" för samtliga Slack-kanaler som ska räkna ner vid eventuella hashtags som skickats. Syftet med dessa är för att undvika spam av chat. | SlackReader (1) | 12:00-14:00 | 2 Tim |
+| 13/3 | Testning samt sammanställning av tidigare testdokumentation för SlackReaders olika klasser och funktioner. | X | 16:30-18:45 | 2 Tim 15 Min |
 
 **Total spenderad tid: X**
