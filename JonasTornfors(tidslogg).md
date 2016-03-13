@@ -129,3 +129,18 @@
 |Närvaro Klient|3/3|CSS för att få allt att passa på sidan. Skalar just nu bara på bredd. Behöver även skala det på höjd. Kommer nog behöva skriva i javascriptet en liten kod som ändrar höjd, bredd antal rader och kolumner beroende på antal bilder. Fungerar just nu okej i porträttvy. Den behöver även fungera bra i landskapsvy|13:30-16:30(3h)|
 |||Summa|24h|
 |||Tid totalt i projektet|120h|
+
+***
+#Iteration 7 () 
+|Krav|Datum|Beskrivning|Tid|
+|----|-------|------|----------:|
+||7/3|Handledarmöte|9:15-9:45(30m)|
+||7/3|Försökt tillsammans med Mathias att få lärarkorten att skala korrekt även på höjdled. Det går inte bra. Vi har även testat ett ramverk för det men det fungerade inte heller. Snackat med Wictor som ska testa med gss/ccss senare.|10:30-15:45(5h 15m)|
+||8/3|kundmöte|9:15-9:45(30m)|
+||8/3|Uppdaterat iteration och tider|10:00-10:30(30m)|
+||8/3|Fortsatt försök med css|10:30-12:00(1h 30m)|
+||8/3|Var och pratade med Johan angående skärmen. Storlek, upplösning och bildformat har klargjorts så vi har något att gå efter. Vi fokuserar därför på att få det fungera först och främst på det format dem tänker använda det i. 24 lärare på en på en stående skärm med upplösningen 1920x1080. Vår sida fungerar nu bra mot det.|13:00-15:45(2h45m)|
+||10/3|påbörjat presentationsslides|12:30-14:30(2h)|
+||11/3|Kommentarer i koden. Påbörjat namnbyte av klassnamn på klientsidan. Ska lägga in lite gss från Wictors kod. Kört alla mina tester och la även till ett extra test för getHueLampById|12:00-14:45(2h 45m)|
+|||Summa|15h 45m|
+|||Tid totalt i projektet|135h 45m|
