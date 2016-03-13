@@ -105,6 +105,6 @@
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 7/3 | Handledningsmöte med gruppen. Vi fick bl.a. feedback om att dokumentera samtliga beroenden. | X | 09:15-09:45 | 30 Min |
-| 7/3 | Implementerat EventEmitter för att skicka vidare en användares fråga från 'MessageHandler'. ... |  | 10:00-14:30 | 4 Tim 30 Min |
+| 7/3 | Implementerat EventEmitter för att skicka vidare en användares fråga från 'MessageHandler' till TV-klienten. Jag har börjat titta på GSS (Grid Style Sheet) som är en vidareutveckling på CSS. GSS kombinerar CCSS och VFL syntax. Syftet med detta är för att kunna implementera GSS i TV-klientens vy vilken visar status på samtliga lärare. GSS:en skulle förbättra responsiviteten avsevärt och vi skulle inte längre vara bundna till den skärmupplösning och TV-storlek som kommer användas i första hand (1080p 55" HDTV).  |  | 10:00-14:30 | 4 Tim 30 Min |
 
 **Total spenderad tid: X**
