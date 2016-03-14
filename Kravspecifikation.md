@@ -57,6 +57,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |1.B - Läsa hashtags|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|Slutfört|
 |1.C - Display|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Meddelanden ska visas på en skärm i salen där föreläsningen hålls. |Klart|
 |2 - Slack (bot)polis|[9](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|En slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|Klart|
+|2.1 - Slack Bot Reponse|[9](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Botten ska kunna svara på ett meddelande som innehåller en hashtag #?, #! eller #I|Klar|
 
 **Slack Reader Client**
 
