@@ -41,9 +41,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |3 – class Event emitter|1, 2| Man ska kunna få event emitter objectet | klart|
 |4.A – class timeeditDAL|3| Man ska kunna hämta data från timeeditApi:et |klart|
 |4.B – class timeeditDAL|3| Man ska kunna hämta cache data|klart|
-|5 – timeLamp_moduels|3| man ska kunna ändra färg på lampor med hjälp av information från timeedit|påbörjat|
+|5 – timeLamp_moduels|3| man ska kunna ändra färg på lampor med hjälp av information från timeedit|klart|
 |6 - Settings för krav 5|3|Settings fil för modul krav 5.|Klar|
-|7 - Nightmode|11|färgen på lamporna ska byta färg efter en vis tid.|påbörjat|
+|7 - Nightmode|11|färgen på lamporna ska byta färg efter en vis tid.|klart|
 
 
 **Slack Reader**
@@ -61,9 +61,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1. PC view|8|En vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-viewn|Påbörjad|
-|2. TV view|8|En vy för läraren som har föreläsning där hashtag meddelanden highlightas.|Ej påbörjad|
-|3. Unik klient|8|Då det kan vara 2 föreläsningar i 2 olika salar så ska dessa visa helt olika data.|Ej påbörjad|
+|1. PC view|8|En vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-viewn|klart|
+|2. TV view|8|En vy för läraren som har föreläsning där hashtag meddelanden highlightas.|klart|
+|3. Unik klient|8|Då det kan vara 2 föreläsningar i 2 olika salar så ska dessa visa helt olika data.|klart|
 
 ***
 
