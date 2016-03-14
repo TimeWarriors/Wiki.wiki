@@ -81,6 +81,7 @@
 ||8/3 - Gick igenom mina tester igen för IFTTT.|Testning|1h(9:45-10:45)|
 ||8/3 - Varit lite över allt och kollat hur det går för folk i de sista delarna, har också gått igenom varje iterations plan tider då det visade sig att vi hade några iterationer vi glömt att skriva in vissa tider i. Den som låg mest back var på 20 odokumenterade timmar i iterations planen som fanns i någons tidslogg.|Dokumentation|3h(10:45-13:45)|
 ||10/3 - Började på slut presentationen med gruppen.|Dokumentation|2h(12:30-14:30)|
-|||Summa|?|
+||11/3 - Skrev om mina kommentarer i min kod då de nya ser mycket bättre ut då de följer en standard. Hade inte någon installerat på mitt Atom så fick hitta en extension som byggde upp snyggare kommentarer. Gick också igenom en del dokumentation då jag uppdaterade risker som inte var stryckna ännu mm.|Dokumentation|2h(12:00-14:00)|
+|||Summa|14h 40min|
 |…|…|…|…|
 |||Tid totalt i projektet|-|
