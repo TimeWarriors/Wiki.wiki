@@ -99,7 +99,7 @@ Iteration 6, vecka 9
 ||||Summa|18|
 ||||Tid totalt i projektet|104 timmar|
 
-Iteration 0, vecka 3
+Iteration 7, vecka 3
 
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
@@ -112,7 +112,7 @@ Iteration 0, vecka 3
 ||||Summa|15|
 ||||Tid totalt i projektet|119 timmar|
 
-Iteration 0, vecka 3
+Iteration 8, vecka 3
 
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
