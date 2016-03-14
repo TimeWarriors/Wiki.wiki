@@ -10,12 +10,12 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 – Lyser|1, 3, 6, 7|Lampan ska kunna lysa i olika färger, ändra ljusstyrka och en varnings blink.|Klar|
-|2 – Bokningar/Föreläsningar|1, 3, 6, 7|Lampan styrs utifrån bokningar och föreläsningar|Klar|
+|1 – Lyser|[1, 3, 6, 7]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Lampan ska kunna lysa i olika färger, ändra ljusstyrka och en varnings blink.|Klar|
+|2 – Bokningar/Föreläsningar|[1, 3, 6, 7]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Lampan styrs utifrån bokningar och föreläsningar|Klar|
 |<strike>3 - Live stream|<strike>1, 3, 6, 7|<strike>Lampan styrs även utifrån om live streamen skulle brytas|<strike>Ej påbörjat|
 |<strike>4 – Närliggande bokningar|<strike>1, 3, 6, 7|<strike>Lampan startas igen på morgonen på en satt tid|<strike>Ej påbörjat|
-|5 – Passivt läge/Avstängning|1, 3, 6, 7|Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|Påbörjad|
-|6 - ID|1, 3, 6, 7|Lampan ska ha ett ID|Klar|
+|5 – Passivt läge/Avstängning|[1, 3, 6, 7]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|Påbörjad|
+|6 - ID|[1, 3, 6, 7]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Lampan ska ha ett ID|Klar|
 
 
 **TimeEdit**
@@ -31,19 +31,19 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1.A – class Settings |6| Man ska kunna få ut vilken typ av lampa det är |Klart |
-|1.B – class Settings |6| Man ska kunna få ut ett lampId med hjälp av rumId |Klart|
-|1.C – class Settings |6| Man ska kunna få ut ett rumId med hjälp av lampId |Klart|
-|2.A – class Node Schedule|1, 2| Man ska kunna köra en viss function vid en viss tid | klart |
-|2.B – class Node Schedule|1, 2| Man ska kunna köra en viss function vid en viss tid repeterat | klart |
-|2.C – class Node Schedule|1, 2| Man ska kunna "emitta" ett visst värde vid en viss tid | klart |
-|2.D – class Node Schedule|1, 2| Man ska kunna "emitta" ett visst värde vid en viss tid repeterat | klart |
-|3 – class Event emitter|1, 2| Man ska kunna få event emitter objectet | klart|
-|4.A – class timeeditDAL|3| Man ska kunna hämta data från timeeditApi:et |klart|
-|4.B – class timeeditDAL|3| Man ska kunna hämta cache data|klart|
-|5 – timeLamp_moduels|3| man ska kunna ändra färg på lampor med hjälp av information från timeedit|klart|
-|6 - Settings för krav 5|3|Settings fil för modul krav 5.|Klar|
-|7 - Nightmode|11|färgen på lamporna ska byta färg efter en vis tid.|klart|
+|1.A – class Settings |[6](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna få ut vilken typ av lampa det är |Klart |
+|1.B – class Settings |[6](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna få ut ett lampId med hjälp av rumId |Klart|
+|1.C – class Settings |[6](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna få ut ett rumId med hjälp av lampId |Klart|
+|2.A – class Node Schedule|[1, 2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna köra en viss function vid en viss tid | klart |
+|2.B – class Node Schedule|[1, 2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna köra en viss function vid en viss tid repeterat | klart |
+|2.C – class Node Schedule|[1, 2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna "emitta" ett visst värde vid en viss tid | klart |
+|2.D – class Node Schedule|[1, 2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna "emitta" ett visst värde vid en viss tid repeterat | klart |
+|3 – class Event emitter|[1, 2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna få event emitter objectet | klart|
+|4.A – class timeeditDAL|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna hämta data från timeeditApi:et |klart|
+|4.B – class timeeditDAL|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| Man ska kunna hämta cache data|klart|
+|5 – timeLamp_moduels|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)| man ska kunna ändra färg på lampor med hjälp av information från timeedit|klart|
+|6 - Settings för krav 5|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Settings fil för modul krav 5.|Klar|
+|7 - Nightmode|[11](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|färgen på lamporna ska byta färg efter en vis tid.|klart|
 
 
 **Slack Reader**
@@ -52,18 +52,18 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1.A - Läsa chat|8|Kunna läsa av en slack chat i en föreläsnings sal|Slutfört|
-|1.B - Läsa hashtags|8|Kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|Slutfört|
-|1.C - Display|8|Meddelanden ska visas på en skärm i salen där föreläsningen hålls. |Påbörjat|
-|2 - Slack (bot)polis|9|En slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|Påbörjat|
+|1.A - Läsa chat|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Kunna läsa av en slack chat i en föreläsnings sal|Slutfört|
+|1.B - Läsa hashtags|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|Slutfört|
+|1.C - Display|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Meddelanden ska visas på en skärm i salen där föreläsningen hålls. |Påbörjat|
+|2 - Slack (bot)polis|[9](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|En slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|Påbörjat|
 
 **Slack Reader Client**
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1. PC view|8|En vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-viewn|klart|
-|2. TV view|8|En vy för läraren som har föreläsning där hashtag meddelanden highlightas.|klart|
-|3. Unik klient|8|Då det kan vara 2 föreläsningar i 2 olika salar så ska dessa visa helt olika data.|klart|
+|1. PC view|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|En vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-viewn|klart|
+|2. TV view|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|En vy för läraren som har föreläsning där hashtag meddelanden highlightas.|klart|
+|3. Unik klient|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Då det kan vara 2 föreläsningar i 2 olika salar så ska dessa visa helt olika data.|klart|
 
 ***
 
@@ -75,9 +75,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1.A - Display|3, 5, 10|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Klar|
-|1.B - Display|3, 5, 10|Om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|Klar|
-|1.C CSS|3, 5, 10|Styla klienten med CSS|Påbörjad|
+|1.A - Display|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Klar|
+|1.B - Display|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|Klar|
+|1.C CSS|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Styla klienten med CSS|Klar|
 
 
 **IFTTT REST api**
@@ -86,13 +86,13 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
-|1 - ID|3, 5, 10|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Klart|
-|1.1 - Status|3, 5, 10|Varje användare ska kunna skicka in en status (true/false) så vi kan uppdatera deras närvaro status.|Klar|
-|1.2 - Reset|3, 5, 10|En reset av alla statusar ska ske vid klockan 5 på morgonen|Klar|
-|2 - Skicka status|3, 5, 10|API:et ska kunna skicka en status som representerar en användares närvaro.|Klart|
-|3 - Busy status|3, 5, 10|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Klar|
-|3.1 - Sal|3, 5, 10|Samtidigt som en lärare är i busy status så ska det också visas vilken sal de är bokade på i schemat.|Klar|
-|3.2 - Stad|3, 5, 10|API:et ska också spara data om vilken stad personen befinner sig i som senare skickas till klienten.|Klar|
+|1 - ID|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Varje användare ska kunna skicka in ett unikt ID som vi kan identifiera dem med.|Klart|
+|1.1 - Status|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Varje användare ska kunna skicka in en status (true/false) så vi kan uppdatera deras närvaro status.|Klar|
+|1.2 - Reset|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|En reset av alla statusar ska ske vid klockan 5 på morgonen|Klar|
+|2 - Skicka status|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|API:et ska kunna skicka en status som representerar en användares närvaro.|Klart|
+|3 - Busy status|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Klar|
+|3.1 - Sal|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Samtidigt som en lärare är i busy status så ska det också visas vilken sal de är bokade på i schemat.|Klar|
+|3.2 - Stad|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|API:et ska också spara data om vilken stad personen befinner sig i som senare skickas till klienten.|Klar|
 
 
 
