@@ -112,4 +112,4 @@
 | 11/3 | Fix med "cooldowns" för samtliga Slack-kanaler som ska räkna ner vid eventuella hashtags som skickats. Syftet med dessa är för att undvika spam av chat. | SlackReader (1) | 12:00-14:00 | 2 Tim |
 | 13/3 | Testning samt sammanställning av tidigare testdokumentation för SlackReaders olika klasser och funktioner. | X | 16:30-18:45, 19:00-20:00 | 3 Tim 15 Min |
 
-**Total spenderad tid: 16 Tim 45 Min**
+**Total spenderad tid: 16 Tim 45 Min.**
