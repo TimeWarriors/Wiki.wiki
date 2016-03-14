@@ -115,6 +115,7 @@ Iteration 7, vecka 10
 |----|-------|------|------|----------:|
 |7/3|Handledning|Grupp handledning|09:15 - 09:40|25min|	
 |7/3|Arbete|Arbetade med att testa Timelamp|10:00 - 14:00|4tim|
+|8/3|Kundmöte|möte med kund|09:15 - 09:55|40tim|
 |8/3|Arbete baskrav 8|Arbetade med slack tv client admin sidan|10:00 - 14:00|4tim|
 |8/3|Arbete baskrav 8|Arbetade med slack tv client admin sidan|16:00 - 18:00|2tim|
 |9/3|Arbete baskrav 8|Arbetade med slack tv client admin sidan|11:00 - 15:00|4tim|
@@ -123,7 +124,7 @@ Iteration 7, vecka 10
 |12/3|Arbete baskrav 8|Arbetade med slack tv client|12:00 - 17:00|5tim|
 |13/3|Arbete baskrav 8|Arbetade med slack tv client|12:00 - 14:00|2tim|
 |…|…|…|…|…|
-||||Summa|36h 25min|
+||||Summa|37h|
 ||||Tid totalt i projektet|125|
 
 Iteration 8, vecka 11
