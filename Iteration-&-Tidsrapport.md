@@ -13,3 +13,5 @@
 [Iteration 6 (Vecka 9)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-6-(Vecka-9))
 
 [Iteration 7 (Vecka 10)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-7-(Vecka-10))
+
+[Iteration 8 (Vecka 11)](https://github.com/TimeWarriors/Wiki/wiki/Iteration-8-(Vecka-11))
