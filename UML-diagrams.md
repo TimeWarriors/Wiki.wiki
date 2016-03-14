@@ -17,7 +17,7 @@
 * 3.B : Varje gång en uppdatering har skett så har denna datan skickats till socket från servern som uppdaterar klienten med visualiseringen av den nya datan.
 
 ## Main system uml diagram.
-![Image of the main system uml diagram](http://i.imgur.com/gNY1Aff.png)
+![Image of the main system uml diagram](http://i.imgur.com/9FKkm2t.png)
 
 ## SlackReader UML diagram (This is too be implemented in the Main System diagram)
 ![Slackreader UML diagram](http://i.imgur.com/iYPVKwc.png)
