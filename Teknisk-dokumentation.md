@@ -18,6 +18,10 @@ Vad vi kommer änvända:
 **Kodspråk**
 * JavaScript
 
+**Testning**
+*Manuellt
+*Mocha
+
 **Driftsättning timelamp**
 
 Ladda ner repositoriet TimeLamp. Kör npm install och starta sedan app.js med node som ligger i roten.
