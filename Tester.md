@@ -69,6 +69,21 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 ||||
 
 
+##slack
+
+**Översikt**
+
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+|||||
+
+**Detaljerade resultat**
+
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-----|----|
+||||
+
+
 
 ##colorTimeConverter
 
