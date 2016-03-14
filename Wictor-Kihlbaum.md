@@ -113,3 +113,11 @@
 | 13/3 | Testning samt sammanställning av tidigare testdokumentation för SlackReaders olika klasser och funktioner. | X | 16:30-18:45, 19:00-20:00 | 3 Tim 15 Min |
 
 **Total spenderad tid: 16 Tim 45 Min.**
+
+
+<h2>Vecka 10</h2>
+| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| --- | --- | --- | --- | --- |
+| 14/3 | Handledningsmöte med gruppen. | X | 09:15-09:45 | 30 Min |
+
+**Total spenderad tid: X**
