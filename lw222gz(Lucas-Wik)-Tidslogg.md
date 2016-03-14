@@ -84,4 +84,5 @@
 ||11/3 - Skrev om mina kommentarer i min kod då de nya ser mycket bättre ut då de följer en standard. Hade inte någon installerat på mitt Atom så fick hitta en extension som byggde upp snyggare kommentarer. Gick också igenom en del dokumentation då jag uppdaterade risker som inte var stryckna ännu mm.|Dokumentation|2h(12:00-14:00)|
 |||Summa|14h 40min|
 |…|…|…|…|
+|Vecka 11 (Iteration 8)|14/3 - På handledar mötet så hände inte så mycket, det var mest bara en check att vi hade koll på allt osv.|Handledar möte|20min (9:15-9:35)|
 |||Tid totalt i projektet|-|
