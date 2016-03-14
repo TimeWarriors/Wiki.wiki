@@ -1,4 +1,5 @@
 * ALLA krav är beroende utav riskerna (ID): 2, 3, 4, 5, 6, 7
+* Alla baskrav länkar till visions dokumentet där baskraven är skriva på sida 2.
 
 ### Hög Prio
 
