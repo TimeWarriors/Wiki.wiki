@@ -121,6 +121,7 @@ Iteration 7, vecka 10
 |10/3|Arbete|Arbetade med slack tv client admin sidan|10:00 - 17:00|7tim|
 |11/3|Arbete|Arbetade med slack tv client|12:00 - 16:00|4tim|
 |12/3|Arbete|Arbetade med slack tv client|12:00 - 17:00|5tim|
+|13/3|Arbete|Arbetade med slack tv client|12:00 - 14:00|2tim|
 |…|…|…|…|…|
-||||Summa||
+||||Summa|36h 25min|
 ||||Tid totalt i projektet|89|
