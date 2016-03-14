@@ -4,6 +4,7 @@ Vad vi kommer änvända:
 * <strike>LiveCoding</strike>
 * Slack
 * Philips HUE
+* Sockets.io
 
 **Driftsättning**
 * node.js server som körs lokalt på skolan
