@@ -126,3 +126,20 @@ Iteration 6, vecka 9
 |…|…|…|…|…|…|
 |||||Summa|7|
 |||||Tid totalt i projektet|108|
+
+
+Iteration 7, vecka 10
+
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
+|----|-------|------|------|------|----------:|
+|7/2|Handledarmöte||Som i vanlig turordning så gick vi igenom hur vi långt vi var gångna.|09:15 - 09:45|0.5|
+|7/2|Individuellt/Dokumentation||Jag satt & uppdaterade dokumentation som jag hade missat att göra.|09:45 - 12:00|2.25|
+|7/2|Individuellt/Grupp||Satt & pillade med CSS för att lösa de buggar som har uppstått på IFTTT_Client|12:30 - 15:00|2.5|
+|8/2|Kundmöte||Vi gick igenom hur vi låg till, samt att vi pratade om driftsättning.|09:15 - 09:45|0.5|
+|8/2|Individuellt/Grupp||Fortsatte med CSS-buggar.|10:00 - 12:00|2|
+|8/2|Individuellt/Grupp||Pratade med kunden om specifika krav för IFTTT_Client, löste CSS efter det.|13:00 - 15:30|2.5|
+|10/2|Grupp||Påbörjade en presentation.|12:30 - 14:30|2|
+|11/2|Individuellt||Kollade över kod.|12:00 - 14:00|2|
+|…|…|…|…|…|…|
+|||||Summa|14.25|
+|||||Tid totalt i projektet|122.25|
