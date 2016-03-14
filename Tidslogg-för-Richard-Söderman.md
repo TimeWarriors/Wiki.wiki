@@ -124,4 +124,13 @@ Iteration 7, vecka 10
 |13/3|Arbete|Arbetade med slack tv client|12:00 - 14:00|2tim|
 |…|…|…|…|…|
 ||||Summa|36h 25min|
-||||Tid totalt i projektet|89|
+||||Tid totalt i projektet|125|
+
+Iteration 8, vecka 11
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|7/3|Handledning|Grupp handledning|09:15 - 09:35|15min|	
+|…|…|…|…|…|
+||||Summa||
+||||Tid totalt i projektet|125|
