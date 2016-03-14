@@ -55,8 +55,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |----|-------|------|----------:|----------:|
 |1.A - Läsa chat|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Kunna läsa av en slack chat i en föreläsnings sal|Slutfört|
 |1.B - Läsa hashtags|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|Slutfört|
-|1.C - Display|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Meddelanden ska visas på en skärm i salen där föreläsningen hålls. |Påbörjat|
-|2 - Slack (bot)polis|[9](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|En slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|Påbörjat|
+|1.C - Display|[8](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Meddelanden ska visas på en skärm i salen där föreläsningen hålls. |Klart|
+|2 - Slack (bot)polis|[9](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|En slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|Klart|
 
 **Slack Reader Client**
 
