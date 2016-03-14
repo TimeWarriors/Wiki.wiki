@@ -18,6 +18,8 @@ Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
 
 [Vision](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)
 
+[Baskrav](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)
+
 [Projektplan](https://docs.google.com/document/d/1V-c76p8IQrL9fJuecLutuBe1Q_T2WNceLKDX-e11yVA/edit)
 
 [Risklista](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit)
