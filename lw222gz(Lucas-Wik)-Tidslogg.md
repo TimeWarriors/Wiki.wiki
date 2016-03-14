@@ -85,4 +85,5 @@
 |||Summa|14h 40min|
 |…|…|…|…|
 |Vecka 11 (Iteration 8)|14/3 - På handledar mötet så hände inte så mycket, det var mest bara en check att vi hade koll på allt osv.|Handledar möte|20min (9:15-9:35)|
+||14/3 - Det här är en ganska saftig bit av dokumentation, peer review har gjorts, vi har suttit mycket med vår nuvarande dokumentation dvs. risklista, uml diagram, kravspec, tidsloggar, presentation mm. Gjorde också en release på IFTTT.|Dokumentation|6h 10min(9:35-15:45)|
 |||Tid totalt i projektet|-|
