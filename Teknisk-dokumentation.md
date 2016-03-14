@@ -19,8 +19,8 @@ Vad vi kommer änvända:
 * JavaScript
 
 **Testning**
-*Manuellt
-*Mocha
+* Manuellt
+* Mocha
 
 **Driftsättning timelamp**
 
