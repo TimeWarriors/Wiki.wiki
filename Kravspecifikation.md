@@ -7,7 +7,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 **Philips hue**
 
-<u>Beroende utav riskerna (ID): 1, 8</u>
+<u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
@@ -21,7 +21,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 **TimeEdit**
 
-<u>Beroende utav riskerna (ID): 1<u/>
+<u>Beroende utav riskerna (ID): [1](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
 |Krav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
@@ -49,7 +49,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 **Slack Reader**
 
-<u>Beroende utav riskerna (ID): 14<u/>
+<u>Beroende utav riskerna (ID): [14](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
@@ -83,7 +83,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 **IFTTT REST api**
 
-<u>Beroende utav riskerna (ID): 13<u/>
+<u>Beroende utav riskerna (ID): [13](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
