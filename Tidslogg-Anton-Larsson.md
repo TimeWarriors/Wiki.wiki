@@ -106,7 +106,7 @@ Iteration 0, vecka 3
 |7/3|Handledarmöte|Vi hade möte med handledaren och fick feedback på det vi gjort|9:15 - 9:45|0.5|
 |7/3|SlackTV|Refakurerade det jag gjort i slackTV och jobbade lite allmänt med dess krav|10:00 - 15:30|5.5|
 |8/3|Kundmöte|Vi hade kundmöte med kunden och gick igenom allt vi gjort och fick feedback|9:15 - 9:45|0.5|
-|8/3|SlackTV|Richard hade med jobbat med en prototyp på SlackTV och vi satte oss och hjälptes åt med att jobba vidare på salckTV|10:00 - 14:00|4|
+|8/3|SlackTV|Richard hade med jobbat med en prototyp på SlackTV och vi satte oss och hjälptes åt med att jobba vidare på slackTV|10:00 - 14:00|4|
 |10/3|Pressentation|Vi arbetade tillsammans med presentationen som ska hållas den 17/3|12:30 - 14:30|2.5|
 |11/3|Dokumentation|Titade igenom dokumentation och updaterade lite|12:00 -14:00|2|
 ||||Summa|15|
