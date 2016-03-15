@@ -95,6 +95,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |3 - Busy status|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Om en användare är i området men inte är tillgänglig (användaren har något på sitt schmea) så ska det skicka en status till klienten som indikerar att användaren är "busy"|Klar|
 |3.1 - Sal|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Samtidigt som en lärare är i busy status så ska det också visas vilken sal de är bokade på i schemat.|Klar|
 |3.2 - Stad|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|API:et ska också spara data om vilken stad personen befinner sig i som senare skickas till klienten.|Klar|
+|4 - (BUGG FIX) Unika schema söknignar|[3, 5, 10](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Då det just nu sökes på namn så är det et problem om 2 lärare har exakt samma namn. En fix för detta är att scrapa en specifik URL som redan är ju för den läraren.|Ej påbörjat|
 
 
 
