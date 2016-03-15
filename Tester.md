@@ -71,6 +71,26 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 ##SlackReader
 
+#### UserHandler ####
+
+**Översikt**
+
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+| 1. cunstructor() | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 2. getAllUsers() | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 3. getDesiredUserProps(users) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 4. saveUsers(users) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+
+**Detaljerade resultat**
+
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-----|----|
+| 1. cunstructor() | Inget test krävs. Constructor är tom. | X |
+| 2. getAllUsers() | Samtliga medlemmar från team ”CoursePress” i Slack ska returneras. | Förväntat resultat sker. Ett JSON-objekt innehållandes bl.a. en array med samtliga användare skickas tillbaka. |
+| 3. sortOutUserProps(users) | Ett JSON-objekt ska returneras med enbart samtliga användares namn och id. | Förväntat resultat sker. |
+| 4. saveUsers(users) | Samtliga användare ska sparas i filen ’users.json’. | Förväntat resultat sker. Samtliga användares namn och ID:n sparas som JSON-objekt i en array i filen ’users.json’. |
+
 #### WebSocketHandler ####
 
 **Översikt**
