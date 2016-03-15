@@ -119,5 +119,8 @@
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 14/3 | Handledningsmöte med gruppen. | X | 09:15-09:45 | 30 Min |
+| 14/3 | GSS-implementation... | X | 10:00-12:00 | 2 Tim |
+| 15/3 | Kundmöte med gruppen. | X | 09:15-09:45 | 30 Min |
+| 15/3 | Test-dokumentation sammanställd. | 10:00-16:00 | 6 Tim |
 
 **Total spenderad tid: X**
