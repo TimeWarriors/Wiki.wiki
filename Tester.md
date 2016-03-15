@@ -71,18 +71,27 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 ##SlackReader
 
+#### WebSocketHandler ####
+
 **Översikt**
 
 |Funktion|Status|Senast Testad|testad av|
 |-----|-----|----|-------|
-|||||
+| 1. constructor(eventEmitter) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 2. getWebSocketURL() | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 3. connectToWebSocket(url) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 4. handleConnection(connection) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 5. handleError(error) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
 
 **Detaljerade resultat**
 
 |Funktion|Förväntat resultat|Verkligt resultat|
 |-----|-----|----|
-||||
-
+| 1. constructor(eventEmitter) | Constructorn ska initiera en ny ’MessageHandler’ och skicka med ’eventEmitter’. | Förväntat resultat sker. |
+| 2. getWebSocketURL() | Funktionen ska returnera den URL som krävs för att ansluta till Slacks WebSocket-server. | Förväntat resultat sker. Funktionen returnerar ett JSON-objekt med bland annat en temporär URL för anslutning. |
+| 3. connectToWebSocket(url) | Funktionen ska vid lyckad anslutning kalla på ’handleConnection()’. Funktionen ska vid ett eventuellt fel kalla på ’handleError()’. | Förväntat resultat sker. |
+| 4. handleConnection(connection) | Vid händelse av att ett meddelande tas emot ska detta skickas vidare till funktionen ’messageHandler()’ i klassen ’MessageHandler’. Vid händelse av ett eventuellt fel ska funktionen kalla på ’handleError()’. | Förväntat resultat sker. |
+| 5. handleError(error) | Funktionen ska logga felet. | Förväntat resultat sker. |
 
 
 ##colorTimeConverter
