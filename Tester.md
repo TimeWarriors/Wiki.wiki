@@ -71,6 +71,33 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 
 ##SlackReader
 
+
+#### ChannelHandler ####
+
+**Översikt**
+
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+| 1. constructor() | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 2. getAllChannels() | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 3. sortOutChannels(allChannels) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 4. getScheduleForChannels(channels) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 5. getLampIDForChannels(channels) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 6. isTimeDefined(schedule) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 7. saveChannels(channels) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+
+**Detaljerade resultat**
+
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-----|----|
+| 1. constructor() | Contructorn ska initiera TimeEdit API:et. | Förväntat resultat sker. |
+| 2. getAllChannels() | Samtliga kanaler från team ”CoursePress” i Slack ska returneras. | Förväntat resultat sker. Ett JSON-objekt innehållandes bl.a. en array med samtliga kanaler skickas tillbaka. |
+| 3. sortOutChannels(allChannels) | Sortera ut de kanaler som angetts i filen ’courses.json’. Spara namn, id och kurskod för var och en av dessa kanaler som JSON-objekt. | Förväntat resultat sker. |
+| 4. getScheduleForChannels(channels) | Hämta föreläsningslokal, start- och sluttid för föreläsningen samt spara detta för var och en av de tidigare sparade kanalerna. | Förväntat resultat sker. Förutsatt att kanalens tillhörande kurs har en inplanerad föreläsningen under dagen. |
+| 5. getLampIDForChannels(channels) | Förutsatt att en kanals JSON-objekt innehåller egenskapen ”lectureRoom” ska lamp-id hämtas och sparas i samma objekt. | Förväntat resultat sker. |
+| 6. isTimeDefined(schedule) | Sök igenom schedule-objektet. Returnera true om objektet innehåller den medskickade parametern (egenskapen) ”time”. | Förväntat resultat sker. |
+| 7. saveChannels(channels) | Samtliga kanaler ska sparas i filen ’channels.json’. | Förväntat resultat sker. Samtliga kanaler med tillhörande egenskaper sparas som JSON-objekt i en array i filen ’users.json’. |
+
 #### UserHandler ####
 
 **Översikt**
