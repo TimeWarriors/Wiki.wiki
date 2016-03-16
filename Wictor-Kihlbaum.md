@@ -119,8 +119,9 @@
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 14/3 | Handledningsmöte med gruppen. | X | 09:15-09:45 | 30 Min |
-| 14/3 | GSS-implementation... | X | 10:00-12:00 | 2 Tim |
+| 14/3 | Försök till implementation av den färdiga GSS-koden för klienten som ska visa status för lärare. En del fel uppstod när denna kod kombinerades med den tidigare JS/CSS-koden. Implementation av GSS-koden skjuts upp då den befintliga CSS-koden fungerar, om än något begränsad till en upplösning och skärmstorlek. | X | 10:00-12:00 | 2 Tim |
 | 15/3 | Kundmöte med gruppen. | X | 09:15-09:45 | 30 Min |
-| 15/3 | Test-dokumentation sammanställd. | X | 10:00-16:00 | 6 Tim |
+| 15/3 | Testning av befintlig kod. Test-dokumentation har sammanställts färdigt för samtliga klasser i SlackReader. Test-dokumentationen delvis lagts upp på GitHub under organisationens test-dokumentation. En README-fil har skapats och sammanställts för SlackReader. README-filen går bl.a. igenom hur SlackReader startas upp och hur man går tillväga om någon av de JSON-filer som används blir "undefined". | X | 10:00-16:00 | 6 Tim |
+| 16/3 | All test-dokumentation för SlackReader har nu lagts upp på Github under organisationens samlade test-dokumentation. | X | 10:30-12:00 | 1 Tim 30 Min |
 
 **Total spenderad tid: X**
