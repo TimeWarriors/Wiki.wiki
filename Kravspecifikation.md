@@ -76,6 +76,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 **Slack Reader**
 
+|ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
+|---|---|---|---|---------------|---|---|---|
+|21|---|---|Klart|Systemet skall kunna läsa av en slack chat i en föreläsnings sal.|---|---|3|
+|22|---|---|Klart|Systemet skall kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|---|---|3|
+|23|---|---|Klart|Systemet skall visa meddelanden på en skärm i salen där föreläsningen hålls.|---|---|3|
+|24|---|---|Klart|Systemet skall ha en slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|---|---|3|
+|25|---|---|Klart|Systemet skall ha en bot som ska kunna svara på ett meddelande som innehåller #?, #! eller #I.|---|---|3|
+
 <u>Beroende utav riskerna (ID): [14](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
 |Krav|Baskrav|Beskrivning|Status|
@@ -87,6 +95,12 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |2.1 - Slack Bot Reponse|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en bot som ska kunna svara på ett meddelande som innehåller #?, #! eller #I|Klar|
 
 **Slack Reader Client**
+
+|ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
+|---|---|---|---|---------------|---|---|---|
+|26|---|---|Klart|Systemet skall ha en vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-vyn.|---|---|3|
+|27|---|---|Klart|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|---|---|3|
+|28|---|---|Klart|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|---|---|3|
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
