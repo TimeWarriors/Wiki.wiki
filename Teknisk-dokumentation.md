@@ -47,7 +47,7 @@ För att fullborda vårt projekt, utveckla det så smidigt som möjligt så har 
 
 
 ## <u>Testning</u>
-Då projektet riktar sig mest mot DOM:en så testar vi våra funktioner & vår kod manuellt. Vi har även valt att testa vår backend kod med hjälp av Mocha. Även en del frontend kod testas med Mocha. 
+Då projektet riktar sig mest mot DOM:en så testar vi våra funktioner & vår kod manuellt. Vi har även valt att testa vår backend kod med hjälp av testramverket Mocha. Även en del frontend kod testas med Mocha. 
 Denna testkod skrivs manuellt. 
 
 
