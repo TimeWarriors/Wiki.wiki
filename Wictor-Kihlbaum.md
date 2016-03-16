@@ -20,6 +20,7 @@
 | 21/1 | En projektplan har sammanfattats. En risklista med diverse punkter har påbörjats. Utöver detta har även en allmän diskussion kring nästkommande veckas planer hållits. | X | 13:00-14:30 | 1 Tim 30 Min |
 
 **Total spenderad tid: 5 Timmar.**
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
 <h2>Vecka 4</h2>
