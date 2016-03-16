@@ -10,12 +10,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |---|---|---|---|---------------|---|---|---|
-|1|---|---|Klar|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|---|---|1|
-|2|---|---|Klar|Systemet skall styra lampan utifrån bokningar och föreläsningar.|---|---|1|
+|1|---|---|Klart|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|---|---|1|
+|2|---|---|Klart|Systemet skall styra lampan utifrån bokningar och föreläsningar.|---|---|1|
 |<strike>3|---|---|<strike>Ej påbörjat|<strike>Lampan styrs även utifrån om live streamen skulle brytas|---|---|<strike>1, 3, 6, 7|
 |<strike>4|---|---|<strike>Ej påbörjat|<strike>Lampan startas igen på morgonen på en satt tid|---|---|<strike>1, 3, 6, 7|
 |<strike>5|---|---|<strike>Klart|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|---|---|<strike>1, 3, 6, 7|
-|6|---|---|Klar|Systemet skall ha ett ID på varje lampa|---|---|1|
+|6|---|---|Klart|Systemet skall ha ett ID på varje lampa|---|---|1|
+***
+
 
 
 <u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
