@@ -98,6 +98,29 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 | 18. handleError(error) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
 | 19. getPresentTime() | Fungerar | 2016-03-15 | Wictor Kihlbaum |
 
+**Detaljerade resultat**
+
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-----|----|
+| 1. constructor(eventEmitter) | Constructorn ska spara den medskickade ’eventEmitter’ samt initiera ’LightHandler’-klassen. Avslutningsvis ska setupCoolDownCounters() kallas på för att sätta upp alla nedräknare till lamporna (Philips hue). | Förväntat resultat sker. |
+| 2. setupCoolDownCounters() | Skapa ”cooldowns” för samtliga kanaler. | Förväntat resultat sker. |
+| 3. initCoolDown(channelID) | Initiera ”cooldown”-effekt för specifik kanal. | Förväntat resultat sker. |
+| 4. handleMessage(message) | Ta emot och behandla/filtrera alla skickade Slack-meddelanden. | Förväntat resultat sker. |
+| 5. isLectureLive(message) | Returnera true om ett meddelande skickats inom ramen av start- och sluttid för en specifik föreläsning. Annars returnera false. | Förväntat resultat sker. |
+| 6. convertToMilliseconds(time) | Konvertera inskickad sträng (’hh:mm’) till millisekunder. Returnera millisekunder. | Förväntat resultat sker. |
+| 7. sortValidHashTags(message) | Sortera ut ett meddelandes tillåtna hashtags samt spara dessa som egenskap (array) i meddelande-objektet. | Förväntat resultat sker. |
+| 8. isValidHashTagIncluded(text, validHashTag) | Returnera true om en hashtag är inkluderad i ett meddelande på korrekt vis. Returnera false annars. | Förväntat resultat sker. |
+| 9. handleValidHashTags(message) | Kalla på korrekt funktion för varje tillåten hashtag som ett meddelande innehåller. | Förväntat resultat sker. |
+| 10. handleStreamProblem(message, self) | Kalla på postBotMessageToChannel() med korrekt meddelande. Förutsatt att kanalens ”cooldown”-effekt är 0 ska ’LightHandler’ även kallas på. | Förväntat resultat sker. |
+| 11. handleUserQuestion(message, self) | Kalla på postBotMessageToChannel() med korrekt meddelande. Förutsatt att kanalens ”cooldown”-effekt är 0 ska ’LightHandler’ även kallas på. | Förväntat resultat sker. |
+| 12. handleInfoRequest(message, self) | Kalla på postBotMessageToChannel() med korrekt meddelande. | Förväntat resultat sker. |
+| 13. getLampID(message) | Returnera lamp-id för en specifik kanals tillhörande föreläsningssal. | Förväntat resultat sker. |
+| 14. getChannelName(channelID) | Returnera namnet för en specifik kanal med hjälp av dess ID. | Förväntat resultat sker. |
+| 15. getUserName(userID) | Returnera användarnamn för en specifik användare med hjälp av dennes ID. | Förväntat resultat sker. |
+| 16. callLightHandler(lampID, color) | Kalla på LightHandler. Skicka med lamp-id, blink-hastighet, tidslängds och färg. | Förväntat resultat sker. |
+| 17. postBotMessageToChannel(channelID, botMessage, userName) | Posta ett Bot-meddelande till den Slack-chatt i vilken ett meddelande skickats. Korrekt kanal-id, Bot-meddelande samt användarnamn på den person som skrivit något ska skickas med. | Förväntat resultat sker. |
+| 18. handleError(error) | Vid händelse av fel. Logga felmeddelandet. | Förväntat resultat sker. |
+| 19. getPresentTime() | Returnera nuvarande tid konverterat till millisekunder. | Förväntat resultat sker. |
 
 #### ChannelHandler ####
 
