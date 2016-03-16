@@ -25,7 +25,7 @@ Socket.io är ett ramverk för att uppdatera DOM:en på en hemsida eller applika
 
 
 ## <u>Driftsättning</u>
-Kunden själv har tagit på sig ansvaret att driftsätta projektet. Men vi har meddelat kunden att projektet måste driftsättas på en server som driver Node.Js
+Kunden har själv tagit på sig ansvaret att driftsätta projektet. Men vi har meddelat kunden att projektet måste driftsättas på en server som driver Node.Js
 
 
 ## <u>Versionshantering</u>
