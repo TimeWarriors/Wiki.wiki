@@ -72,6 +72,33 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 ##SlackReader
 
 
+#### MessageHandler ####
+
+**Översikt**
+
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+| 1. constructor(eventEmitter) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 2. setupCoolDownCounters() | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 3. initCoolDown(channelID) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 4. handleMessage(message) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 5. isLectureLive(message) | Fungerar | 2016-03-14 | Wictor Kihlbaum |
+| 6. convertToMilliseconds(time) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 7. sortValidHashTags(message) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 8. isValidHashTagIncluded(text, validHashTag) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 9. handleValidHashTags(message) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 10. handleStreamProblem(message, self) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 11. handleUserQuestion(message, self) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 12. handleInfoRequest(message, self) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 13. getLampID(message) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 14. getChannelName(channelID) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 15. getUserName(userID) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 16. callLightHandler(lampID, color) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 17. postBotMessageToChannel(channelID, botMessage, userName) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 18. handleError(error) | Fungerar | 2016-03-13 | Wictor Kihlbaum |
+| 19. getPresentTime() | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+
+
 #### ChannelHandler ####
 
 **Översikt**
