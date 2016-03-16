@@ -72,6 +72,28 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 ##SlackReader
 
 
+#### SlackAPI ####
+
+**Översikt**
+
+|Funktion|Status|Senast Testad|testad av|
+|-----|-----|----|-------|
+| 1. constructor(eventEmitter) | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 2. startUp() | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 3. updateUsersFile() | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 4. updateChannelsFile() | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+| 5. initWebSocket() | Fungerar | 2016-03-15 | Wictor Kihlbaum |
+
+**Detaljerade resultat**
+
+|Funktion|Förväntat resultat|Verkligt resultat|
+|-----|-----|----|
+| 1. constructor(eventEmitter) | Constructorn ska initiera ’UserHandler’, ’ChannelHandler’ och ’WebSocketHandler’. Efter detta ska ’startUp()’ kallas på. | Förväntat resultat sker. |
+| 2. startUp() | Startar upp systemet. Först kallas updateChannelsFile() och updateUsersFile(). Avslutningsvis kallas initWebSocket(). Systemet är därmed igång. | Förväntat resultat sker. Varje funktion kallas på i tur och ordning med hjälp av modulen ”async/await”. |
+| 3. updateUsersFile() | Funktionen ska i tur och ordning kalla på getAllUsers(), sortOutUserProps() samt saveUsers(). | Förväntat resultat sker. Varje funktion kallas på i tur och ordning med hjälp av modulen ”async/await”. |
+| 4. updateChannelsFile() | Funktionen ska i tur och ordning kalla på getAllChannels(), sortOutChannels(), getScheduleForChannels(), getLampIDForChannels() samt saveChannels(). | Förväntat resultat sker. Varje funktion kallas på i tur och ordning med hjälp av modulen ”async/await”. |
+| 5. initWebSocket() | Funktionen ska i tur och ordning kalla på getWebSocketURL() och connectToWebSocket(). | Förväntat resultat sker. Varje funktion kallas på i tur och ordning med hjälp av modulen ”async/await”. |
+
 #### MessageHandler ####
 
 **Översikt**
