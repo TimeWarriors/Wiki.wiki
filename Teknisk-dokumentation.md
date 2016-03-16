@@ -69,3 +69,6 @@ TimeLamp modulen kräver att man också har TimeEdit modulen.
 
 
 I rooten för varje modul måste man skriva "npm install" i en konsoll som har stöd för Git. Detta för att installera alla Node moduler som ingår i ramverket Node.Js & alla dess dependency.
+
+## <u>Arkitektur</u>
+[ULM diagram](https://github.com/TimeWarriors/Wiki/wiki/UML-diagrams)
