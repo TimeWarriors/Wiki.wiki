@@ -132,6 +132,8 @@ Iteration 8, vecka 11
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
 |7/3|Handledning|Grupp handledning|09:15 - 09:35|15min|	
+|7/3|Arbete baskrav 8|Arbetade med slack tv client|10:00 - 12:00|2tim|	
+|8/3|Arbete baskrav 8|Arbetade med slack tv client|10:00 - 18:00|8tim|	
 |…|…|…|…|…|
 ||||Summa||
 ||||Tid totalt i projektet|126|
