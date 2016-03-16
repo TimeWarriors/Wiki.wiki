@@ -141,6 +141,7 @@
 | 15/3 | Kundmöte med gruppen. | X | 09:15-09:45 | 30 Min |
 | 15/3 | Testning av befintlig kod. Test-dokumentation har sammanställts färdigt för samtliga klasser i SlackReader. Test-dokumentationen delvis lagts upp på GitHub under organisationens test-dokumentation. En README-fil har skapats och sammanställts för SlackReader. README-filen går bl.a. igenom hur SlackReader startas upp och hur man går tillväga om någon av de JSON-filer som används blir "undefined". | X | 10:00-16:00 | 6 Tim |
 | 16/3 | All test-dokumentation för SlackReader har nu lagts upp på Github under organisationens samlade test-dokumentation. | X | 10:30-12:00 | 1 Tim 30 Min |
+| 16/3 | Uppdatering av personlig tidslog. Ankar-länkar har implementerats för att effektivare navigera sig bland de olika veckorna. | X | 12:00-12:15 | 15 Min |
 
 **Total spenderad tid: X**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
