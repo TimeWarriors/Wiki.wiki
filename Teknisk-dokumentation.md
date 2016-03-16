@@ -65,7 +65,7 @@ TimeLamp modulen kräver att man också har TimeEdit modulen.
 
 [LightHandler](https://github.com/TimeWarriors/TimeLamp/blob/master/lightHandler/readme.md)
 
-[TimeEdit](https://github.com/TimeWarriors/TimeEdit/blob/master/webbskrapa/timeeditApi/README.md)
+[TimeEdit](https://www.npmjs.com/package/timeeditapi)
 
 
 I rooten för varje modul måste man skriva "npm install" konsoll som har stöd för Git. Detta för att installera alla Node moduler som ingår i ramverket Node.Js & alla dependency.
