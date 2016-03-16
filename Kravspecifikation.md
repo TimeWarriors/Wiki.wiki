@@ -15,7 +15,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |2 – Bokningar/Föreläsningar|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Systemet skall styra lampan utifrån bokningar och föreläsningar.|Klar|
 |<strike>3 - Live stream|<strike>1, 3, 6, 7|<strike>Lampan styrs även utifrån om live streamen skulle brytas|<strike>Ej påbörjat|
 |<strike>4 – Närliggande bokningar|<strike>1, 3, 6, 7|<strike>Lampan startas igen på morgonen på en satt tid|<strike>Ej påbörjat|
-|<strike>5 – Passivt läge/Avstängning|<strike>[1, 3, 6, 7]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|<strike>Klart|
+|<strike>5 – Passivt läge/Avstängning|<strike>1, 3, 6, 7|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|<strike>Klart|
 |6 - ID|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Systemet skall ha ett ID på varje lampa|Klar|
 
 
