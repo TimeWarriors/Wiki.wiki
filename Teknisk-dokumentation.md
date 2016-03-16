@@ -34,7 +34,7 @@ Vi har även valt Github som plattform där vi lägger upp all vår kod då vi k
 
 
 ## <u>Dokumentation</u>
-På grund av att vi redan använder oss utav Github & har all vår kod samlad där så tyckte vi att det var bra att utnyttja deras Wiki-tjänst. Här skriver vi all vår dokumentation för projektet. Det finns undantag då vi använder oss utav Google Docs.
+På grund av att vi redan använder oss utav Github & har all vår kod samlad där så tyckte vi att det var bra att utnyttja deras Wiki-tjänst. Här skriver vi all vår dokumentation för projektet. Det finns undantag då vi använder oss utav Google Docs. Dokumenten ifrån Google Docs länkas in på vår Wikisida.
 
 
 ## <u>Kodspråk</u>
