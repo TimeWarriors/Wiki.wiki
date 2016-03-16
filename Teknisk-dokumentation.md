@@ -68,4 +68,4 @@ TimeLamp modulen kräver att man också har TimeEdit modulen.
 [TimeEdit](https://www.npmjs.com/package/timeeditapi)
 
 
-I rooten för varje modul måste man skriva "npm install" i en konsoll som har stöd för Git. Detta för att installera alla Node moduler som ingår i ramverket Node.Js & alla dependency.
+I rooten för varje modul måste man skriva "npm install" i en konsoll som har stöd för Git. Detta för att installera alla Node moduler som ingår i ramverket Node.Js & alla dess dependency.
