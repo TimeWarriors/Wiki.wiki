@@ -6,7 +6,7 @@ För att kunna genomföra & ta del utav vårt arbete så måste man använda sig
 
 #### Slack
 
-Vi använder oss utav Slacks API för att kunna läsa av & hämta ut meddelande ifrån en ett specifikt chatrum som representerar en kurs. Varje gång det pågår en föreläsning så har elever en möjlighet att skriva en fråga eller ett varningsmeddelande till läraren i det specifika chatrummet för kursen. Med hjälp utav vår modul som vi har byggt så visas meddelandet som eleven har skrivit på en skärm som läraren kan läsa av utan att behöva stå vid en dator.
+Vi använder oss utav Slacks API för att kunna läsa av & hämta ut meddelande ifrån en ett specifikt chatrum som representerar en kurs. Varje gång det pågår en föreläsning så har elever en möjlighet att skriva en fråga eller ett varningsmeddelande till läraren i det specifika chatrummet för kursen. Med hjälp utav vår applikation som vi har byggt så visas meddelandet som eleven har skrivit på en skärm som läraren kan läsa av utan att behöva stå vid en dator.
 
 
 #### Philips HUE
