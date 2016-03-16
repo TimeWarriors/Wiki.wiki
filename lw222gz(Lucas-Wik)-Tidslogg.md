@@ -88,4 +88,8 @@
 ||14/3 - Det här är en ganska saftig bit av dokumentation, peer review har gjorts, vi har suttit mycket med vår nuvarande dokumentation dvs. risklista, uml diagram, kravspec, tidsloggar, presentation mm. Gjorde också en release på IFTTT.|Dokumentation|6h 10min(9:35-15:45)|
 ||15/3 - Då detta var sista kundmötet så var hela gruppen där då vi förväntade oss nyheter om releasen, det var det inte dock. Bara det vanliga kundmöte pratet.|Kundmöte|15min (9:15-9:30)|
 ||15/3 - Började skriva lite mer i README filen för IFTTT då vi vid klokcan 10 hade ett extra möte. Vi tog upp en bugg som händer om det råkar vara 2 personer på linneuniversitet som har exakt samma namn, då vi kom upp till en lösning för detta så ska vi försöka implementera det denna veckan. Vi har också börjat skriva på slutrapporten.|Dokumentation, extra möte|5h 30min (9:30-12:30), (13:00-15:30)|
+||16/3 - Då vi fick feedback from Tobias om vår Inception/ elaboration fas så hade vi en del att fixa så satt och byggde om i vår dokumentation.|Dokumentation|3h 45min(10:00-13:45)|
+||16/3 - Då vi kom på en lösning för buggen som uppstår när 2 personer har exakt samma namn så görs nu en sökning på en URL som är unik för varje person på LNU. Denna unika nycklen i URLen kommer att förvaras i settings filen som man senare gör en sökning på.|IFTTT: krav 4|1h(13:45-14:45)|
+||16/3 - Vi förberedde och gick igenom hur vi ska presentera vårt projekt imorgon.|Dokumentation/ extra möte|1h 45min(14:45-16:30)|
+||16/3 - Fortsatte med refaktureringen utav scheduleHandler för att kunna fixa buggen. I princip så borde det funka men måste ta och testa det.|IFTTT: krav 4|45min(16:30-17:15)|
 |||Tid totalt i projektet|-|
