@@ -1,14 +1,16 @@
 * Samtliga krav är beroende utav följande risker (ID): 2, 3, 4, 5, 6, 7.
 * Samtliga baskrav länkar till visions-dokumentet där baskraven är sammanfattade på sidan 4.
 
-| ID | Namn | Referenser | Status | Beskrivning | Referens till testfall | Prioritet | Beroenden |
-|||||||||
 
 ### Hög Prio
 
 Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet.   
 
 **Philips hue**
+
+| ID | Namn | Referenser | Status | Beskrivning | Referens till testfall | Prioritet | Beroenden |
+|---|---|---|---|---|---|---|---|
+
 
 <u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
 
