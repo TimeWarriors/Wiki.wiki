@@ -1,6 +1,9 @@
 * Samtliga krav är beroende utav följande risker (ID): 2, 3, 4, 5, 6, 7.
 * Samtliga baskrav länkar till visions-dokumentet där baskraven är sammanfattade på sidan 4.
 
+| ID | Namn | Referenser | Status | Beskrivning | Referens till testfall | Prioritet | Beroenden |
+|||||||||
+
 ### Hög Prio
 
 Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet.   
