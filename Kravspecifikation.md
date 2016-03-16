@@ -10,12 +10,12 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |---|---|---|---|---------------|---|---|---|
-|1|---|---|Klar|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|---|---|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|
-|2|---|---|Klar|Systemet skall styra lampan utifrån bokningar och föreläsningar.|---|---|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|
+|1|---|---|Klar|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|---|---|1|
+|2|---|---|Klar|Systemet skall styra lampan utifrån bokningar och föreläsningar.|---|---|1|
 |<strike>3|---|---|<strike>Ej påbörjat|<strike>Lampan styrs även utifrån om live streamen skulle brytas|---|---|<strike>1, 3, 6, 7|
 |<strike>4|---|---|<strike>Ej påbörjat|<strike>Lampan startas igen på morgonen på en satt tid|---|---|<strike>1, 3, 6, 7|
 |<strike>5|---|---|<strike>Klart|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|---|---|<strike>1, 3, 6, 7|
-|6|---|---|Klar|Systemet skall ha ett ID på varje lampa|---|---|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|
+|6|---|---|Klar|Systemet skall ha ett ID på varje lampa|---|---|1|
 
 
 <u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
@@ -32,14 +32,30 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 **TimeEdit**
 
-<u>Beroende utav riskerna (ID): [1](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
+|ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
+|---|---|---|---|---------------|---|---|---|
+|7|TimeEdit Skrapa|---|Klart|Systemet skall kunna hämta data från TimeEdit med hjälp av en webbskrapa.|---|---|4|
 
-|Krav|Baskrav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1 - TimeEdit Skrapa|[4]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Systemet skall kunna hämta data från TimeEdit med hjälp av en webbskrapa.|Klart|
+<u>Beroende utav riskerna (ID): [1](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
 
 **TimeLamp**
+
+|ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
+|---|---|---|---|---------------|---|---|---|
+|8|---|---|Klart|Systemet skall kunna läsa vilken typ av lampa det är.|---|---|1|
+|9|---|---|Klart|Systemet skall kunna få ut ett lampId med hjälp av rum-ID|---|---|1|
+|10|---|---|Klart|Systemet skall kunna få ut ett rum-ID med hjälp av lamp-ID|---|---|1|
+|11|---|---|Klart|Systemet skall kunna köra en viss function vid en viss tid.|---|---|1|
+|12|---|---|Klart|Systemet skall kunna köra en viss funktion vid en viss tid repeterat.|---|---|1|
+|13|---|---|Klart|Systemet skall kunna "emitta" ett visst värde vid en viss tid.|---|---|1|
+|14|---|---|Klart|Systemet skall kunna "emitta" ett visst värde vid en viss tid repeterat.|---|---|1|
+|15|---|---|Klart|Systemet skall kunna få event emitter objektet.|---|---|1|
+|16|---|---|Klart|Systemet skall kunna hämta data från timeeditApi:et.|---|---|1|
+|17|---|---|Klart|Systemet skall kunna hämta cache data.|---|---|1|
+|18|---|---|Klart|Systemet skall kunna ändra färg på lampor med hjälp av information från timeedit.|---|---|1|
+|19|---|---|Klart|Systemet skall ha en settings fil för modul krav 5.|---|---|1|
+|20|---|---|Klart|Systemet skall byta färgen på lamporna efter en vis tid.|---|---|1|
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
