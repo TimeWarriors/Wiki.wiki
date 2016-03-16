@@ -17,8 +17,6 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |<strike>5|---|---|<strike>Klart|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|---|---|<strike>1, 3, 6, 7|
 |6|---|---|Klart|Systemet skall ha ett ID på varje lampa|---|---|1|
 
-
-
 <u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
 
 |Krav|Baskrav|Beskrivning|Status|
@@ -34,7 +32,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 **TimeEdit**
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
-|---|---|---|---|---------------|---|---|---|
+|----|----|----|----|---------------|----|----|----|
 |7|TimeEdit Skrapa|---|Klart|Systemet skall kunna hämta data från TimeEdit med hjälp av en webbskrapa.|---|---|4|
 
 <u>Beroende utav riskerna (ID): [1](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
@@ -43,7 +41,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 **TimeLamp**
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
-|---|---|---|---|---------------|---|---|---|
+|----|----|----|----|---------------|----|----|----|
 |8|---|---|Klart|Systemet skall kunna läsa vilken typ av lampa det är.|---|---|1|
 |9|---|---|Klart|Systemet skall kunna få ut ett lampId med hjälp av rum-ID|---|---|1|
 |10|---|---|Klart|Systemet skall kunna få ut ett rum-ID med hjälp av lamp-ID|---|---|1|
@@ -78,7 +76,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 **Slack Reader**
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
-|---|---|---|---|---------------|---|---|---|
+|----|----|----|----|---------------|----|----|----|
 |21|---|---|Klart|Systemet skall kunna läsa av en slack chat i en föreläsnings sal.|---|---|3|
 |22|---|---|Klart|Systemet skall kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|---|---|3|
 |23|---|---|Klart|Systemet skall visa meddelanden på en skärm i salen där föreläsningen hålls.|---|---|3|
@@ -98,7 +96,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 **Slack Reader Client**
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
-|---|---|---|---|---------------|---|---|---|
+|----|----|----|----|---------------|----|----|----|
 |26|---|---|Klart|Systemet skall ha en vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-vyn.|---|---|3|
 |27|---|---|Klart|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|---|---|3|
 |28|---|---|Klart|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|---|---|3|
@@ -115,6 +113,12 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 **Närvaro klient**
 
+|ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
+|----|----|----|----|---------------|----|----|----|
+|29|----|----|Klart|Systemet skall visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|----|----|2|
+|30|----|----|Klart|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|----|----|2|
+|31|----|----|Klart|Systemet skall ha en CSS-stylad klient.|----|----|2|
+
 <u>Beroende utav riskerna (ID): <u/>
 
 |Krav|Baskrav|Beskrivning|Status|
@@ -125,6 +129,17 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 
 **IFTTT REST api**
+
+|ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
+|----|----|----|----|---------------|----|----|----|
+|32|----|----|Klart|Systemet skall ha ett unikt id för varje användare som vi kan identifiera dem med.|----|----|2|
+|33|----|----|Klart|Systemet skall kunna ta emot en status (true/false) för varje användare som uppdaterar deras närvaro status.|----|----|2|
+|34|----|----|Klart|Systemet skall ha en reset av alla statusar som ska ske dagligen.|----|----|2|
+|35|----|----|Klart|Systemet skall kunna skicka data gällande närvaro för varje användare.|----|----|2|
+|36|----|----|<strike>Klart|<strike>Systemet skall visa om en användare är bokad med en gul bakgrundsfärg.|----|----|<strike>3, 5, 10|
+|37|----|----|Klart|Systemet skall kunna visa vilken sal en användare är bokad för under den tidsperioden den personen är bokad till den salen.|----|----|2|
+|38|----|----|Klart|Systemet skall visa vilken stad en användare är i, då de kan vara i antingen Växjö eller Kalmar så ska de få en grön bakgrundsfärg när det är i Kalmar och en gul bakgrundsfärg när det är i Växjö.|----|----|2|
+|39|----|----|Ej påbörjat|Systemet skall kunna göra en unik sökning på en lärares schema då det inte går efter namn då buggar sker om det skulle finnas 2 lärare med exakt samma namn.|----|----|2|
 
 <u>Beroende utav riskerna (ID): [13](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
