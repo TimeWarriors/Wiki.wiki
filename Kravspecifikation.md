@@ -8,8 +8,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 **Philips hue**
 
-| ID | Namn | Referenser | Status | Beskrivning | Referens till testfall | Prioritet | Beroenden |
+|ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden|
 |---|---|---|---|---|---|---|---|
+|1|---|---|Klar|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|---|---|---|
 
 
 <u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
