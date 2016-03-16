@@ -23,31 +23,49 @@ Vi använder oss utav IFTTT:s API för en närvaroklient i vårt projekt. Lärar
 ### Socket.io
 Socket.io är ett ramverk för att uppdatera DOM:en på en hemsida eller applikation utav att användaren ska behöva uppdatera sidan manuellt. Ett bra exempel är en chatapplikation. Men i vårt fall så passar Socket.io perfekt ihop med vår modul som vi har byggt för vår närvaroklient. Så när en PUT skickas ifrån IFTTT så uppdaterars närvaroklientens DOM automatiskt med hjälp utav Socker.io
 
+
 ## <u>Driftsättning</u>
-* node.js server som körs lokalt på skolan
+Kunden själv har tagit på sig ansvaret att driftsätta projektet. Men vi har meddelat kunden att projektet måste driftsättas på en server som driver Node.Js
 
-**Versionshantering**
-* git och github
 
-**Dokumentation**
-* Github wiki
+## <u>Versionshantering</u>
+För versionshantering har vi valt att använda oss utav Git på grund av våra tidigare erfarenheter.
+Vi har även valt Github som plattform där vi lägger upp all vår kod då vi känner oss bekväma med plattformen samt att den är världsledande inom sin bransch.
 
-**Kodspråk**
+
+## <u>Dokumentation</u>
+På grund av att vi redan använder oss utav Github & har all vår kod samlad där så tyckte vi att det var bra att utnyttja deras Wiki-tjänst. Här skriver vi all vår dokumentation för projektet. Det finns undantag då vi använder oss utav Google Docs.
+
+
+## <u>Kodspråk</u>
+För att fullborda vårt projekt, utveckla det så smidigt som möjligt så har vi använt oss utav följande kodspråk:
+* HTML5
+* CSS3
 * JavaScript
+* Node.Js
+* Vue.Js
 
-**Testning**
-* Manuellt
-* Mocha
 
-**Driftsättning timelamp**
+## <u>Testning</u>
+Då projektet riktar sig mest mot DOM:en så testar vi våra funktioner & vår kod manuellt. Vi har även valt att testa vår backend kod med hjälp av Mocha. Även en del frontend kod testas med Mocha. 
+Denna testkod skrivs manuellt. 
 
-Ladda ner repositoriet TimeLamp. Kör npm install och starta sedan app.js med node som ligger i roten.
 
-**Driftsättning IFTTT_RestApi**
+## <u>Modul-hantering</u>
+Projektet är uppdelet i fyra stycken delar & varje del representerar vars en modul.
+Vi har valt att dela upp projektet i moduler för att alla delar inte ska vara beroende utav varandra & om en kund enbart är intresserad utav en del ska den inte behöva köpa hela paketet(alla moduler).
+TimeLamp modulen kräver att man också har TimeEdit modulen.
 
-Ladda ner repositoriet IFTTT_RestApi. Kör npm install och starta server.js som ligger i roten med node.
+### Installation utav moduler
+[TimeLamp](https://github.com/TimeWarriors/TimeLamp/blob/master/README.md)
 
-**Användning av TimeEdit API**
+[SlackReader](https://github.com/TimeWarriors/TimeLamp/blob/master/SlackReader/README.md)
 
-I ett node projekt:
-Skriv npm install timeeditapi så kommer modulen att laddas ner som du sedan kan använda i ditt egna projekt. 
+[IFTTT_RestAPI](https://github.com/TimeWarriors/IFTTT_RestApi/blob/master/README.md)
+
+[LightHandler](https://github.com/TimeWarriors/TimeLamp/blob/master/lightHandler/readme.md)
+
+[TimeEdit](https://github.com/TimeWarriors/TimeEdit/blob/master/webbskrapa/timeeditApi/README.md)
+
+
+I rooten för varje modul måste man skriva "npm install" konsoll som har stöd för Git. Detta för att installera alla Node moduler som ingår i ramverket Node.Js & alla dependency.
