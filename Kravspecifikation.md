@@ -36,6 +36,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |<strike>5|---|---|<strike>Klart|<strike>Beskrivning|---|---|<strike>1, 3, 6, 7|
 |6|---|---|Klart|Beskrivning|---|---|1|
 
+[Till toppen](./Kravspecifikation#)
+
 <u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
 
 |Krav|Baskrav|Beskrivning|Status|
@@ -53,6 +55,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
 |7|TimeEdit Skrapa|[Baskrav 4](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[7](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeeditApi Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timeeditapi)|hög|-|
+
+[Till toppen](./Kravspecifikation#)
 
 <u>Beroende utav riskerna (ID): [1](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
@@ -75,6 +79,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |19|Settings för krav|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[19](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
 |20|Nightmode|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[20](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|[Baskrav 4](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|
 
+[Till toppen](./Kravspecifikation#)
+
 #### Slack Reader
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
@@ -84,6 +90,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |23|---|---|Klart|Beskrivning|---|---|3|
 |24|---|---|Klart|Beskrivning|---|---|3|
 |25|---|---|Klart|Beskrivning|---|---|3|
+
+[Till toppen](./Kravspecifikation#)
 
 <u>Beroende utav riskerna (ID): [14](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
@@ -103,6 +111,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |27|Tv view|[Baskrav 3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[27](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[slack client Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#slack-client)|medel|3|
 |28|Unik klient|[Baskrav 3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[28](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[slack client Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#slack-client)|medel|3|
 
+[Till toppen](./Kravspecifikation#)
+
 ***
 
 ### Låg Prio
@@ -114,6 +124,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |29|----|----|Klart|Beskrivning|----|----|2|
 |30|----|----|Klart|Beskrivning|----|----|2|
 |31|----|----|Klart|Beskrivning|----|----|2|
+
+[Till toppen](./Kravspecifikation#)
 
 <u>Beroende utav riskerna (ID): <u/>
 
@@ -136,6 +148,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |37|----|----|Klart|Beskrivning|----|----|2|
 |38|----|----|Klart|Beskrivning|----|----|2|
 |39|----|----|Ej påbörjat|Beskrivning|----|----|2|
+
+[Till toppen](./Kravspecifikation#)
 
 <u>Beroende utav riskerna (ID): [13](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
@@ -163,10 +177,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |<strike>5|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|
 |6|Systemet skall ha ett ID på varje lampa.|
 
+[Till toppen](./Kravspecifikation#)
+
 #### TimeEdit
 |ID|Beskrivning|
 |---|----|
 |7|Systemet skall kunna hämta data från TimeEdit med hjälp av en webbskrapa.|
+
+[Till toppen](./Kravspecifikation#)
 
 #### TimeLamp
 |ID|Beskrivning|
@@ -185,6 +203,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |19|Systemet skall ha en settings fil för modul krav 5.|
 |20|Systemet skall byta färgen på lamporna efter en vis tid.|
 
+[Till toppen](./Kravspecifikation#)
+
 #### Slack Reader
 |ID|Beskrivning|
 |---|----|
@@ -194,6 +214,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |24|Systemet skall ha en slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|
 |25|Systemet skall ha en bot som ska kunna svara på ett meddelande som innehåller #?, #! eller #I.|
 
+[Till toppen](./Kravspecifikation#)
+
 #### Slack Reader Client
 |ID|Beskrivning|
 |---|----|
@@ -201,12 +223,16 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |27|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|
 |28|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|
 
+[Till toppen](./Kravspecifikation#)
+
 #### Närvaro klient
 |ID|Beskrivning|
 |---|----|
 |29|Systemet skall visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|
 |30|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|
 |31|Systemet skall ha en CSS-stylad klient.|
+
+[Till toppen](./Kravspecifikation#)
 
 #### IFTTT REST-API
 |ID|Beskrivning|
