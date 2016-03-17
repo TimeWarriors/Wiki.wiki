@@ -17,7 +17,7 @@ Lamporna som är inkopplade är av typen Philips HUE, med en teknik som gör det
 
 
 #### IFTTT
-Vi använder oss utav ett API som vi bygget emot IFTTT för att göra en närvaroklient i vårt projekt. Lärarna som har IFTTT installerat på sina mobiler ändrar i sina inställningar inom vilken radie de tycker att de ska visas som tillängliga i skolan/på jobb. Vi behandlar API:et i den skala att vi ber om en request ifrån varje lärare. När deras inställningar slår om att de är inom sin inställda radie så skickas en POST ifrån deras mobiler till vår server som i sin tur uppdaterar DOM:en påklienten bereonde på vilken data som har skickats.
+Vi använder oss utav ett API som vi bygget emot IFTTT för att göra en närvaroklient i vårt projekt. Lärarna som har IFTTT installerat på sina mobiler ändrar i sina inställningar inom vilken radie de tycker att de ska visas som tillängliga i skolan/på jobb. Vi behandlar API:et i den skala att vi ber om en request ifrån varje lärare. När deras inställningar slår om att de är inom sin inställda radie så skickas en POST ifrån deras mobiler till vårt API som i sin tur uppdaterar DOM:en på klienten bereonde på vilken data som har skickats.
 
 
 #### Socket.io
