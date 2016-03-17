@@ -133,6 +133,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 
 ### Beskrivning av krav
+
+#### Philips hue
 |ID|Beskrivning|
 |---|----|
 |1|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|
@@ -141,7 +143,15 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |<strike>4|<strike>Lampan startas igen på morgonen på en satt tid|
 |<strike>5|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|
 |6|Systemet skall ha ett ID på varje lampa.|
+
+#### TimeEdit
+|ID|Beskrivning|
+|---|----|
 |7|Systemet skall kunna hämta data från TimeEdit med hjälp av en webbskrapa.|
+
+#### TimeLamp
+|ID|Beskrivning|
+|---|----|
 |8|Systemet skall kunna läsa vilken typ av lampa det är.|
 |9|Systemet skall kunna få ut ett lampId med hjälp av rum-ID|
 |10|Systemet skall kunna få ut ett rum-ID med hjälp av lamp-ID|
@@ -163,6 +173,10 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |26|Systemet skall ha en vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-vyn.|
 |27|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|
 |28|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|
+
+#### TimeLamp
+|ID|Beskrivning|
+|---|----|
 |29|Systemet skall visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|
 |30|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|
 |31|Systemet skall ha en CSS-stylad klient.|
