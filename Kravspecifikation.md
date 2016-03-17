@@ -2,8 +2,8 @@
 * Samtliga baskrav länkar till visions-dokumentet där baskraven är sammanfattade på sidan 4.
 
 [Hög Prio](./Kravspecifikation#h%C3%B6g-prio)<br />
-[Philips Hue](./Kravspecifikation#philips-hue)<br />
-[TimeEdit](./Kravspecifikation#timeedit)<br />
+* [Philips Hue](./Kravspecifikation#philips-hue)<br />
+* [TimeEdit](./Kravspecifikation#timeedit)<br />
 
 ### Hög Prio
 
