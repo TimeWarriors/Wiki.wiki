@@ -136,7 +136,7 @@ Iteration 8, vecka 11
 |15/3|Kundmöte|möte med kund|09:15 - 09:55|30tim|
 |15/3|Arbete baskrav 3|Arbetade med slack tv client|10:00 - 12:00|2tim|	
 |15/3|Rapport|började skriva på rapporten|14:00 - 16:00|2tim|	
-|16/3|presentation|Övade på presentationen|13:00 - 15:00|2tim|	
+|16/3|presentation|Övade på presentationen|13:00 - 16:00|3tim|	
 |17/3|presentation|Gjorde en presentation|09:00 - 12:00|3tim|	
 |17/3|Rapporten|arbetade med att skriva på rapporten|14:00 - 16:00|2tim|	
 |…|…|…|…|…|
