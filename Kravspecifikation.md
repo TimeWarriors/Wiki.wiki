@@ -73,15 +73,15 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |7 - Nightmode|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall byta färgen på lamporna efter en vis tid.|klart|
 
 
-**Slack Reader**
+**SlackReader**
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|21|---|---|Klart|Systemet skall kunna läsa av en slack chat i en föreläsnings sal.|---|---|3|
-|22|---|---|Klart|Systemet skall kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|---|---|3|
-|23|---|---|Klart|Systemet skall visa meddelanden på en skärm i salen där föreläsningen hålls.|---|---|3|
-|24|---|---|Klart|Systemet skall ha en slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|---|---|3|
-|25|---|---|Klart|Systemet skall ha en bot som ska kunna svara på ett meddelande som innehåller #?, #! eller #I.|---|---|3|
+|21|---|---|Klart|Beskrivning|---|---|3|
+|22|---|---|Klart|Beskrivning|---|---|3|
+|23|---|---|Klart|Beskrivning|---|---|3|
+|24|---|---|Klart|Beskrivning|---|---|3|
+|25|---|---|Klart|Beskrivning|---|---|3|
 
 <u>Beroende utav riskerna (ID): [14](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
@@ -178,6 +178,11 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |18|Systemet skall kunna ändra färg på lampor med hjälp av information från timeedit.|
 |19|Systemet skall ha en settings fil för modul krav 5.|
 |20|Systemet skall byta färgen på lamporna efter en vis tid.|
+|21|Systemet skall kunna läsa av en slack chat i en föreläsnings sal.|
+|22|Systemet skall kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|
+|23|Systemet skall visa meddelanden på en skärm i salen där föreläsningen hålls.|
+|24|Systemet skall ha en slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|
+|25|Systemet skall ha en bot som ska kunna svara på ett meddelande som innehåller #?, #! eller #I.|
 
 
 
