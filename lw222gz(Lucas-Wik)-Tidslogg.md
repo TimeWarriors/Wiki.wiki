@@ -93,4 +93,5 @@
 ||16/3 - Vi förberedde och gick igenom hur vi ska presentera vårt projekt imorgon.|Dokumentation/ extra möte|1h 45min(14:45-16:30)|
 ||16/3 - Fortsatte med refaktureringen utav scheduleHandler för att kunna fixa buggen. I princip så borde det funka men måste ta och testa det.|IFTTT: krav 4|45min(16:30-17:15)|
 ||17/3 - Var på projekt presentation då jag var med och presenterade samt kollade på alla andras projekt presentationer.|Extra möte|2h 30min(9:00-11:30)|
+||17/3 - Efter redovisningen så fortsatte vi med dokumentationen som behövdes göras om, samt så har jag uppdaterat README filen för IFTTT då vi har gjort lite ändringar runt om hur sökningen för schemat sker då nu en extra parameter behövs men en sökning kommer då alltid bara kunna ske på en specifikl lärare och div taggarna's ID på klienten kommer inte kunna ha samma id.|Dokumentation|2h 30min(11:30-14:00)|
 |||Tid totalt i projektet|-|
