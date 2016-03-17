@@ -5,6 +5,7 @@
 * [Philips Hue](./Kravspecifikation#philips-hue)<br />
 * [TimeEdit](./Kravspecifikation#timeedit)<br />
 * [TimeLamp](./Kravspecifikation#timelamp)
+* [Slack Reader](./Kravspecifikation#slack-reader)
 
 ### Hög Prio
 
