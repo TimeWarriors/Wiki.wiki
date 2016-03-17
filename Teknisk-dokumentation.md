@@ -96,16 +96,12 @@ För att lägga till en Slack-kanal för SlackReader krävs det att man specific
   "codes": [
     "1dv409",
     "1dv405",
-    "1dv450",
-    "1dv438",
-    "1dv411",
-    "1dv023",
-    "1dv024"
+    "1dv450"
   ]
 }
 ```
 
-**Viktigt!**
+**Viktigt!**<br />
 Den specificerade kurskoden måste vara inkluderad i namnet på den skapade Slack-kanalen.<br />
 **Exempel**: "1dv024-oop", "1dv406-asp_net-wf", "1dv405-databasteknik", "1dv42e-exjobbwpud".<br />
 (Kurskoden måste inte inkluderas i början av namnet).
