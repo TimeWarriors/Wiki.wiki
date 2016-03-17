@@ -109,14 +109,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|32|----|----|Klart|Systemet skall ha ett unikt id för varje användare som vi kan identifiera dem med.|----|----|2|
-|33|----|----|Klart|Systemet skall kunna ta emot en status (true/false) för varje användare som uppdaterar deras närvaro status.|----|----|2|
-|34|----|----|Klart|Systemet skall ha en reset av alla statusar som ska ske dagligen.|----|----|2|
-|35|----|----|Klart|Systemet skall kunna skicka data gällande närvaro för varje användare.|----|----|2|
-|36|----|----|<strike>Klart|<strike>Systemet skall visa om en användare är bokad med en gul bakgrundsfärg.|----|----|<strike>3, 5, 10|
-|37|----|----|Klart|Systemet skall kunna visa vilken sal en användare är bokad för under den tidsperioden den personen är bokad till den salen.|----|----|2|
-|38|----|----|Klart|Systemet skall visa vilken stad en användare är i, då de kan vara i antingen Växjö eller Kalmar så ska de få en grön bakgrundsfärg när det är i Kalmar och en gul bakgrundsfärg när det är i Växjö.|----|----|2|
-|39|----|----|Ej påbörjat|Systemet skall kunna göra en unik sökning på en lärares schema då det inte går efter namn då buggar sker om det skulle finnas 2 lärare med exakt samma namn.|----|----|2|
+|32|----|----|Klart|Beskrivning|----|----|2|
+|33|----|----|Klart|Beskrivning|----|----|2|
+|34|----|----|Klart|Beskrivning|----|----|2|
+|35|----|----|Klart|Beskrivning|----|----|2|
+|36|----|----|<strike>Klart|<strike>Beskrivning|----|----|<strike>3, 5, 10|
+|37|----|----|Klart|Beskrivning|----|----|2|
+|38|----|----|Klart|Beskrivning|----|----|2|
+|39|----|----|Ej påbörjat|Beskrivning|----|----|2|
 
 <u>Beroende utav riskerna (ID): [13](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
@@ -166,6 +166,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |29|Systemet skall visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|
 |30|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|
 |31|Systemet skall ha en CSS-stylad klient.|
+|32|Systemet skall ha ett unikt id för varje användare som vi kan identifiera dem med.|
+|33|Systemet skall kunna ta emot en status (true/false) för varje användare som uppdaterar deras närvaro status.|
+|34|Systemet skall ha en reset av alla statusar som ska ske dagligen.|
+|35|Systemet skall kunna skicka data gällande närvaro för varje användare.|
+|36|<strike>Systemet skall visa om en användare är bokad med en gul bakgrundsfärg.|
+|37|Systemet skall kunna visa vilken sal en användare är bokad för under den tidsperioden den personen är bokad till den salen.|
+|38|Systemet skall visa vilken stad en användare är i, då de kan vara i antingen Växjö eller Kalmar så ska de få en grön bakgrundsfärg när det är i Kalmar och en gul bakgrundsfärg när det är i Växjö.|
+|39|Systemet skall kunna göra en unik sökning på en lärares schema då det inte går efter namn då buggar sker om det skulle finnas 2 lärare med exakt samma namn.|
 
 
 
