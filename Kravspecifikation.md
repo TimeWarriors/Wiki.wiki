@@ -115,9 +115,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|29|----|----|Klart|Systemet skall visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|----|----|2|
-|30|----|----|Klart|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|----|----|2|
-|31|----|----|Klart|Systemet skall ha en CSS-stylad klient.|----|----|2|
+|29|----|----|Klart|Beskrivning|----|----|2|
+|30|----|----|Klart|Beskrivning|----|----|2|
+|31|----|----|Klart|Beskrivning|----|----|2|
 
 <u>Beroende utav riskerna (ID): <u/>
 
@@ -186,6 +186,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |26|Systemet skall ha en vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-vyn.|
 |27|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|
 |28|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|
+|29|Systemet skall visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|
+|30|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|
+|31|Systemet skall ha en CSS-stylad klient.|
 
 
 
