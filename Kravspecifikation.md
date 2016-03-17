@@ -13,6 +13,7 @@
 * [IFFFT REST-API](./Kravspecifikation#ifttt-rest-api)
 
 [Beskrivning av krav](./Kravspecifikation#beskrivning-av-krav)
+* [Philips Hue](./Kravspecifikation#philips-hue-1)
 
 ### Hög Prio
 
