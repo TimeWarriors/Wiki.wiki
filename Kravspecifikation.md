@@ -8,6 +8,8 @@
 * [Slack Reader](./Kravspecifikation#slack-reader)
 * [Slack Reader Client](./Kravspecifikation#slack-reader-client)
 
+[Låg Prio](./Kravspecifikation#l%C3%A5g-prio)
+
 ### Hög Prio
 
 Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet.   
