@@ -2,6 +2,7 @@
 * Samtliga baskrav länkar till visions-dokumentet där baskraven är sammanfattade på sidan 4.
 
 [Hög Prio](./Kravspecifikation#h%C3%B6g-prio)
+[Philips Hue](./Kravspecifikation#philips-hue)
 
 ### Hög Prio
 
@@ -30,7 +31,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |6 - ID|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Systemet skall ha ett ID på varje lampa|Klar|
 
 
-**TimeEdit**
+#### TimeEdit
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
@@ -39,7 +40,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 <u>Beroende utav riskerna (ID): [1](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
 
-**TimeLamp**
+#### TimeLamp
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
@@ -57,7 +58,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |19|Settings för krav|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[19](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
 |20|Nightmode|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[20](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|[Baskrav 4](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|
 
-**Slack Reader**
+#### Slack Reader
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
@@ -77,7 +78,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |2 - Slack (bot)polis|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|Klart|
 |2.1 - Slack Bot Reponse|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en bot som ska kunna svara på ett meddelande som innehåller #?, #! eller #I|Klar|
 
-**Slack Reader Client**
+#### Slack Reader Client
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
@@ -89,7 +90,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 ### Låg Prio
 
-**Närvaro klient**
+#### Närvaro klient
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
@@ -106,7 +107,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |1.C CSS|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en CSS stylad klient.|Klar|
 
 
-**IFTTT REST api**
+#### IFTTT REST-API
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
