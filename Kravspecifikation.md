@@ -22,6 +22,7 @@
 * [IFTTT REST-API](./Kravspecifikation#ifttt-rest-api-1)
 
 ##### [Uteslutna krav](./Kravspecifikation#uteslutna-krav-1)
+* [Blink(1) mk2](./Kravspecifikation#blink1-mk2)
 
 ### Hög Prio
 
