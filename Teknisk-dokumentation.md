@@ -87,3 +87,25 @@ I rooten för varje modul måste man skriva "npm install" i en konsoll som har s
 
 ## <u>Hur man lägger till en ny slackkanal i systemet</u>
 [README steg-för-steg](https://github.com/TimeWarriors/TimeLamp/tree/master/SlackReader#how-does-slackreader-know-which-channels-to-act-on)
+
+För att lägga till en Slack-kanal för SlackReader krävs det att man specificerar kurskoden för kanalens tillhörande kurs i filen *courses.json*.<br /> 
+**Se exempel nedan för förtydligande** 
+
+```
+{
+  "codes": [
+    "1dv409",
+    "1dv405",
+    "1dv450",
+    "1dv438",
+    "1dv411",
+    "1dv023",
+    "1dv024"
+  ]
+}
+```
+
+**Viktigt!**
+Den specificerade kurskoden måste vara inkluderad i namnet på den skapade Slack-kanalen.<br />
+**Exempel**: "1dv024-oop", "1dv406-asp_net-wf", "1dv405-databasteknik", "1dv42e-exjobbwpud".<br />
+(Kurskoden måste inte inkluderas i början av namnet).
