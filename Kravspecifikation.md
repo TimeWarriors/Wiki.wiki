@@ -272,6 +272,8 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 |<strike>4 – Start</strike>|<strike>Lampan startas igen på morgonen på en satt tid|<strike>Ej påbörjat|
 |<strike>5 - ID|<strike>Lampan ska ha ett ID|<strike>Ej påbörjat|
 
+[Till toppen](./Kravspecifikation#)
+
 
 **Adobe Connect har blivit uteslutet pga. uppdaterade kund krav då de använder flash och vår kund skrattade lite år idén att folk fortfarande kommer använda flash 2018 då detta projektet ska installeras.**
 
@@ -296,6 +298,8 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 |<strike> 1 – Livecoding stream status|<strike>Läsa statusen av en föreläsnings stream på livecoding.tv med hjälp utav livecoding.tv's API|---|
 | <strike>2.A - Läsa chatt|<strike>Läsa av meddelande ifrån chatten i en stream.|---|
 |<strike> 2.B - Läsa hashtags|<strike>I de lästa meddelanderna så ska man kunna läsa av speciella hashtags som i tur ska ha effekt på lamporna.|---|
+
+[Till toppen](./Kravspecifikation#)
 
 
 
