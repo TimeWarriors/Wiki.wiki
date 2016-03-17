@@ -165,21 +165,33 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |18|Systemet skall kunna ändra färg på lampor med hjälp av information från timeedit.|
 |19|Systemet skall ha en settings fil för modul krav 5.|
 |20|Systemet skall byta färgen på lamporna efter en vis tid.|
+
+#### Slack Reader
+|ID|Beskrivning|
+|---|----|
 |21|Systemet skall kunna läsa av en slack chat i en föreläsnings sal.|
 |22|Systemet skall kunna läsa av specifika hashtags som i tur ska kunna skicka events till lamporna.|
 |23|Systemet skall visa meddelanden på en skärm i salen där föreläsningen hålls.|
 |24|Systemet skall ha en slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|
 |25|Systemet skall ha en bot som ska kunna svara på ett meddelande som innehåller #?, #! eller #I.|
+
+#### Slack Reader Client
+|ID|Beskrivning|
+|---|----|
 |26|Systemet skall ha en vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-vyn.|
 |27|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|
 |28|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|
 
-#### TimeLamp
+#### Närvaro klient
 |ID|Beskrivning|
 |---|----|
 |29|Systemet skall visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|
 |30|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|
 |31|Systemet skall ha en CSS-stylad klient.|
+
+#### IFFFT REST-API
+|ID|Beskrivning|
+|---|----|
 |32|Systemet skall ha ett unikt id för varje användare som vi kan identifiera dem med.|
 |33|Systemet skall kunna ta emot en status (true/false) för varje användare som uppdaterar deras närvaro status.|
 |34|Systemet skall ha en reset av alla statusar som ska ske dagligen.|
