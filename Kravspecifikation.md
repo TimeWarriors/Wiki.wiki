@@ -21,7 +21,7 @@
 * [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient-1)
 * [IFTTT REST-API](./Kravspecifikation#ifttt-rest-api-1)
 
-##### [Uteslutna krav](./Kravspecifikation#uteslutna-krav)
+##### [Uteslutna krav](./Kravspecifikation#uteslutna-krav-1)
 
 ### Hög Prio
 
