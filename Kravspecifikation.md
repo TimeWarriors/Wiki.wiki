@@ -33,7 +33,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|7|TimeEdit Skrapa|---|Klart|Beskrivning|---|---|4|
+|7|TimeEdit Skrapa|[Baskrav 4](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[7](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeeditApi Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timeeditapi)|hög|-|
 
 <u>Beroende utav riskerna (ID): [1](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
@@ -42,36 +42,19 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|8|---|---|Klart|Beskrivning|---|---|1|
-|9|---|---|Klart|Beskrivning|---|---|1|
-|10|---|---|Klart|Beskrivning|---|---|1|
-|11|---|---|Klart|Beskrivning|---|---|1|
-|12|---|---|Klart|Beskrivning|---|---|1|
-|13|---|---|Klart|Beskrivning|---|---|1|
-|14|---|---|Klart|Beskrivning|---|---|1|
-|15|---|---|Klart|Beskrivning|---|---|1|
-|16|---|---|Klart|Beskrivning|---|---|1|
-|17|---|---|Klart|Beskrivning|---|---|1|
-|18|---|---|Klart|Beskrivning|---|---|1|
-|19|---|---|Klart|Beskrivning|---|---|1|
-|20|---|---|Klart|Beskrivning|---|---|1|
-
-|Krav|Baskrav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1.A – class Settings |[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna läsa vilken typ av lampa det är |Klart |
-|1.B – class Settings |[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna få ut ett lampId med hjälp av rumId |Klart|
-|1.C – class Settings |[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna få ut ett rumId med hjälp av lampId |Klart|
-|2.A – class Node Schedule|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna köra en viss function vid en viss tid | klart |
-|2.B – class Node Schedule|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna köra en viss function vid en viss tid repeterat | klart |
-|2.C – class Node Schedule|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna "emitta" ett visst värde vid en viss tid | klart |
-|2.D – class Node Schedule|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna "emitta" ett visst värde vid en viss tid repeterat | klart |
-|3 – class Event emitter|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna få event emitter objectet | klart|
-|4.A – class timeeditDAL|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna hämta data från timeeditApi:et |klart|
-|4.B – class timeeditDAL|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna hämta cache data|klart|
-|5 – timeLamp_moduels|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna ändra färg på lampor med hjälp av information från timeedit|klart|
-|6 - Settings för krav 5|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en settings fil för modul krav 5.|Klar|
-|7 - Nightmode|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall byta färgen på lamporna efter en vis tid.|klart|
-
+|8|Class Settings|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[8](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|9|Class Settings|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[9](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|10|Class Settings|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[10](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|11|Class nodeSchedule|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[11](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|12|Class nodeSchedule|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[12](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|13|Class nodeSchedule|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[13](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|14|Class nodeSchedule|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[14](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|15|Class eventEmitter|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[15](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|16|Class timeeditDAL|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[16](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|[Baskrav 4](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|
+|17|Class timeeditDAL|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[17](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|[Baskrav 4](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|
+|18|timelamp_modules|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[18](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|[Baskrav 4](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|
+|19|Settings för krav|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[19](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|-|
+|20|Nightmode|[Baskrav 1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[20](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[timeLamp Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#timelamp)|hög|[Baskrav 4](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|
 
 **Slack Reader**
 
