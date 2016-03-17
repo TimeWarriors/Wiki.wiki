@@ -1,18 +1,18 @@
 * Samtliga krav är beroende utav följande risker (ID): 2, 3, 4, 5, 6, 7.
 * Samtliga baskrav länkar till visions-dokumentet där baskraven är sammanfattade på sidan 4.
 
-[Hög Prio](./Kravspecifikation#h%C3%B6g-prio)<br />
+##### [Hög Prio](./Kravspecifikation#h%C3%B6g-prio)<br />
 * [Philips Hue](./Kravspecifikation#philips-hue)<br />
 * [TimeEdit](./Kravspecifikation#timeedit)<br />
 * [TimeLamp](./Kravspecifikation#timelamp)
 * [Slack Reader](./Kravspecifikation#slack-reader)
 * [Slack Reader Client](./Kravspecifikation#slack-reader-client)
 
-[Låg Prio](./Kravspecifikation#l%C3%A5g-prio)
+##### [Låg Prio](./Kravspecifikation#l%C3%A5g-prio)
 * [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient)
 * [IFFFT REST-API](./Kravspecifikation#ifttt-rest-api)
 
-[Beskrivning av krav](./Kravspecifikation#beskrivning-av-krav)
+##### [Beskrivning av krav](./Kravspecifikation#beskrivning-av-krav)
 * [Philips Hue](./Kravspecifikation#philips-hue-1)
 * [TimeEdit](./Kravspecifikation#timeedit-1)
 * [TimeLamp](./Kravspecifikation#timelamp-1)
