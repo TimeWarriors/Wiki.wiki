@@ -9,6 +9,7 @@
 * [Slack Reader Client](./Kravspecifikation#slack-reader-client)
 
 [Låg Prio](./Kravspecifikation#l%C3%A5g-prio)
+* [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient)
 
 ### Hög Prio
 
