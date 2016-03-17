@@ -6,6 +6,7 @@
 * [TimeEdit](./Kravspecifikation#timeedit)<br />
 * [TimeLamp](./Kravspecifikation#timelamp)
 * [Slack Reader](./Kravspecifikation#slack-reader)
+* [Slack Reader Client](./Kravspecifikation#slack-reader-client)
 
 ### Hög Prio
 
