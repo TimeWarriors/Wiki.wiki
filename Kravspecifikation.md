@@ -80,15 +80,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|26|---|---|Klart|Beskrivning|---|---|3|
-|27|---|---|Klart|Beskrivning|---|---|3|
-|28|---|---|Klart|Beskrivning|---|---|3|
-
-|Krav|Baskrav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1. PC view|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-viewn|klart|
-|2. TV view|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|klart|
-|3. Unik klient|[3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|klart|
+|26|Pc view|[Baskrav 3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[26](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[slack client Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#slack-client)|medel|3|
+|27|Tv view|[Baskrav 3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[27](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[slack client Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#slack-client)|medel|3|
+|28|Unik klient|[Baskrav 3](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit)|Klart|[28](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation/#beskrivning-av-krav)|[slack client Tester](https://github.com/TimeWarriors/Wiki/wiki/tester#slack-client)|medel|3|
 
 ***
 
