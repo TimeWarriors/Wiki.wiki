@@ -33,7 +33,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|7|TimeEdit Skrapa|---|Klart|Systemet skall kunna hämta data från TimeEdit med hjälp av en webbskrapa.|---|---|4|
+|7|TimeEdit Skrapa|---|Klart|Beskrivning|---|---|4|
 
 <u>Beroende utav riskerna (ID): [1](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
 
@@ -42,19 +42,19 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|8|---|---|Klart|Systemet skall kunna läsa vilken typ av lampa det är.|---|---|1|
-|9|---|---|Klart|Systemet skall kunna få ut ett lampId med hjälp av rum-ID|---|---|1|
-|10|---|---|Klart|Systemet skall kunna få ut ett rum-ID med hjälp av lamp-ID|---|---|1|
-|11|---|---|Klart|Systemet skall kunna köra en viss function vid en viss tid.|---|---|1|
-|12|---|---|Klart|Systemet skall kunna köra en viss funktion vid en viss tid repeterat.|---|---|1|
-|13|---|---|Klart|Systemet skall kunna "emitta" ett visst värde vid en viss tid.|---|---|1|
-|14|---|---|Klart|Systemet skall kunna "emitta" ett visst värde vid en viss tid repeterat.|---|---|1|
-|15|---|---|Klart|Systemet skall kunna få event emitter objektet.|---|---|1|
-|16|---|---|Klart|Systemet skall kunna hämta data från timeeditApi:et.|---|---|1|
-|17|---|---|Klart|Systemet skall kunna hämta cache data.|---|---|1|
-|18|---|---|Klart|Systemet skall kunna ändra färg på lampor med hjälp av information från timeedit.|---|---|1|
-|19|---|---|Klart|Systemet skall ha en settings fil för modul krav 5.|---|---|1|
-|20|---|---|Klart|Systemet skall byta färgen på lamporna efter en vis tid.|---|---|1|
+|8|---|---|Klart|Beskrivning|---|---|1|
+|9|---|---|Klart|Beskrivning|---|---|1|
+|10|---|---|Klart|Beskrivning|---|---|1|
+|11|---|---|Klart|Beskrivning|---|---|1|
+|12|---|---|Klart|Beskrivning|---|---|1|
+|13|---|---|Klart|Beskrivning|---|---|1|
+|14|---|---|Klart|Beskrivning|---|---|1|
+|15|---|---|Klart|Beskrivning|---|---|1|
+|16|---|---|Klart|Beskrivning|---|---|1|
+|17|---|---|Klart|Beskrivning|---|---|1|
+|18|---|---|Klart|Beskrivning|---|---|1|
+|19|---|---|Klart|Beskrivning|---|---|1|
+|20|---|---|Klart|Beskrivning|---|---|1|
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
@@ -164,7 +164,20 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |<strike>4|<strike>Lampan startas igen på morgonen på en satt tid|
 |<strike>5|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|
 |6|Systemet skall ha ett ID på varje lampa.|
-
+|7|Systemet skall kunna hämta data från TimeEdit med hjälp av en webbskrapa.|
+|8|Systemet skall kunna läsa vilken typ av lampa det är.|
+|9|Systemet skall kunna få ut ett lampId med hjälp av rum-ID|
+|10|Systemet skall kunna få ut ett rum-ID med hjälp av lamp-ID|
+|11|Systemet skall kunna köra en viss function vid en viss tid.|
+|12|Systemet skall kunna köra en viss funktion vid en viss tid repeterat.|
+|13|Systemet skall kunna "emitta" ett visst värde vid en viss tid.|
+|14|Systemet skall kunna "emitta" ett visst värde vid en viss tid repeterat.|
+|15|Systemet skall kunna få event emitter objektet.|
+|16|Systemet skall kunna hämta data från timeeditApi:et.|
+|17|Systemet skall kunna hämta cache data.|
+|18|Systemet skall kunna ändra färg på lampor med hjälp av information från timeedit.|
+|19|Systemet skall ha en settings fil för modul krav 5.|
+|20|Systemet skall byta färgen på lamporna efter en vis tid.|
 
 
 
