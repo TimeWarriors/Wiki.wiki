@@ -7,7 +7,7 @@
 
 Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet.   
 
-**Philips hue**
+#### Philips Hue
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
@@ -135,7 +135,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 ### Beskrivning av krav
 
-#### Philips hue
+#### Philips Hue
 |ID|Beskrivning|
 |---|----|
 |1|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|
