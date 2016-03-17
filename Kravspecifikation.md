@@ -214,11 +214,11 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 #### Slack Reader
 |ID|Beskrivning|
 |---|----|
-|21|Systemet skall kunna läsa av en Slack-chat i en föreläsningssal.|
-|22|Systemet skall kunna läsa av specifika hashtags i skickade meddelanden. Beroende på de hashtags som skickats skall systemet skicka events till Philips Hue-lamporna.|
+|21|Systemet skall kunna läsa av en specifik kurs tillhörande Slack-kanal under föreläsningstid.|
+|22|Systemet skall kunna läsa av specifika hashtags i skickade meddelanden. Beroende på de hashtags som skickats skall systemet skicka events till specifika Philips Hue-lampor.|
 |23|Systemet skall visa skickade Slack-meddelanden på en TV-skärm i salen där föreläsningen hålls.|
-|24|Systemet skall ha en Slack-Bot som skall se till att föreläsningens tillhörande Slack-kanal inte "spammas" alltför mycket. Hashtags som ska läsas av är följande: #!, #?, #I|
-|25|Systemet skall ha en Slack-Bot som skall svara på ett meddelande som innehåller en eller flera av följande hashtags: #?, #! eller #I.|
+|24|Systemet skall ha en Slack-Bot som skall se till att en kurs tillhörande Slack-kanal inte "spammas" alltför mycket under föreläsningen. Hashtags som ska läsas av är följande: #!, #?, #I|
+|25|Systemet skall ha en Slack-Bot som skall svara på ett meddelande som innehåller en eller flera av följande hashtags: #?, #!, #I.|
 
 [Till toppen](./Kravspecifikation#)
 
