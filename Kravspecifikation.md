@@ -10,6 +10,7 @@
 
 [Låg Prio](./Kravspecifikation#l%C3%A5g-prio)
 * [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient)
+* [IFFFT REST-API](./Kravspecifikation#ifttt-rest-api)
 
 ### Hög Prio
 
