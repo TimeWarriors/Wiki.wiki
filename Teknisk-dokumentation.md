@@ -86,4 +86,4 @@ I rooten för varje modul måste man skriva "npm install" i en konsoll som har s
 
 
 ## <u>Hur man lägger till en ny slackkanal i systemet</u>
-[README steg-för-steg](SlackReader/README.md#how-does-slackreader-know-which-channels-to-act-on)
+[README steg-för-steg](https://github.com/TimeWarriors/TimeLamp/tree/master/SlackReader#how-does-slackreader-know-which-channels-to-act-on)
