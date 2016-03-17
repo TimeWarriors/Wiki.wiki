@@ -14,6 +14,12 @@
 
 [Beskrivning av krav](./Kravspecifikation#beskrivning-av-krav)
 * [Philips Hue](./Kravspecifikation#philips-hue-1)
+* [TimeEdit](./Kravspecifikation#timeedit-1)
+* [TimeLamp](./Kravspecifikation#timelamp-1)
+* [Slack Reader](./Kravspecifikation#slack-reader-1)
+* [Slack Reader Client](./Kravspecifikation#slack-reader-client-1)
+* [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient-1)
+* [IFFFT REST-API](./Kravspecifikation#ifttt-rest-api-1)
 
 ### Hög Prio
 
