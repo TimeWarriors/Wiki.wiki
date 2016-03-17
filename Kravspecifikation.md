@@ -12,7 +12,7 @@
 * [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient)
 * [IFTTT REST-API](./Kravspecifikation#ifttt-rest-api)
 
-##### [Beskrivning av krav](./Kravspecifikation#beskrivning-av-krav)
+##### [Beskrivning av krav](./Kravspecifikation#beskrivning-av-krav-1)
 * [Philips Hue](./Kravspecifikation#philips-hue-1)
 * [TimeEdit](./Kravspecifikation#timeedit-1)
 * [TimeLamp](./Kravspecifikation#timelamp-1)
