@@ -220,7 +220,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |38|Systemet skall visa vilken stad en användare är i, då de kan vara i antingen Växjö eller Kalmar så ska de få en grön bakgrundsfärg när det är i Kalmar och en gul bakgrundsfärg när det är i Växjö.|
 |39|Systemet skall kunna göra en unik sökning på en lärares schema då det inte går efter namn då buggar sker om det skulle finnas 2 lärare med exakt samma namn.|
 
-[Till toppen](./Kravspecifikation)
+[Till toppen](./Kravspecifikation#)
 
 
 
