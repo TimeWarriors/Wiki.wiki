@@ -24,6 +24,7 @@
 ##### [Uteslutna krav](./Kravspecifikation#uteslutna-krav-1)
 * [Blink(1) mk2](./Kravspecifikation#blink1-mk2)
 * [Adobe Connect](./Kravspecifikation#adobe-connect)
+* [LiveCoding.tv](./Kravspecifikation#livecodingtv)
 
 ### Hög Prio
 
