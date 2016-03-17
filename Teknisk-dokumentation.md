@@ -106,7 +106,9 @@ I rooten för varje modul måste man skriva "npm install" i en konsoll som har s
 Exempel: Johan Leitets schema URL är: https://se.timeedit.net/web/lnu/db1/schema1/s.html?i=6Y7XYQQ7wZ36QvZ5071875y6YQ8
 
 Då blir hans id på timeedit stycket efter "...html?i=" vilket då gör 6Y7XYQQ7wZ36QvZ5071875y6YQ8 till hans publicid. Varför detta specificeras som ett publicid och inte timeeditid är för att det också används på clienten för att ge unika id'n till en lärares div-tagg.
+
 4. När det är ifyllt korrket så är en lärare nu med i systemet och kan koppla IFTTT anrop till servern.
+
 5. (Bonus: IFTTT setup): Detta beskrivs i punkt och pricka i README filen i [detta repot.](https://github.com/TimeWarriors/IFTTT_RestApi)
 
 
