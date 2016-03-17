@@ -12,6 +12,8 @@
 * [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient)
 * [IFFFT REST-API](./Kravspecifikation#ifttt-rest-api)
 
+[Beskrivning av krav](./Kravspecifikation#beskrivning-av-krav)
+
 ### Hög Prio
 
 Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet.   
