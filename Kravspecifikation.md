@@ -4,6 +4,7 @@
 [Hög Prio](./Kravspecifikation#h%C3%B6g-prio)<br />
 * [Philips Hue](./Kravspecifikation#philips-hue)<br />
 * [TimeEdit](./Kravspecifikation#timeedit)<br />
+* [TimeLamp](./Kravspecifikation#timelamp)
 
 ### Hög Prio
 
