@@ -57,7 +57,7 @@
 ||8/2|handledarmöte|9:15-9:30(15m)|
 ||8/2|flyttade över lighthandler till timelamp. Diskutterat ifttt rest api med Lucas. Försökt hitta om man kan hitta status på en connect stream, men precis som för Lucas och Wictor så hittar jag inte mycket om det.|9:30-13:15(3h 45m)|
 ||9/2|Gruppmöte om vad som sades under kundmötet|11:00-11:40(40m)|
-|Philips Hue - 1|9/2|transitiontime behöver nu skickas in när man ändrar färg på philips hue lampan. Detta för en snyggare fade. |11:40-12:00(20m)|
+|1|9/2|transitiontime behöver nu skickas in när man ändrar färg på philips hue lampan. Detta för en snyggare fade. |11:40-12:00(20m)|
 |1|9/2|Efter att ha fått två lampor att testa mot samtidigt istället för bara en så har jag upptäckt en bugg med mina intervals i lightHandlern(specifikt i varningsblink-funktionen) denna har jag nu åtgärdat. Även skapat lite testkod och testat allt eftersom kunden ska komma och kolla på vad vi har gjort|13:00-15:00(2h)|
 ||9/2|Johan och Jacob har nu varit här och diskuterat med oss om hur saker och ting ska göras. Vi ha bollat ideér lite fram och tillbaka och vi har kommit fram till att vi ska slopa att försöka bygga mot connect-streamen och istället lägga fokus på livecoding och lnu live. Vi vet nu också att vi inte ska ha några blink lampor för status på läraren och gruppen kände därför att den inte var något viktigt att lägga fokus på då. Tog därför bort koden mot blink i lighthandler för att den blir onödig och tar onödig plats om den inte används.|15:15-16:00(45m)|
 ||10/2|kollat lite på kalturas api(för lnu live). Får via deras debug sida ut om en stream är online eller ej men förstår inte hur detta ska läggas över till vår kod. Hittar frameworket men hittar inte hur man använder det|13:45-14:15(30m)|
@@ -79,7 +79,7 @@
 |----|-------|------|----------:|
 ||15/2|handledarmöte|9:15-9:45(30m)|
 ||15/2|skrev tester mot lighthandler som kollar så att changeBrightness, changeColorWithHue och On fungerar som de ska. Även skrivit ett litet test mot colorTimeConverter som kollar att uträkningen sker korrekt.|9:45-13:45(4h)|
-|Närvaro klient - 1.A - Display|15/2|Fixade appen do i mobilen för att testa mot Lucas och Mathias ifttt klient och api. Vi fann en bugg på klient sidan som beror på att divarna har samma div tagg och färgen ändras då inte på korrekt användare.|13:45-14:30(45m)|
+|2|15/2|Fixade appen do i mobilen för att testa mot Lucas och Mathias ifttt klient och api. Vi fann en bugg på klient sidan som beror på att divarna har samma div tagg och färgen ändras då inte på korrekt användare.|13:45-14:30(45m)|
 |2 |15/2|Mathias och jag fixade i ordning div-taggarna så att ovan nämnd bugg inte längre sker. La till fler klasser för css.|14:30-15:00(30m)|
 |2 |15/2|css för klient-sidan|15:40-17:10(1h 30m)|
 ||16/2|genomgång av kundmöte. Att läsa av streams ska inte längre användas. Istället ska slack användas.|10:00-11:00(1h)|
