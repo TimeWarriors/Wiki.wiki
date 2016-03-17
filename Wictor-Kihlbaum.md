@@ -144,6 +144,7 @@
 | 16/3 | Uppdatering av personlig tidslog. Ankar-länkar har implementerats för att effektivare navigera sig bland de olika veckorna. | X | 12:00-12:15 | 15 Min |
 | 16/3 | Redigering av Kravspecifikation påbörjad. Genomrep av gruppens presentation. | X | 13:00-17:00 | 4 Tim |
 | 17/3 | Gruppresentationer | X | 09:00-12:00 | 3 Tim |
+| 17/3 | Kravspecifikation har redigerats och fått övergripande uppdateringar. Bl.a. har ankar-länkar lagts in till kravspecifikationens samtliga rubriker. | X | 12:00-15:00 |
 
 **Total spenderad tid: X**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
