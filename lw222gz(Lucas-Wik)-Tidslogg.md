@@ -92,4 +92,5 @@
 ||16/3 - Då vi kom på en lösning för buggen som uppstår när 2 personer har exakt samma namn så görs nu en sökning på en URL som är unik för varje person på LNU. Denna unika nycklen i URLen kommer att förvaras i settings filen som man senare gör en sökning på.|IFTTT: krav 4|1h(13:45-14:45)|
 ||16/3 - Vi förberedde och gick igenom hur vi ska presentera vårt projekt imorgon.|Dokumentation/ extra möte|1h 45min(14:45-16:30)|
 ||16/3 - Fortsatte med refaktureringen utav scheduleHandler för att kunna fixa buggen. I princip så borde det funka men måste ta och testa det.|IFTTT: krav 4|45min(16:30-17:15)|
+||17/3 - Var på projekt presentation då jag var med och presenterade samt kollade på alla andras projekt presentationer.|Extra möte|2h 30min(9:00-11:30)|
 |||Tid totalt i projektet|-|
