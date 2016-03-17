@@ -10,12 +10,12 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|1|---|---|Klart|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|---|---|1|
-|2|---|---|Klart|Systemet skall styra lampan utifrån bokningar och föreläsningar.|---|---|1|
-|<strike>3|---|---|<strike>Ej påbörjat|<strike>Lampan styrs även utifrån om live streamen skulle brytas|---|---|<strike>1, 3, 6, 7|
-|<strike>4|---|---|<strike>Ej påbörjat|<strike>Lampan startas igen på morgonen på en satt tid|---|---|<strike>1, 3, 6, 7|
-|<strike>5|---|---|<strike>Klart|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|---|---|<strike>1, 3, 6, 7|
-|6|---|---|Klart|Systemet skall ha ett ID på varje lampa|---|---|1|
+|1|---|---|Klart|Beskrivning|---|---|1|
+|2|---|---|Klart|Beskrivning|---|---|1|
+|<strike>3|---|---|<strike>Ej påbörjat|<strike>Beskrivning|---|---|<strike>1, 3, 6, 7|
+|<strike>4|---|---|<strike>Ej påbörjat|<strike>Beskrivning|---|---|<strike>1, 3, 6, 7|
+|<strike>5|---|---|<strike>Klart|<strike>Beskrivning|---|---|<strike>1, 3, 6, 7|
+|6|---|---|Klart|Beskrivning|---|---|1|
 
 <u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
 
@@ -155,6 +155,15 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |4 - (BUGG FIX) Unika schema söknignar|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna göra en unik sökning på en lärares schema då det inte går efter namn då buggar sker om det skulle finnas 2 lärare med exakt samma namn.|Ej påbörjat|
 
 
+### Beskrivning av krav
+|ID|Beskrivning|
+|---|----|
+|1|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|
+|2|Systemet skall styra lampan utifrån bokningar och föreläsningar.|
+|<strike>3|<strike>Ej påbörjat|<strike>Lampan styrs även utifrån om live streamen skulle brytas|
+|<strike>4|<strike>Lampan startas igen på morgonen på en satt tid|
+|<strike>5|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|
+|6|Systemet skall ha ett ID på varje lampa.|
 
 
 
