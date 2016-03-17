@@ -35,12 +35,12 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|1|---|---|Klart|Beskrivning|---|---|1|
-|2|---|---|Klart|Beskrivning|---|---|1|
-|<strike>3|---|---|<strike>Ej påbörjat|<strike>Beskrivning|---|---|<strike>1, 3, 6, 7|
-|<strike>4|---|---|<strike>Ej påbörjat|<strike>Beskrivning|---|---|<strike>1, 3, 6, 7|
-|<strike>5|---|---|<strike>Klart|<strike>Beskrivning|---|---|<strike>1, 3, 6, 7|
-|6|---|---|Klart|Beskrivning|---|---|1|
+|1|---|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|1|[lightHandler tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#lighthandler)|hög||
+|2|---|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|2|[timeLamp tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#timelamp)|hög|[Baskrav 4]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|
+|<strike>3|---|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Ej påbörjat|<strike>3|---|hög||
+|<strike>4|---|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Ej påbörjat|<strike>4|---|hög||
+|<strike>5|---|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Klart|<strike>5|---|hög||
+|6|---|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|6|---|hög||
 
 [Till toppen](./Kravspecifikation#)
 
@@ -178,7 +178,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |---|----|
 |1|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|
 |2|Systemet skall styra lampan utifrån bokningar och föreläsningar.|
-|<strike>3|<strike>Ej påbörjat|<strike>Lampan styrs även utifrån om live streamen skulle brytas|
+|<strike>3|<strike>Lampan styrs även utifrån om live streamen skulle brytas<strike>|
 |<strike>4|<strike>Lampan startas igen på morgonen på en satt tid|
 |<strike>5|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|
 |6|Systemet skall ha ett ID på varje lampa.|
