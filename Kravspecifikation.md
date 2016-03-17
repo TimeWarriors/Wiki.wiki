@@ -73,7 +73,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |7 - Nightmode|[1](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall byta färgen på lamporna efter en vis tid.|klart|
 
 
-**SlackReader**
+**Slack Reader**
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
@@ -97,9 +97,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|26|---|---|Klart|Systemet skall ha en vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-vyn.|---|---|3|
-|27|---|---|Klart|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|---|---|3|
-|28|---|---|Klart|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|---|---|3|
+|26|---|---|Klart|Beskrivning|---|---|3|
+|27|---|---|Klart|Beskrivning|---|---|3|
+|28|---|---|Klart|Beskrivning|---|---|3|
 
 |Krav|Baskrav|Beskrivning|Status|
 |----|-------|------|----------:|----------:|
@@ -183,6 +183,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |23|Systemet skall visa meddelanden på en skärm i salen där föreläsningen hålls.|
 |24|Systemet skall ha en slackbot som ser till så att chatterna för förläsnings salerna inte spammas för mycket. Hashtags som ska läsas av #!, #?, #I|
 |25|Systemet skall ha en bot som ska kunna svara på ett meddelande som innehåller #?, #! eller #I.|
+|26|Systemet skall ha en vy för en assistant för en föreläsning då denna person ska lätt kunna highlighta frågor och ha enkel kontrol över det som visas på TV-vyn.|
+|27|Systemet skall ha en vy för läraren som har föreläsning där hashtag meddelanden highlightas.|
+|28|Systemet skall kunna ha olika views för olika föreläsningar då det kan vara 2 föreläsningar i 2 olika salar samtidigt.|
 
 
 
