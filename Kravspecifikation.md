@@ -1,8 +1,9 @@
 * Samtliga krav är beroende utav följande risker (ID): 2, 3, 4, 5, 6, 7.
 * Samtliga baskrav länkar till visions-dokumentet där baskraven är sammanfattade på sidan 4.
 
-[Hög Prio](./Kravspecifikation#h%C3%B6g-prio)
-[Philips Hue](./Kravspecifikation#philips-hue)
+[Hög Prio](./Kravspecifikation#h%C3%B6g-prio)<br />
+[Philips Hue](./Kravspecifikation#philips-hue)<br />
+[TimeEdit](./Kravspecifikation#timeedit)<br />
 
 ### Hög Prio
 
