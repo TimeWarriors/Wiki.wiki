@@ -50,6 +50,9 @@ För att fullborda vårt projekt, utveckla det så smidigt som möjligt så har 
 Då projektet riktar sig mest mot DOM:en så testar vi våra funktioner & vår kod manuellt. Vi har även valt att testa vår backend kod med hjälp av testramverket Mocha. Även en del frontend kod testas med Mocha. 
 Denna testkod skrivs manuellt. 
 
+## <u>Arkitektur</u>
+[UML diagrams](https://github.com/TimeWarriors/Wiki/wiki/UML-diagrams)
+
 
 ## <u>Modul-hantering</u>
 Projektet är uppdelet i fyra stycken delar & varje del representerar vars en modul.
@@ -70,5 +73,16 @@ TimeLamp modulen kräver att man också har TimeEdit modulen.
 
 I rooten för varje modul måste man skriva "npm install" i en konsoll som har stöd för Git. Detta för att installera alla Node moduler som ingår i ramverket Node.Js & alla dess dependency.
 
-## <u>Arkitektur</u>
-[UML diagrams](https://github.com/TimeWarriors/Wiki/wiki/UML-diagrams)
+
+## <u>Hur man lägger till en ny lampa i systemet</u>
+1. Skruva in lampan i armaturen.
+2. Synkronisera lampan med bridgen.
+3. Följ den officiella dokumentationen på Philips Hues [sida](http://www.developers.meethue.com/documentation/getting-started)
+4. Ta reda på lampans nya id genom ovanstående guide, genom philips hue appen eller genom att använda dig utav funktionen "getHueLamps" i lightHandler.
+5. Följ denna [readme](https://github.com/TimeWarriors/TimeLamp/blob/master/settings/README.md) om hur man går till väga för att synkronisera lampan med ett rum. 
+
+
+## <u>Hur man lägger till en ny lärare i systemet</u>
+
+
+## <u>Hur man lägger till en ny slackkanal i systemet</u>
