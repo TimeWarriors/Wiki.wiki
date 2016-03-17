@@ -286,6 +286,8 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 |<strike>1 – Status av skärmdelning|<strike>Kunna läsa statusen av en skärmdelning på olika rum i adobe connect.|<strike>(forskning)Påbörjat|
 |<strike>2 - Status av ljuddelning|<strike>Kunna läsa statusen av en ljuddelning på olika rum i adobe connect.|<strike>Ej påbörjat|
 
+[Till toppen](./Kravspecifikation#)
+
 
 **Livecoding.tv har blivit stryket för att kunden har ändrat sig.**
 
