@@ -117,5 +117,12 @@ Iteration 8, vecka 3
 |Datum|Uppgift|Notis|Klockan|Tid|
 |----|-------|------|------|----------:|
 |14/3|Hanledarmöte|hade sista handledarmötet idag och fick feedback på arbetet|9:15 - 9:35|0.20|
+|14/3|Arbete med pressentation|Vi har arbetat tillsammans med att sätta ihop en pressentation till slutredovisningen.|10:00 - 15:00|5|
+|15/3|Kundmöte|Sista kundmötet då vi bestämmde hur leverans ska ske|9:15 - 9:45|0.5|
+|15/3|Påbörjade slutrapporten|Vi påbörjade slutrapporten och blev klara med syfte och bakgrund|10:00 - 16:00|6|
+|16/3|Updatering av dokumentation|Vi fick feedback utav Tobias och behövde komplitera mycket utav vår dokumentation så som vision, kravspec, mm.|10:00 - 16:30|6.5|
+|17/3|Presentation|Vi hade våran slutredovisning|9:00 - 12:00|3|
+|17/3|Slut fix på dokumentation|Vi ska läsaigenom och se till att vår dokumentation på github och i readme filerna är perfekt|13:00 - 14:00|1|
+|17/3|Slutrapport|Fortsatt arbete med slutrapporten|14:00 - 16:00|2|
 ||||Summa|0.20|
 ||||Tid totalt i projektet|119 timmar|
