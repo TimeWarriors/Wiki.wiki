@@ -68,6 +68,8 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |-----|-----|----|
 ||||
 
+##Slack client
+
 
 ##SlackReader
 
