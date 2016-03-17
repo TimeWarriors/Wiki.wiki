@@ -10,7 +10,7 @@
 
 ##### [Låg Prio](./Kravspecifikation#l%C3%A5g-prio)
 * [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient)
-* [IFFFT REST-API](./Kravspecifikation#ifttt-rest-api)
+* [IFTTT REST-API](./Kravspecifikation#ifttt-rest-api)
 
 ##### [Beskrivning av krav](./Kravspecifikation#beskrivning-av-krav)
 * [Philips Hue](./Kravspecifikation#philips-hue-1)
@@ -19,7 +19,7 @@
 * [Slack Reader](./Kravspecifikation#slack-reader-1)
 * [Slack Reader Client](./Kravspecifikation#slack-reader-client-1)
 * [Närvaro klient](./Kravspecifikation#n%C3%A4rvaro-klient-1)
-* [IFFFT REST-API](./Kravspecifikation#ifttt-rest-api-1)
+* [IFTTT REST-API](./Kravspecifikation#ifttt-rest-api-1)
 
 ### Hög Prio
 
@@ -208,7 +208,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |30|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|
 |31|Systemet skall ha en CSS-stylad klient.|
 
-#### IFFFT REST-API
+#### IFTTT REST-API
 |ID|Beskrivning|
 |---|----|
 |32|Systemet skall ha ett unikt id för varje användare som vi kan identifiera dem med.|
