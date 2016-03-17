@@ -124,5 +124,5 @@ Iteration 8, vecka 3
 |17/3|Presentation|Vi hade våran slutredovisning|9:00 - 12:00|3|
 |17/3|Slut fix på dokumentation|Vi ska läsaigenom och se till att vår dokumentation på github och i readme filerna är perfekt|13:00 - 14:00|1|
 |17/3|Slutrapport|Fortsatt arbete med slutrapporten|14:00 - 16:00|2|
-||||Summa|0.20|
-||||Tid totalt i projektet|119 timmar|
+||||Summa|23.2|
+||||Tid totalt i projektet|142.2 timmar|
