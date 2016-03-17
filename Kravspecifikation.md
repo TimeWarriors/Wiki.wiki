@@ -257,7 +257,7 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 
 **Blink lampan har blivit utesluten för att kunden vill nu istället ha en klientsida med statusar istället för en tavla med blink lampor på. (Skedde ur Iteration 3.)**
 
-<strike>**Blink(1) mk2**</strike>
+####<strike>Blink(1) mk2</strike>
 
 <strike><u>Beroende utav riskerna (ID): 9, 11</u></strike>
 
@@ -272,7 +272,7 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 
 **Adobe Connect har blivit uteslutet pga. uppdaterade kund krav då de använder flash och vår kund skrattade lite år idén att folk fortfarande kommer använda flash 2018 då detta projektet ska installeras.**
 
-<strike>**Adobe Connect**
+####<strike>Adobe Connect</strike>
 
 <strike><u>Beroende utav riskerna (ID): 10</u>
 
@@ -284,7 +284,7 @@ Dessa krav har blivit uteslutna pga. uppdateringar om kund krav eller hur det he
 
 **Livecoding.tv har blivit stryket för att kunden har ändrat sig.**
 
-**<strike>Livecoding.tv</strike>**
+####<strike>Livecoding.tv</strike>
 
 <u><strike>Beroende utav riskerna (ID): 12</strike></u>
 
