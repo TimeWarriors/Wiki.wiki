@@ -1,7 +1,7 @@
 <h1>Individuell Tidslog</h1>
 
 **Arbetsvecka**: 
-[:one:](./Wictor-Kihlbaum#vecka-3)
+[:one:](./Wictor-Kihlbaum#arbetsvecka-1-vecka-3-19-211)
 [:two:](./Wictor-Kihlbaum#vecka-4)
 [:three:](./Wictor-Kihlbaum#vecka-5)
 [:four:](./Wictor-Kihlbaum#vecka-6)
@@ -12,7 +12,7 @@
 [:nine:](./Wictor-Kihlbaum#vecka-11)
 
 
-<h2>Arbetsvecka 1 (Vecka 3, 19-21/1)</h2>
+### Arbetsvecka 1 (Vecka 3)
 
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
-<h2>Vecka 4</h2>
+### Arbetsvecka 2 (Vecka 4)
 
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
@@ -42,7 +42,8 @@
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
-<h2>Vecka 5</h2>
+### Arbetsvecka 3 (Vecka 5)
+
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 1/2 | Gruppmöte med handledare. Feedback på gruppens samtliga dokumentation togs upp. Risklista och projektplan var i behov av uppdatering. Baskrav samt risker skall ges ID:n. | X | 09:15-09:45 | 30 Min |
@@ -60,7 +61,7 @@
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
-<h2>Vecka 6</h2>
+### Arbetsvecka 4 (Vecka 6)
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 8/2 | Handledarmöte med gruppen. God feedback gavs, vi ligger bra till vad gäller såväl dokumentation som programmering. | X | 09:15-09:45 | 30 Min |
@@ -76,7 +77,8 @@
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
-<h2>Vecka 7</h2>
+### Arbetsvecka 5 (Vecka 7)
+
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 15/2 | Handledarmöte med gruppen. | X | 09:15-09:45 | 30 Min |
@@ -93,7 +95,8 @@
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
-<h2>Vecka 8</h2>
+### Arbetsvecka 6 (Vecka 8)
+
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 26/2 | Mindre generell refaktorering av kod. Jag implementerade även LampHandler-funkionalitet och testade att skicka kommandon baserat på skickade hashtags. Allting fungerade bra. Krav (1.B) är i princip klart. | SlackReader (1.B) | 11:00-14:00 | 3 Tim |
@@ -105,7 +108,8 @@
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
-<h2>Vecka 9</h2>
+### Arbetsvecka 7 (Vecka 9)
+
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 29/2 | Handledningsmöte med gruppen. Ett kort möte med god feedback. | X | 09:15-09:30 | 15 Min |
@@ -120,7 +124,8 @@
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
-<h2>Vecka 10</h2>
+### Arbetsvecka 8 (Vecka 10)
+
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 7/3 | Handledningsmöte med gruppen. Vi fick bl.a. feedback om att dokumentera samtliga beroenden. | X | 09:15-09:45 | 30 Min |
@@ -135,7 +140,8 @@
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 
-<h2>Vecka 11</h2>
+### Arbetsvecka 9 (Vecka 11)
+
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 14/3 | Handledningsmöte med gruppen. | X | 09:15-09:45 | 30 Min |
