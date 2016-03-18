@@ -146,6 +146,7 @@
 | 17/3 | Gruppresentationer | X | 09:00-12:00 | 3 Tim |
 | 17/3 | Kravspecifikation har redigerats och fått övergripande uppdateringar. Bl.a. har ankar-länkar lagts in till kravspecifikationens samtliga rubriker. | X | 12:00-15:00 |
 | 18/3 | All information rörande Slack Reader i kravspecifikationen är nu färdigställd. | X | 10:00-12:00 | 2 Tim |
+| 18/3 | Test-dokumentationen har uppdaterats med ankar-länkar för att lättare navigera sig inom dokumentationen. | X | 12:30-13:00 | 30 Min |
 
 **Total spenderad tid: X**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
