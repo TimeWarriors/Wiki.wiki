@@ -142,14 +142,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|32|----|----|Klart|Beskrivning|----|----|2|
-|33|----|----|Klart|Beskrivning|----|----|2|
-|34|----|----|Klart|Beskrivning|----|----|2|
-|35|----|----|Klart|Beskrivning|----|----|2|
-|36|----|----|<strike>Klart|<strike>Beskrivning|----|----|<strike>3, 5, 10|
-|37|----|----|Klart|Beskrivning|----|----|2|
-|38|----|----|Klart|Beskrivning|----|----|2|
-|39|----|----|Ej påbörjat|Beskrivning|----|----|2|
+|32|ID|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|32|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|---|
+|33|Status|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|33|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|32|
+|34|Reset|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|34|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|32|
+|35|Skicka status|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|35|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|32|
+|<strike>36|<strike>Busy status|----|<strike>Klart|<strike>36|----|<strike>Låg|---|
+|37|Sal|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|37|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|32, 7|
+|38|Stad|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|38|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|32, 33|
+|39|Unika schema sökning|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|39|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|32, 37|
 
 [Till toppen](./Kravspecifikation#)
 
@@ -242,10 +242,10 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 #### IFTTT REST-API
 |ID|Beskrivning|
 |---|----|
-|32|Systemet skall ha ett unikt id för varje användare som vi kan identifiera dem med.|
+|32|Systemet skall ha ett unikt id för varje användare som vi kan identifiera dem med i en settingsfil.|
 |33|Systemet skall kunna ta emot en status (true/false) för varje användare som uppdaterar deras närvaro status.|
 |34|Systemet skall ha en reset av alla statusar som ska ske dagligen.|
-|35|Systemet skall kunna skicka data gällande närvaro för varje användare.|
+|35|Systemet skall kunna skicka data gällande närvaro(publik data) för varje användare till en klient.|
 |36|<strike>Systemet skall visa om en användare är bokad med en gul bakgrundsfärg.|
 |37|Systemet skall kunna visa vilken sal en användare är bokad för under den tidsperioden den personen är bokad till den salen.|
 |38|Systemet skall visa vilken stad en användare är i, då de kan vara i antingen Växjö eller Kalmar så ska de få en grön bakgrundsfärg när det är i Kalmar och en gul bakgrundsfärg när det är i Växjö.|
