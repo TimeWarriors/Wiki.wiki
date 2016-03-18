@@ -44,8 +44,8 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |6. changeSaturation(lampId, saturation)|Man ska kunna ändra färgmättnaden|Färgmättnaden ändras korrekt. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
 |7. getHueLamps()|Man ska kunna få ett json objekt med alla lampor installerade på bridgen|Ett json objekt med lamporna returneras. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
 |8. getHueLampById()|Man ska kunna få ett json objekt med en specificerad lampa |Ett objekt med json lampan returneras. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
+
 [Till toppen](./Tester#)
-***
 
 
 ##timeEditApi
@@ -65,7 +65,8 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |1. getTodaysSchedule(id)|man får tillbaka dagens schema för det man specificerade |man får ett object med dagens schema|
 |2. getSchedule(id)|man får tillbaka schemat för det man specificerade|man får ett object med dagens schema|
 |3. search(id)|man söker på ett rum eller kurs eller något annat och man får tillbaka alla matchande resultat|man får tillbaka ett object innehållande resultatet man sökte på|
-||||
+
+[Till toppen](./Tester#)
 
 
 ##timeLamp
@@ -82,11 +83,13 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |-----|-----|----|
 ||||
 
+[Till toppen](./Tester#)
+
 ##Slack client
 
+[Till toppen](./Tester#)
 
-##SlackReader
-
+## SlackReader ##
 
 #### SlackAPI ####
 
@@ -109,6 +112,8 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 | 3. updateUsersFile() | Funktionen ska i tur och ordning kalla på getAllUsers(), sortOutUserProps() samt saveUsers(). | Förväntat resultat sker. Varje funktion kallas på i tur och ordning med hjälp av modulen ”async/await”. |
 | 4. updateChannelsFile() | Funktionen ska i tur och ordning kalla på getAllChannels(), sortOutChannels(), getScheduleForChannels(), getLampIDForChannels() samt saveChannels(). | Förväntat resultat sker. Varje funktion kallas på i tur och ordning med hjälp av modulen ”async/await”. |
 | 5. initWebSocket() | Funktionen ska i tur och ordning kalla på getWebSocketURL() och connectToWebSocket(). | Förväntat resultat sker. Varje funktion kallas på i tur och ordning med hjälp av modulen ”async/await”. |
+
+[Till toppen](./Tester#)
 
 #### MessageHandler ####
 
@@ -160,6 +165,8 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 | 18. handleError(error) | Vid händelse av fel. Logga felmeddelandet. | Förväntat resultat sker. |
 | 19. getPresentTime() | Returnera nuvarande tid konverterat till millisekunder. | Förväntat resultat sker. |
 
+[Till toppen](./Tester#)
+
 #### ChannelHandler ####
 
 **Översikt**
@@ -186,6 +193,8 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 | 6. isTimeDefined(schedule) | Sök igenom schedule-objektet. Returnera true om objektet innehåller den medskickade parametern (egenskapen) ”time”. | Förväntat resultat sker. |
 | 7. saveChannels(channels) | Samtliga kanaler ska sparas i filen ’channels.json’. | Förväntat resultat sker. Samtliga kanaler med tillhörande egenskaper sparas som JSON-objekt i en array i filen ’users.json’. |
 
+[Till toppen](./Tester#)
+
 #### UserHandler ####
 
 **Översikt**
@@ -205,6 +214,8 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 | 2. getAllUsers() | Samtliga medlemmar från team ”CoursePress” i Slack ska returneras. | Förväntat resultat sker. Ett JSON-objekt innehållandes bl.a. en array med samtliga användare skickas tillbaka. |
 | 3. sortOutUserProps(users) | Ett JSON-objekt ska returneras med enbart samtliga användares namn och id. | Förväntat resultat sker. |
 | 4. saveUsers(users) | Samtliga användare ska sparas i filen ’users.json’. | Förväntat resultat sker. Samtliga användares namn och ID:n sparas som JSON-objekt i en array i filen ’users.json’. |
+
+[Till toppen](./Tester#)
 
 #### WebSocketHandler ####
 
@@ -228,6 +239,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 | 4. handleConnection(connection) | Vid händelse av att ett meddelande tas emot ska detta skickas vidare till funktionen ’messageHandler()’ i klassen ’MessageHandler’. Vid händelse av ett eventuellt fel ska funktionen kalla på ’handleError()’. | Förväntat resultat sker. |
 | 5. handleError(error) | Funktionen ska logga felet. | Förväntat resultat sker. |
 
+[Till toppen](./Tester#)
 
 ##colorTimeConverter
 
@@ -242,6 +254,9 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |Funktion|Förväntat resultat|Verkligt resultat|Status|Senast Testad|testad av|
 |-----|-----|--------|-----------|----------|-------|
 |1. getColor(startTime, endTime, currentTimePassed, startColor, endColor)|getColor returnerar ett hue-värde som är samma som om lampan har fadeat i x minuter|Ett mocha-test har skrivit för att kolla så att funktionen returnerar ett förväntat värde. Testet lyckas|fungerar|2016-03-11|JT|
+
+[Till toppen](./Tester#)
+
 
 ##IFTTT REST api
 
@@ -282,3 +297,5 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |3.2|(Manuellt test) Utav användning av metod 3.1 så ska den dagligen vid en bestämd tid skapa en array i följande format: [{time: 12:00, events: [{id: userID, room: scheduledRoomToBeIn}, ...]}, ...] som skickas till metod 3.3|Vid den bestämda reaccurance reglen så skickar metoden lyckat en rätt strukturerad array till medtod 3.3|
 |3.3|(Manuellt test) Utan användning av data från medtod 3.2 så ska events skapas som körs vid den givna tiden och ändrar statusen på alla användare som är registrerarde på det eventet. TIPS: Att hård koda in tiden kan vara buggigt då den senaste bindade datan för eventet används.|Vid den givna tiden så skrev den över korrekt data för korrekta användare.|
 |4. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|
+
+[Till toppen](./Tester#)
