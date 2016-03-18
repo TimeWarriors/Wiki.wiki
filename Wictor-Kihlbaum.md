@@ -23,7 +23,7 @@
 | 21/1 | En projektplan har sammanfattats. En risklista med diverse punkter har påbörjats. Utöver detta har även en allmän diskussion kring nästkommande veckas planer hållits. | X | 13:00-14:30 | 1 Tim 30 Min |
 
 **Total spenderad tid: 5 Timmar.**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 ***
 
@@ -41,7 +41,7 @@
 | 30/1 | Installation av Blink(1) Node JS biblioteket. Instudering av dokumentation. Testning av Blink(1) grundfunktionalitet i Node JS. | Blink(1) mk2 (1) | 14:00-15:15 | 1 Tim 15 Min |
 
 **Total spenderad tid: 11 Timmar.**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 ***
 
@@ -61,7 +61,7 @@
 | 5/2 | Gruppen har sammanställt ett Peer-review-dokument för Grupp 0. | X | 10:00-13:30 | 3 Tim 30 Min |
 
 **Total spenderad tid: 15 Tim 15 Min.**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 ***
 
@@ -78,7 +78,7 @@
 | 14/2 | Försök till att kombinera "csrf-login" med "Zombie" har misslyckats. Jag ersätter inloggnings-funktionaliteten som "csrf-login"-modulen gav mig mot enbart "Zombies" funktionalitet. Detta för att möjliggöra att skrapa dynamiskt renderad HTML. Chattens meddelanden renderas nämligen in dynamiskt, dock har jag fortfarande ej lyckats läsa in dessa. | Livecoding (2.A) | 18:00-21:30 | 3 Tim 30 Min |
 
 **Total spenderad tid: 18 Timmar.**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 ***
 
@@ -97,7 +97,7 @@
 | 19/2 | Gruppresentationer | X | 08:30-11:00 | 2 Tim 30 Min |
 
 **Total spenderad tid: 27 Tim 15 Min**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 ***
 
@@ -111,7 +111,7 @@
 | 28/2 | Jag fortsatte arbetet med att införa funktionalitet rörande en "SlackBot" som ska kontrollera dels vad som skrivs men också hur mycket var och en skriver. Utöver detta refaktorerade jag den hitintills skrivna koden. | SlackReader (2.SlackBot) | 16:15-22:00 | 5 Tim 45 Min |
 
 **Total spenderad tid: 15 Timmar 30 Minuter.**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 ***
 
@@ -128,7 +128,7 @@
 | 4/3 | Boten har uppdaterats. Boten besvarar nu samtliga skickade tillåtna hashtags med passande meddelanden. En test-profilbild tillhörande boten har även lagts till. Lamporna fungerar felfritt när en hashtag har skickats, de pulserar och lyser i korrekta färger. Vid uppstart av SlackReader har funktionalitet implementerats för att hämta och spara samtliga användares namn/id tillhörande CoursePress-teamet för att bland annat kunna inkludera denna information vid Bot-svar i chatten. Utöver detta har koden generellt sätt refaktorerats. | SlackReader (1.B) | 10:30-15:15 | 4 Tim 45 Min |
 
 **Total spenderad tid: 25 Timmar.**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 ***
 
@@ -145,7 +145,7 @@
 | 13/3 | Testning samt sammanställning av tidigare testdokumentation för SlackReaders olika klasser och funktioner. | X | 16:30-18:45, 19:00-20:00 | 3 Tim 15 Min |
 
 **Total spenderad tid: 19 Tim.**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
 ***
 
@@ -166,4 +166,4 @@
 | 18/3 | Test-dokumentationen har uppdaterats med ankar-länkar för att lättare navigera sig inom dokumentationen. | X | 12:30-13:00 | 30 Min |
 
 **Total spenderad tid: X**<br />
-[Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
