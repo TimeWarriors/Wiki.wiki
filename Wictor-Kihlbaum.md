@@ -1,15 +1,15 @@
 <h1>Individuell Tidslog</h1>
 
 **Arbetsvecka**: 
-[:one:](./Wictor-Kihlbaum#arbetsvecka-1-vecka-3-19-211)
-[:two:](./Wictor-Kihlbaum#vecka-4)
-[:three:](./Wictor-Kihlbaum#vecka-5)
-[:four:](./Wictor-Kihlbaum#vecka-6)
-[:five:](./Wictor-Kihlbaum#vecka-7)
-[:six:](./Wictor-Kihlbaum#vecka-8)
-[:seven:](./Wictor-Kihlbaum#vecka-9)
-[:eight:](./Wictor-Kihlbaum#vecka-10)
-[:nine:](./Wictor-Kihlbaum#vecka-11)
+[:one:](./Wictor-Kihlbaum#arbetsvecka-1-vecka-3)
+[:two:](./Wictor-Kihlbaum#arbetsvecka-2-vecka-4)
+[:three:](./Wictor-Kihlbaum#arbetsvecka-3-vecka-5)
+[:four:](./Wictor-Kihlbaum#arbetsvecka-4-vecka-6)
+[:five:](./Wictor-Kihlbaum#arbetsvecka-5-vecka-7)
+[:six:](./Wictor-Kihlbaum#arbetsvecka-6-vecka-8)
+[:seven:](./Wictor-Kihlbaum#arbetsvecka-7-vecka-9)
+[:eight:](./Wictor-Kihlbaum#arbetsvecka-8-vecka-10)
+[:nine:](./Wictor-Kihlbaum#arbetsvecka-9-vecka-11)
 
 
 ### Arbetsvecka 1 (Vecka 3)
