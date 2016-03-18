@@ -91,14 +91,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|21|---|---|Klart|[Se beskrivning ID 21](./Kravspecifikation#slack-reader-1)|---|---|---|
-|22|---|---|Klart|[Se beskrivning ID 22](./Kravspecifikation#slack-reader-1)|---|---|---|
-|23|---|---|Klart|[Se beskrivning ID 23](./Kravspecifikation#slack-reader-1)|---|---|---|
-|24|---|---|Klart|[Se beskrivning ID 24](./Kravspecifikation#slack-reader-1)|---|---|---|
-|25|---|---|Klart|[Se beskrivning ID 25](./Kravspecifikation#slack-reader-1)|---|---|---|
-|40|---|---|Klart|[Se beskrivning ID 40](./Kravspecifikation#slack-reader-1)|---|---|---|
-|41|---|---|Klart|[Se beskrivning ID 41](./Kravspecifikation#slack-reader-1)|---|---|---|
-|42|---|---|Klart|[Se beskrivning ID 42](./Kravspecifikation#slack-reader-1)|---|---|---|
+|21|ChannelListener|---|Klart|[Se beskrivning ID 21](./Kravspecifikation#slack-reader-1)|---|---|---|
+|22|MessageFiltering|---|Klart|[Se beskrivning ID 22](./Kravspecifikation#slack-reader-1)|---|---|---|
+|23|MessageFiltering|---|Klart|[Se beskrivning ID 23](./Kravspecifikation#slack-reader-1)|---|---|---|
+|24|MessageFiltering|---|Klart|[Se beskrivning ID 24](./Kravspecifikation#slack-reader-1)|---|---|---|
+|25|MessageFiltering|---|Klart|[Se beskrivning ID 25](./Kravspecifikation#slack-reader-1)|---|---|---|
+|40|CoolDownEffect|---|Klart|[Se beskrivning ID 40](./Kravspecifikation#slack-reader-1)|---|---|---|
+|41|Client EventEmitter|---|Klart|[Se beskrivning ID 41](./Kravspecifikation#slack-reader-1)|---|---|---|
+|42|SlackBot|---|Klart|[Se beskrivning ID 42](./Kravspecifikation#slack-reader-1)|---|---|---|
 
 [Till toppen](./Kravspecifikation#)
 
