@@ -95,6 +95,6 @@
 ||17/3 - Var på projekt presentation då jag var med och presenterade samt kollade på alla andras projekt presentationer.|Extra möte|2h 30min(9:00-11:30)|
 ||17/3 - Efter redovisningen så fortsatte vi med dokumentationen som behövdes göras om, samt så har jag uppdaterat README filen för IFTTT då vi har gjort lite ändringar runt om hur sökningen för schemat sker då nu en extra parameter behövs men en sökning kommer då alltid bara kunna ske på en specifikl lärare och div taggarna's ID på klienten kommer inte kunna ha samma id.|Dokumentation|2h 30min(11:30-14:00)|
 ||18/3 - Testade refaktorering och där jag efter sen kollade igenom min kod så hittade jag en bugg som skedde när jag förkortade loopen för att göra arrayen med all data för att skapa eventsen. Det var lätt att fixa buggen för jag kunde bara ta bort array splicen som orsakade det, därefter så refaktorerade jag det så att loopen fortfarande är optimerad.|IFTTT|3h (10:00-13:00)|
-||18/3 - Gick igenom alla tester för IFTTT|30min (13:00-13:30)|
-||18/3 - Uppdaterade kravspecen för IFTTT med den nya standarden vi gjorde.|30min(13:30-14:00)|
+||18/3 - Gick igenom alla tester för IFTTT|Testning|30min (13:00-13:30)|
+||18/3 - Uppdaterade kravspecen för IFTTT med den nya standarden vi gjorde.|Dokumentation|30min(13:30-14:00)|
 |||Tid totalt i projektet|-|
