@@ -13,7 +13,7 @@
 
 ***
 
-### :calendar: Arbetsvecka 1 (Vecka 3)
+### Arbetsvecka 1 (Vecka 3)
 
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
