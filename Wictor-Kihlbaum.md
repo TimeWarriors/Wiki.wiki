@@ -8,8 +8,8 @@
 [:seven:](./Wictor-Kihlbaum#vecka-7),
 [:eight:](./Wictor-Kihlbaum#vecka-8),
 [:nine:](./Wictor-Kihlbaum#vecka-9),
-[:ten:](./Wictor-Kihlbaum#vecka-10),
-[:eleven:](./Wictor-Kihlbaum#vecka-11)
+[:keycap_ten:](./Wictor-Kihlbaum#vecka-10),
+[:keycap_eleven:](./Wictor-Kihlbaum#vecka-11)
 
 
 <h2>Vecka 3</h2>
