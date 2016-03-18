@@ -96,9 +96,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |23|MessageFiltering|---|Klart|[23](./Kravspecifikation#slack-reader-1)|---|Hög|---|
 |24|MessageFiltering|---|Klart|[24](./Kravspecifikation#slack-reader-1)|---|Hög|---|
 |25|MessageFiltering|---|Klart|[25](./Kravspecifikation#slack-reader-1)|---|Hög|---|
-|40|CoolDownEffect|---|Klart|[40](./Kravspecifikation#slack-reader-1)|---|Hög|---|
-|41|Client EventEmitter|---|Klart|[41](./Kravspecifikation#slack-reader-1)|---|Hög|---|
-|42|SlackBot|---|Klart|[42](./Kravspecifikation#slack-reader-1)|---|Hög|---|
+|40|CoolDownEffect|---|Klart|[40](./Kravspecifikation#slack-reader-1)|---|Medel|---|
+|41|Client EventEmitter|---|Klart|[41](./Kravspecifikation#slack-reader-1)|---|Medel|---|
+|42|SlackBot|---|Klart|[42](./Kravspecifikation#slack-reader-1)|---|Medel|---|
 
 [Till toppen](./Kravspecifikation#)
 
