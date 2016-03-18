@@ -46,6 +46,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |8. getHueLampById()|Man ska kunna få ett json objekt med en specificerad lampa |Ett objekt med json lampan returneras. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
 
 ***
+[Till toppen](./Tester#)
 
 ##timeEditApi
 
