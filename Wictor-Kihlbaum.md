@@ -24,6 +24,7 @@
 **Total spenderad tid: 5 Timmar.**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
+***
 
 ### Arbetsvecka 2 (Vecka 4)
 
