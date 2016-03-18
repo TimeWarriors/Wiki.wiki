@@ -4,18 +4,18 @@ Om det inte är specificerat i testerna så sker alla tester manuellt.
 
 Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa iterationsplan om de är stora.
 
-* [LightHandler](./Tester#lighthandler)
-* [TimeEdit API](./Tester#timeeditapi)
-* [TimeLamp](./Tester#timelamp)
-* [Slack Client](./Tester#slack-client)
-* [Slack Reader](./Tester#slackreader)
+##### [LightHandler](./Tester#lighthandler)
+##### [TimeEdit API](./Tester#timeeditapi)
+##### [TimeLamp](./Tester#timelamp)
+##### [Slack Client](./Tester#slack-client)
+##### [Slack Reader](./Tester#slackreader)
  * [SlackAPI](./Tester#slackapi)
  * [MessageHandler](./Tester#messagehandler)
  * [ChannelHandler](./Tester#channelhandler)
  * [UserHandler](./Tester#userhandler)
  * [WebSocketHandler](./Tester#websockethandler)
-* [CoolerTimeConverter](./Tester#colortimeconverter)
-* [IFTTT REST API](./Tester#ifttt-rest-api)
+##### [CoolerTimeConverter](./Tester#colortimeconverter)
+##### [IFTTT REST API](./Tester#ifttt-rest-api)
 
 ##lightHandler
 
