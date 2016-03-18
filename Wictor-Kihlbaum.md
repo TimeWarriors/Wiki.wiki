@@ -1,6 +1,6 @@
 <h1>Individuell Tidslog</h1>
 
-**Arbetsvecka**: 
+**:calendar: Arbetsvecka**: 
 [:one:](./Wictor-Kihlbaum#arbetsvecka-1-vecka-3)
 [:two:](./Wictor-Kihlbaum#arbetsvecka-2-vecka-4)
 [:three:](./Wictor-Kihlbaum#arbetsvecka-3-vecka-5)
