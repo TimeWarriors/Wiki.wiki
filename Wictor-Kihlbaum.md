@@ -11,7 +11,9 @@
 [:eight:](./Wictor-Kihlbaum#arbetsvecka-8-vecka-10)
 [:nine:](./Wictor-Kihlbaum#arbetsvecka-9-vecka-11)
 
-**Total spenderad tid:**
+**Total spenderad tid: 160 Tim 15 Min**
+* 136 Tim t.o.m. vecka 10. 
+* TODO: Uppdatera kontinuerligt!
 
 ***
 
@@ -163,9 +165,10 @@
 | 16/3 | Uppdatering av personlig tidslog. Ankar-länkar har implementerats för att effektivare navigera sig bland de olika veckorna. | X | 12:00-12:15 | 15 Min |
 | 16/3 | Redigering av Kravspecifikation påbörjad. Genomrep av gruppens presentation. | X | 13:00-17:00 | 4 Tim |
 | 17/3 | Gruppresentationer | X | 09:00-12:00 | 3 Tim |
-| 17/3 | Kravspecifikation har redigerats och fått övergripande uppdateringar. Bl.a. har ankar-länkar lagts in till kravspecifikationens samtliga rubriker. | X | 12:00-15:00 |
+| 17/3 | Kravspecifikation har redigerats och fått övergripande uppdateringar. Bl.a. har ankar-länkar lagts in till kravspecifikationens samtliga rubriker. | X | 12:00-15:00 | 3 Tim |
 | 18/3 | All information rörande Slack Reader i kravspecifikationen är nu färdigställd. | X | 10:00-12:00 | 2 Tim |
 | 18/3 | Test-dokumentationen har uppdaterats med ankar-länkar för att lättare navigera sig inom dokumentationen. | X | 12:30-13:00 | 30 Min |
+| 18/3 | Uppdatering av personlig tidslog. | X | 13:00-14:00 | 1 Tim |
 
 **Total spenderad tid: X**<br />
 [Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
