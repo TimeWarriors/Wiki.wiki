@@ -140,6 +140,8 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 #### IFTTT REST-API
 
+<u>Beroende utav riskerna (ID): [13](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
+
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
 |32|ID|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|32|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|---|
@@ -152,20 +154,6 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |39|Unika schema sökning|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|39|[IFTTT Api tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#ifttt-rest-api)|Låg|32, 37|
 
 [Till toppen](./Kravspecifikation#)
-
-<u>Beroende utav riskerna (ID): [13](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)<u/>
-
-|Krav|Baskrav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1 - ID|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha ett unikt id för varje användare som vi kan identifiera dem med.|Klart|
-|1.1 - Status|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna ta emot en status (true/false) för varje användare som uppdaterar deras närvaro status.|Klar|
-|1.2 - Reset|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en reset av alla statusar som ska ske dagligen.|Klar|
-|2 - Skicka status|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna skicka data gällande närvaro för varje användare.|Klart|
-|<strike>3 - Busy status|<strike>3, 5, 10|<strike>Systemet skall visa om en användare är bokad med en gul bakgrundsfärg.|<strike>Klar|
-|3.1 - Sal|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna visa vilken sal en användare är bokad för under den tidsperioden den personen är bokad till den salen.|Klar|
-|3.2 - Stad|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall visa vilken stad en användare är i, då de kan vara i antingen Växjö eller Kalmar så ska de få en grön bakgrundsfärg när det är i Kalmar och en gul bakgrundsfärg när det är i Växjö.|Klar|
-|4 - (BUGG FIX) Unika schema söknignar|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall kunna göra en unik sökning på en lärares schema då det inte går efter namn då buggar sker om det skulle finnas 2 lärare med exakt samma namn.|Ej påbörjat|
-
 
 ### Beskrivning av krav
 
