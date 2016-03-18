@@ -1,15 +1,15 @@
 <h1>Individuell Tidslog</h1>
 
 **Vecka**: 
-[3](./Wictor-Kihlbaum#vecka-3),
-[4](./Wictor-Kihlbaum#vecka-4),
-[5](./Wictor-Kihlbaum#vecka-5),
-[6](./Wictor-Kihlbaum#vecka-6),
-[7](./Wictor-Kihlbaum#vecka-7),
-[8](./Wictor-Kihlbaum#vecka-8),
-[9](./Wictor-Kihlbaum#vecka-9),
-[10](./Wictor-Kihlbaum#vecka-10),
-[11](./Wictor-Kihlbaum#vecka-11)
+[:three:](./Wictor-Kihlbaum#vecka-3),
+[:four:](./Wictor-Kihlbaum#vecka-4),
+[:five:](./Wictor-Kihlbaum#vecka-5),
+[:six:](./Wictor-Kihlbaum#vecka-6),
+[:seven:](./Wictor-Kihlbaum#vecka-7),
+[:eight:](./Wictor-Kihlbaum#vecka-8),
+[:nine:](./Wictor-Kihlbaum#vecka-9),
+[:ten:](./Wictor-Kihlbaum#vecka-10),
+[:eleven:](./Wictor-Kihlbaum#vecka-11)
 
 
 <h2>Vecka 3</h2>
