@@ -1,6 +1,6 @@
 <h1>Individuell Tidslog</h1>
 
-**:calendar: Arbetsvecka**: 
+**Arbetsvecka**: 
 [:one:](./Wictor-Kihlbaum#arbetsvecka-1-vecka-3)
 [:two:](./Wictor-Kihlbaum#arbetsvecka-2-vecka-4)
 [:three:](./Wictor-Kihlbaum#arbetsvecka-3-vecka-5)
@@ -13,7 +13,7 @@
 
 ***
 
-### Arbetsvecka 1 (Vecka 3)
+### :calendar: Arbetsvecka 1 (Vecka 3)
 
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
