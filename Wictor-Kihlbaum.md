@@ -11,6 +11,8 @@
 [:eight:](./Wictor-Kihlbaum#arbetsvecka-8-vecka-10)
 [:nine:](./Wictor-Kihlbaum#arbetsvecka-9-vecka-11)
 
+**Total spenderad tid:**
+
 ***
 
 ### Arbetsvecka 1 (Vecka 3)
