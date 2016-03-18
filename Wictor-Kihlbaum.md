@@ -11,6 +11,7 @@
 [:eight:](./Wictor-Kihlbaum#arbetsvecka-8-vecka-10)
 [:nine:](./Wictor-Kihlbaum#arbetsvecka-9-vecka-11)
 
+***
 
 ### Arbetsvecka 1 (Vecka 3)
 
@@ -42,6 +43,7 @@
 **Total spenderad tid: 11 Timmar.**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
+***
 
 ### Arbetsvecka 3 (Vecka 5)
 
@@ -61,6 +63,7 @@
 **Total spenderad tid: 15 Tim 15 Min.**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
+***
 
 ### Arbetsvecka 4 (Vecka 6)
 | Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
@@ -77,6 +80,7 @@
 **Total spenderad tid: 18 Timmar.**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
+***
 
 ### Arbetsvecka 5 (Vecka 7)
 
@@ -95,6 +99,7 @@
 **Total spenderad tid: 27 Tim 15 Min**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
+***
 
 ### Arbetsvecka 6 (Vecka 8)
 
@@ -108,6 +113,7 @@
 **Total spenderad tid: 15 Timmar 30 Minuter.**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
+***
 
 ### Arbetsvecka 7 (Vecka 9)
 
@@ -124,6 +130,7 @@
 **Total spenderad tid: 25 Timmar.**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
+***
 
 ### Arbetsvecka 8 (Vecka 10)
 
@@ -140,6 +147,7 @@
 **Total spenderad tid: 19 Tim.**<br />
 [Tillbaka till toppen](./Wictor-Kihlbaum#individuell-tidslog)
 
+***
 
 ### Arbetsvecka 9 (Vecka 11)
 
