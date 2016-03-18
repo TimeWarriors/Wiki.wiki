@@ -92,7 +92,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |---|---|---|---|---|---|---|---|
 |21|ChannelListener|---|Klart|[21](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#websockethandler)|Hög|---|
-|22|MessageFiltering|---|Klart|[22](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#slackreader)|Hög|---|
+|22|MessageFiltering|---|Klart|[22](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|---|
 |23|MessageFiltering|---|Klart|[23](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|---|
 |24|MessageFiltering|---|Klart|[24](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|---|
 |25|MessageFiltering|---|Klart|[25](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|---|
