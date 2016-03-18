@@ -9,7 +9,7 @@
 [:eight:](./Wictor-Kihlbaum#vecka-8),
 [:nine:](./Wictor-Kihlbaum#vecka-9),
 [:keycap_ten:](./Wictor-Kihlbaum#vecka-10),
-[:keycap_eleven:](./Wictor-Kihlbaum#vecka-11)
+[:11:](./Wictor-Kihlbaum#vecka-11)
 
 
 <h2>Vecka 3</h2>
