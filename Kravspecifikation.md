@@ -96,6 +96,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |23|---|---|Klart|[Se beskrivning ID 23](./Kravspecifikation#slack-reader-1)|---|---|---|
 |24|---|---|Klart|[Se beskrivning ID 24](./Kravspecifikation#slack-reader-1)|---|---|---|
 |25|---|---|Klart|[Se beskrivning ID 25](./Kravspecifikation#slack-reader-1)|---|---|---|
+|40|---|---|Klart|[Se beskrivning ID 40](./Kravspecifikation#slack-reader-1)|---|---|---|
+|41|---|---|Klart|[Se beskrivning ID 41](./Kravspecifikation#slack-reader-1)|---|---|---|
+|42|---|---|Klart|[Se beskrivning ID 42](./Kravspecifikation#slack-reader-1)|---|---|---|
 
 [Till toppen](./Kravspecifikation#)
 
@@ -214,11 +217,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 #### Slack Reader
 |ID|Beskrivning|
 |---|----|
-|21|Systemet skall kunna läsa av en specifik kurs tillhörande Slack-kanal under föreläsningstid.|
-|22|Systemet skall kunna läsa av specifika hashtags i skickade meddelanden. Beroende på de hashtags som skickats skall systemet skicka events till specifika Philips Hue-lampor.|
-|23|Systemet skall visa skickade Slack-meddelanden på en TV-skärm i salen där föreläsningen hålls.|
-|24|Systemet skall ha en Slack-Bot som skall se till att en kurs tillhörande Slack-kanal inte "spammas" alltför mycket under föreläsningen. Hashtags som ska läsas av är följande: #!, #?, #I|
-|25|Systemet skall ha en Slack-Bot som skall svara på ett meddelande som innehåller en eller flera av följande hashtags: #?, #!, #I.|
+|21|Systemet skall läsa av en eller flera specifika kursers tillhörande Slack-kanaler under föreläsningstid.|
+|22|Systemet skall läsa av skickade meddelanden i realtid.|
+|23|Systemet skall läsa av specifika hashtags som inkluderats i skickade meddelanden.|
+|24|Systemet skall läsa av följande hashtags: #!, #?, #I.|
+|25|Om ”#!” och/eller ”#?” har skickats skall systemet skicka events till en eller flera specifika Philips Hue-lampor.|
+|40|Vid skickat event skall systemet initiera en ”cooldown”-effekt för specifik Philips Hue-lampa.|
+|41| Systemet skall visa skickade meddelanden innehållandes ”#?” på en TV-skärm i salen där Slack-kanalens tillhörande föreläsning pågår.|
+|42| Systemet skall ha en Slack-Bot vilken besvarar varje skickat meddelande innehållandes ett eller flera av följande hashtags: #!, #?, #I.|
 
 [Till toppen](./Kravspecifikation#)
 
