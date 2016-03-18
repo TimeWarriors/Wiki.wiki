@@ -91,14 +91,14 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |---|---|---|---|---|---|---|---|
-|21|ChannelListener|---|Klart|[21](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#websockethandler)|Hög|---|
-|22|MessageFiltering|---|Klart|[22](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|21|
-|23|MessageFiltering|---|Klart|[23](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|21|
-|24|MessageFiltering|---|Klart|[24](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|21|
-|25|MessageFiltering|---|Klart|[25](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|21|
-|40|CoolDownEffect|---|Klart|[40](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Medel|22|
-|41|Client EventEmitter|---|Klart|[41](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Medel|22|
-|42|SlackBot|---|Klart|[42](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Medel|22|
+|21|ChannelListener|[Baskrav 3]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[21](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#websockethandler)|Hög|---|
+|22|MessageFiltering|[Baskrav 3]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[22](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|21|
+|23|MessageFiltering|[Baskrav 3]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[23](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|21|
+|24|MessageFiltering|[Baskrav 3]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[24](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|21|
+|25|MessageFiltering|[Baskrav 3]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[25](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Hög|21|
+|40|CoolDownEffect|[Baskrav 3]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[40](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Medel|22|
+|41|Client EventEmitter|[Baskrav 3]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[41](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Medel|22|
+|42|SlackBot|[Baskrav 3]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[42](./Kravspecifikation#slack-reader-1)|[Tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#messagehandler)|Medel|22|
 
 [Till toppen](./Kravspecifikation#)
 
