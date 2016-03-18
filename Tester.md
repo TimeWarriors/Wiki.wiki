@@ -265,17 +265,17 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |Funktion|Status|Senast Testad|testad av|
 |-----|-----|----|-------|
 |1. Server|---|---|---|
-|1.1 app.post('/update/:id/:city/:presence', function(req, res)...|Fungerar|8/3-16|LW|
-|1.2 app.get('/', function(req, res)...|Fungerar|8/3-16|LW|
-|1.3 app.get("/userData", function(req, res)...|Fungerar|8/3-16|LW|
+|1.1 app.post('/update/:id/:city/:presence', function(req, res)...|Fungerar|18/3-16|LW|
+|1.2 app.get('/', function(req, res)...|Fungerar|18/3-16|LW|
+|1.3 app.get("/userData", function(req, res)...|Fungerar|18/3-16|LW|
 |2. queueHandler|---|---|---|
-|2.1 AddToQueue(user)|Fungerar|8/3-16|LW| 
-|2.2 handelQueue(changes)|Fungerar|8/3-16|LW|
-|2.3 [private method] UpdatePresence()|Fungerar|8/3-16|LW|
+|2.1 AddToQueue(user)|Fungerar|18/3-16|LW| 
+|2.2 handelQueue(changes)|Fungerar|18/3-16|LW|
+|2.3 [private method] UpdatePresence()|Fungerar|18/3-16|LW|
 |3. scheduleHandler|---|---|---|
-|3.1 getUserSchedule(user)|Fungerar|8/3-16|LW|
-|3.2 InitiateTimers()|Fungerar|8/3-16|LW|
-|3.3 scheduleEvents(scheduledEvents, fileName)|Fungerar|8/3-16|LW|
+|3.1 getUserSchedule(user)|Fungerar|18/3-16|LW|
+|3.2 InitiateTimers()|Fungerar|18/3-16|LW|
+|3.3 scheduleEvents(scheduledEvents, fileName)|Fungerar|18/3-16|LW|
 |4. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-02-15|MS|
 
 **Detaljerade resultat**
