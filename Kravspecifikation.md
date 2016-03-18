@@ -90,7 +90,7 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 #### Slack Reader
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
-|----|----|----|----|---------------|----|----|----|
+|---|---|---|---|---|---|---|---|
 |21|ChannelListener|---|Klart|[21](./Kravspecifikation#slack-reader-1)|---|---|---|
 |22|MessageFiltering|---|Klart|[22](./Kravspecifikation#slack-reader-1)|---|---|---|
 |23|MessageFiltering|---|Klart|[23](./Kravspecifikation#slack-reader-1)|---|---|---|
