@@ -3,7 +3,7 @@
 * En person går förbi ett rum och kollar på en lampa för att se om det är ledigt eller ej
  * Lampan fungerar ej och personen kan inte se om rummet är ledigt eller ej -> fail
  * API:t mot schemat får fel information eller så är schemat inte uppdaterat och lampan kan då visa fel status på rummet -> fail
- * Personen lider av färgblindhet och kan ej tolka lampan korrekt.
+ * Personen lider av färgblindhet och kan ej tolka lampan korrekt. -> Fail
 
 ###<strike>Use case 2
 * <strike>En lärare håller en föreläsning som ska sändas på nätet och ser via lampan om streamen är ok.
