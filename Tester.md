@@ -44,9 +44,9 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |6. changeSaturation(lampId, saturation)|Man ska kunna ändra färgmättnaden|Färgmättnaden ändras korrekt. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
 |7. getHueLamps()|Man ska kunna få ett json objekt med alla lampor installerade på bridgen|Ett json objekt med lamporna returneras. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
 |8. getHueLampById()|Man ska kunna få ett json objekt med en specificerad lampa |Ett objekt med json lampan returneras. Denna funktion testas med testkod skriven med mocha. Testkodens resultat var lyckat|
-
-***
 [Till toppen](./Tester#)
+***
+
 
 ##timeEditApi
 
