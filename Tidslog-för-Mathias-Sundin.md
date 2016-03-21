@@ -160,5 +160,5 @@ Iteration 8, vecka 11
 |17/2|Allmänt||Slutredovsining av projektet, alla grupper närvarade|09:00 - 11:45|2.75|
 |17/2|Individuellt||Kollade igenom kompletteringen på teknisk dokumentation|11:45 - 12:30|0.75|
 |…|…|…|…|…|…|
-|||||Summa|-|
-|||||Tid totalt i projektet|122.25|
+|||||Summa|21.5|
+|||||Tid totalt i projektet|143.75|
