@@ -117,3 +117,18 @@
 |Summa|113.5|
 |Tid totalt i projektet|770.25|
 
+
+### Iteration 8, vecka 11
+
+|Namn|Tid(tim)|
+|------|----------:|
+|Mathias Sundin|21.5|
+|Jonas Tornfors|26|
+|Lucas Wik|28.5|
+|Anton Larsson|23.5|
+|Richard Söderman|20.75|
+|Wictor Kihlbaum|24.25|
+|…|…|
+|Summa|144.5|
+|Tid totalt i projektet|914.75|
+
