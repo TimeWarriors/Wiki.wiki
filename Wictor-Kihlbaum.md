@@ -1,4 +1,4 @@
-<h1>Individuell Tidslog</h1>
+<h1>Individuell Tidslogg</h1>
 
 **Arbetsveckor**: 
 [:one:](./Wictor-Kihlbaum#arbetsvecka-1-vecka-3)
