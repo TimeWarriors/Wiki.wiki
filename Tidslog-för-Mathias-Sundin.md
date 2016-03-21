@@ -132,14 +132,14 @@ Iteration 7, vecka 10
 
 |Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
 |----|-------|------|------|------|----------:|
-|7/2|Handledarmöte||Som i vanlig turordning så gick vi igenom hur vi långt vi var gångna.|09:15 - 09:45|0.5|
-|7/2|Individuellt/Dokumentation||Jag satt & uppdaterade dokumentation som jag hade missat att göra.|09:45 - 12:00|2.25|
-|7/2|Individuellt/Grupp|2|Satt & pillade med CSS för att lösa de buggar som har uppstått på IFTTT_Client|12:30 - 15:00|2.5|
-|8/2|Kundmöte||Vi gick igenom hur vi låg till, samt att vi pratade om driftsättning.|09:15 - 09:45|0.5|
-|8/2|Individuellt/Grupp|2|Fortsatte med CSS-buggar.|10:00 - 12:00|2|
-|8/2|Individuellt/Grupp|2|Pratade med kunden om specifika krav för IFTTT_Client, löste CSS efter det.|13:00 - 15:30|2.5|
-|10/2|Grupp||Påbörjade en presentation.|12:30 - 14:30|2|
-|11/2|Individuellt||Kollade över kod.|12:00 - 14:00|2|
+|7/3|Handledarmöte||Som i vanlig turordning så gick vi igenom hur vi långt vi var gångna.|09:15 - 09:45|0.5|
+|7/3|Individuellt/Dokumentation||Jag satt & uppdaterade dokumentation som jag hade missat att göra.|09:45 - 12:00|2.25|
+|7/3|Individuellt/Grupp|2|Satt & pillade med CSS för att lösa de buggar som har uppstått på IFTTT_Client|12:30 - 15:00|2.5|
+|8/3|Kundmöte||Vi gick igenom hur vi låg till, samt att vi pratade om driftsättning.|09:15 - 09:45|0.5|
+|8/3|Individuellt/Grupp|2|Fortsatte med CSS-buggar.|10:00 - 12:00|2|
+|8/3|Individuellt/Grupp|2|Pratade med kunden om specifika krav för IFTTT_Client, löste CSS efter det.|13:00 - 15:30|2.5|
+|10/3|Grupp||Påbörjade en presentation.|12:30 - 14:30|2|
+|11/3|Individuellt||Kollade över kod.|12:00 - 14:00|2|
 |…|…|…|…|…|…|
 |||||Summa|14.25|
 |||||Tid totalt i projektet|122.25|
@@ -149,16 +149,16 @@ Iteration 8, vecka 11
 
 |Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
 |----|-------|------|------|------|----------:|
-|14/2|Handledarmöte||Som i vanlig turordning så gick vi igenom hur vi långt vi var gångna.|09:15 - 09:45|0.5|
-|14/2|Individuellt||Tog igen missad dokumentation|09:45 - 12:00|2.25|
-|14/2|Individuellt/Grupp||Började skriva på slutrapporten vilket resten av gruppen hängde med på senare under eftermiddagen|13:00 - 16:30|3.5|
-|15/2|Kundmöte||Som i vanlig turordning så gick vi igenom hur vi långt vi var gångna.|09:15 - 09:45|0.5|
-|15/2|Individuellt||Läste igenom tidigare års rapporter för att få insperation.|09:45 - 12:00|2.25|
-|15/2|Grupp||Hela gruppen var med & skrev på slutrapporten.|13:00 - 16:00|3|
-|16/2|Individuellt/Grupp||Kompletterade dokumentation efter feedback av kursansvarig.|10:00 - 13:00|3|
-|16/2|Grupp||Kompletterade delar på presentationen & övade på den.|13:30 - 16:30|3|
-|17/2|Allmänt||Slutredovsining av projektet, alla grupper närvarade|09:00 - 11:45|2.75|
-|17/2|Individuellt||Kollade igenom kompletteringen på teknisk dokumentation|11:45 - 12:30|0.75|
+|14/3|Handledarmöte||Som i vanlig turordning så gick vi igenom hur vi långt vi var gångna.|09:15 - 09:45|0.5|
+|14/3|Individuellt||Tog igen missad dokumentation|09:45 - 12:00|2.25|
+|14/3|Individuellt/Grupp||Började skriva på slutrapporten vilket resten av gruppen hängde med på senare under eftermiddagen|13:00 - 16:30|3.5|
+|15/3|Kundmöte||Som i vanlig turordning så gick vi igenom hur vi långt vi var gångna.|09:15 - 09:45|0.5|
+|15/3|Individuellt||Läste igenom tidigare års rapporter för att få insperation.|09:45 - 12:00|2.25|
+|15/3|Grupp||Hela gruppen var med & skrev på slutrapporten.|13:00 - 16:00|3|
+|16/3|Individuellt/Grupp||Kompletterade dokumentation efter feedback av kursansvarig.|10:00 - 13:00|3|
+|16/3|Grupp||Kompletterade delar på presentationen & övade på den.|13:30 - 16:30|3|
+|17/3|Allmänt||Slutredovsining av projektet, alla grupper närvarade|09:00 - 11:45|2.75|
+|17/3|Individuellt||Kollade igenom kompletteringen på teknisk dokumentation|11:45 - 12:30|0.75|
 |…|…|…|…|…|…|
 |||||Summa|21.5|
 |||||Tid totalt i projektet|143.75|
