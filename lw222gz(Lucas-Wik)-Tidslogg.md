@@ -99,4 +99,4 @@
 ||18/3 - Uppdaterade kravspecen för IFTTT med den nya standarden vi gjorde.|Dokumentation|30min(13:30-14:00)|
 |||Summa|28h 30min|
 |...|...|...|...|
-|||Tid totalt i projektet|-|
+|||Tid totalt i projektet|157h|
