@@ -99,5 +99,5 @@
 ||18/3 - Uppdaterade kravspecen för IFTTT med den nya standarden vi gjorde.|Dokumentation|30min(13:30-14:00)|
 |||Summa|28h 30min|
 |...|...|...|...|
-|Vecka 12(Slut iteration)|Fortsatte med slutrapproten.|3h (11:00-14:00)|
+|Vecka 12(Slut iteration)|21/3 - Fortsatte med slutrapproten.|Dokumentation|3h (11:00-14:00)|
 |||Tid totalt i projektet|157h|
