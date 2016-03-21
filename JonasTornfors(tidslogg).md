@@ -146,7 +146,7 @@
 |||Tid totalt i projektet|135h 45m|
 
 ***
-#Iteration 8 () 
+#Iteration 8 (26h) 
 |Baskrav|Datum|Beskrivning|Tid|
 |----|-------|------|----------:|
 ||14/3|Handledarmöte|9:15-9:45(30m)|
@@ -157,5 +157,5 @@
 ||16/3|Övat på presentationen|15:00-16:30(1h 30m)|
 ||17/3|Handledarmöte|9:00-11:45(2h 45m)|
 ||17/3|dokumentation fortsättning|12:00-15:45(3h 45m)|
-|||Summa||
-|||Tid totalt i projektet||
+|||Summa|26h|
+|||Tid totalt i projektet|161h 45m|
