@@ -12,7 +12,7 @@
 [:nine:](./Wictor-Kihlbaum#arbetsvecka-9-vecka-11)
 
 **Total spenderad tid: 160 Tim 15 Min**
-**TODO: Uppdatera kravreferenser**
+* **TODO: Uppdatera kravreferenser**
 
 ***
 
