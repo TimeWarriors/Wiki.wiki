@@ -97,4 +97,6 @@
 ||18/3 - Testade refaktorering och där jag efter sen kollade igenom min kod så hittade jag en bugg som skedde när jag förkortade loopen för att göra arrayen med all data för att skapa eventsen. Det var lätt att fixa buggen för jag kunde bara ta bort array splicen som orsakade det, därefter så refaktorerade jag det så att loopen fortfarande är optimerad.|IFTTT|3h (10:00-13:00)|
 ||18/3 - Gick igenom alla tester för IFTTT|Testning|30min (13:00-13:30)|
 ||18/3 - Uppdaterade kravspecen för IFTTT med den nya standarden vi gjorde.|Dokumentation|30min(13:30-14:00)|
+|||Summa|28h 30min|
+|...|...|...|...|
 |||Tid totalt i projektet|-|
