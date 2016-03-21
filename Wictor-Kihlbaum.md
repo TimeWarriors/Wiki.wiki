@@ -12,8 +12,6 @@
 [:nine:](./Wictor-Kihlbaum#arbetsvecka-9-vecka-11)
 
 **Total spenderad tid: 160 Tim 15 Min**
-* 136 Tim t.o.m. vecka 10. 
-* TODO: Uppdatera kontinuerligt!
 
 ***
 
@@ -170,5 +168,5 @@
 | 18/3 | Test-dokumentationen har uppdaterats med ankar-länkar för att lättare navigera sig inom dokumentationen. | X | 12:30-13:00 | 30 Min |
 | 18/3 | Uppdatering av personlig tidslog. | X | 13:00-14:00 | 1 Tim |
 
-**Spenderad veckotid: X**<br />
+**Spenderad veckotid: 24 Tim 15 Min**<br />
 [Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
