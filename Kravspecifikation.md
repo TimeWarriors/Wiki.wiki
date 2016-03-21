@@ -123,9 +123,9 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|29|Display 1|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|Beskrivning|----|låg|[IFTTT REST-API](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#ifttt-rest-api)|
-|30|Display 2|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|Beskrivning|----|låg|[IFTTT REST-API](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#ifttt-rest-api)|
-|31|CSS|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|Beskrivning|----|låg|[IFTTT REST-API](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#ifttt-rest-api)|
+|29|Display 1|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#n%C3%A4rvaro-klient-1)|----|låg|[IFTTT REST-API](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#ifttt-rest-api)|
+|30|Display 2|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#n%C3%A4rvaro-klient-1)|----|låg|[IFTTT REST-API](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#ifttt-rest-api)|
+|31|CSS|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#n%C3%A4rvaro-klient-1)|----|låg|[IFTTT REST-API](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#ifttt-rest-api)|
 
 [Till toppen](./Kravspecifikation#)
 
