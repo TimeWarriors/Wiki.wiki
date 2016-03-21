@@ -35,12 +35,12 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 |ID|Namn|Referenser|Status|Beskrivning|Referens till testfall|Prioritet|Beroenden till andra krav|
 |----|----|----|----|---------------|----|----|----|
-|1|Lampfunktioner|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|1|[lightHandler tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#lighthandler)|hög||
-|2|Bokningar/Föreläsningar|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|2|[timeLamp tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#timelamp)|hög|[Baskrav 4]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|
-|<strike>3| <strike>Live stream|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Ej påbörjat|<strike>3|---|hög||
-|<strike>4|<strike>Närliggande bokningar|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Ej påbörjat|<strike>4||hög||
-|<strike>5|<strike>Passivt läge/Avstängning|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Klart|<strike>5|---|hög||
-|6| ID|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|6|---|hög||
+|1|Lampfunktioner|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#philips-hue-1)|[lightHandler tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#lighthandler)|hög||
+|2|Bokningar/Föreläsningar|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#philips-hue-1)|[timeLamp tester](https://github.com/TimeWarriors/Wiki/wiki/Tester#timelamp)|hög|[Baskrav 4]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|
+|<strike>3| <strike>Live stream|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Ej påbörjat|<strike>[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#philips-hue-1)|---|hög||
+|<strike>4|<strike>Närliggande bokningar|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Ej påbörjat|<strike>[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#philips-hue-1)||hög||
+|<strike>[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#philips-hue-1)|<strike>Passivt läge/Avstängning|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|<strike>Klart|<strike>5|---|hög||
+|6| ID|[Baskrav 1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Klart|[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#philips-hue-1)|---|hög||
 
 [Till toppen](./Kravspecifikation#)
 
