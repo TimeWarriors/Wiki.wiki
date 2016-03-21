@@ -44,16 +44,6 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 
 [Till toppen](./Kravspecifikation#)
 
-<u>Beroende utav riskerna (ID): [1, 8](https://docs.google.com/document/d/1pk9Hyklit5oOOBuY1Gr7LZIAnfM7jvp9J0Z4yu8RKuk/edit?usp=sharing)</u>
-
-|Krav|Baskrav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1 – Lyser|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Systemet skall kunna få en Philips hue lampa lysa i olika färger, ändra ljusstyrka och göra varnings blink.|Klar|
-|2 – Bokningar/Föreläsningar|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Systemet skall styra lampan utifrån bokningar och föreläsningar.|Klar|
-|<strike>3 - Live stream|<strike>1, 3, 6, 7|<strike>Lampan styrs även utifrån om live streamen skulle brytas|<strike>Ej påbörjat|
-|<strike>4 – Närliggande bokningar|<strike>1, 3, 6, 7|<strike>Lampan startas igen på morgonen på en satt tid|<strike>Ej påbörjat|
-|<strike>5 – Passivt läge/Avstängning|<strike>1, 3, 6, 7|<strike>Efter ett visst klockslag (som inte ännu är bestämt) så ska lampan byta över till en mjukare färg. Detta ska ske efter klockan 5 och lampan går tillbaka till normalt läge vid 8 på morgonen.|<strike>Klart|
-|6 - ID|[1]( https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?usp=sharing)|Systemet skall ha ett ID på varje lampa|Klar|
 
 
 #### TimeEdit
@@ -128,14 +118,6 @@ Man ska enkelt kunna lägga till och ta bort funktionalitet(moduler) ur systemet
 |31|CSS|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Klart|[Beskrivning](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#n%C3%A4rvaro-klient-1)|----|låg|[IFTTT REST-API](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#ifttt-rest-api)|
 
 [Till toppen](./Kravspecifikation#)
-
-<u>Beroende utav riskerna (ID): <u/>
-
-|Krav|Baskrav|Beskrivning|Status|
-|----|-------|------|----------:|----------:|
-|1.A - Display|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall visa alla registrerade via vårt IFTTT rest API och visa en profil bild av personen samt en div runt om den bilden med färg beroende på deras status, grön om de är närvarande, röd om de inte är närvarande.|Klar|
-|1.B - Display|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall visa om en användare är i växjö så ska de få en gul bakgrundsfärg som status.|Klar|
-|1.C CSS|[2](https://docs.google.com/document/d/1IzVl53oKG4wj9OqV1tPaRdSri43DbB9pY62O6d_LD1g/edit?pref=2&pli=1)|Systemet skall ha en CSS stylad klient.|Klar|
 
 
 #### IFTTT REST-API
