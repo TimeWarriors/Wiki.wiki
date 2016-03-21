@@ -144,3 +144,18 @@
 ||11/3|Kommentarer i koden. Påbörjat namnbyte av klassnamn på klientsidan. Ska lägga in lite gss från Wictors kod. Kört alla mina tester och la även till ett extra test för getHueLampById|12:00-14:45(2h 45m)|
 |||Summa|15h 45m|
 |||Tid totalt i projektet|135h 45m|
+
+***
+#Iteration 8 () 
+|Baskrav|Datum|Beskrivning|Tid|
+|----|-------|------|----------:|
+||14/3|Handledarmöte|9:15-9:45(30m)|
+||14/3|Uppdatering på kravspec. Slides inför presentation. Uppdaterat visionen. Peer review. Finslipning på css i ifttt klienten.|9:45:00-15:45(6h)|
+||15/3|Kundmöte|9:15-9:45(30m)|
+||15/3|Visat Johan ifttt klienten. Fixat småbuggar i klienten med socket. en .toLowerCase i app.js och det inte ska vara case sensitive i usersettings. Unikt id i usersettings som används för schemasökning och på divarna på sidan istället för namnet då namn orsakade problem om flera hette samma sak. Även startat på slutrapporten|10:00-16:00(6h)|
+||16/3|Uppdaterat med gruppen massvis med dokumentation efter svar av Tobias.|10:00-15:00(5h)|
+||16/3|Övat på presentationen|15:00-16:30(1h 30m)|
+||17/3|Handledarmöte|9:00-11:45(2h 45m)|
+||17/3|dokumentation fortsättning|12:00-15:45(3h 45m)|
+|||Summa||
+|||Tid totalt i projektet||
