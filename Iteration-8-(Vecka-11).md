@@ -1,6 +1,6 @@
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
-|Kontakt|Kundmöte|---|4h|---|
+|Kontakt|Kundmöte|---|4h|4|
 |Handledarmöte|Möte med handledaren|---|6h|2h|
 |Dokumentation, forskning, extramöten|Tid spenderat på något av titel ämnerna.|---|120h|20.5|
 |Testning|Fortsatt manuell/ enhetstestning|---|20h|---|
