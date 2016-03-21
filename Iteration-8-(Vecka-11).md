@@ -2,7 +2,7 @@
 |----|-------|------|----------:|----------:|
 |Kontakt|Kundmöte|---|4h|---|
 |Handledarmöte|Möte med handledaren|---|6h|2h|
-|Dokumentation, forskning, extramöten|Tid spenderat på något av titel ämnerna.|---|120h|---|
+|Dokumentation, forskning, extramöten|Tid spenderat på något av titel ämnerna.|---|120h|20.5|
 |Testning|Fortsatt manuell/ enhetstestning|---|20h|---|
 |IFTTT: 4 - Unika schema sökningar|Fixa buggen då om personer har 2 exakt samma namn så får den bådas schema, detta fixas genom att göra en sökning på ett ID som finns i URLen när man söker på en person.|Påbörjad|5h|---|
 |TimeEdit Skrapa|Tillägga en metod som gör så att man kan skrapa en sida med en URL parameter.|Klar|3(?)|---|
