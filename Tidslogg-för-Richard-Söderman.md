@@ -141,4 +141,4 @@ Iteration 8, vecka 11
 |17/3|Rapporten|arbetade med att skriva på rapporten|14:00 - 16:00|2tim|	
 |…|…|…|…|…|
 ||||Summa||
-||||Tid totalt i projektet|126|
+||||Tid totalt i projektet|146timmar 45min|
