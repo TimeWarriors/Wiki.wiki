@@ -100,4 +100,5 @@
 |||Summa|28h 30min|
 |...|...|...|...|
 |Vecka 12(Slut iteration)|21/3 - Fortsatte med slutrapproten.|Dokumentation|3h (11:00-14:00)|
+||21/3 - Fortsatte och färdigställde slutrapporten.|Dokumentation|3h 20min(12:00-15:20)|
 |||Tid totalt i projektet|157h|
