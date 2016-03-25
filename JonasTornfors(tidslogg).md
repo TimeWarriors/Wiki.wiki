@@ -159,3 +159,13 @@
 ||17/3|dokumentation fortsättning|12:00-15:45(3h 45m)|
 |||Summa|26h|
 |||Tid totalt i projektet|161h 45m|
+
+***
+#Avslut (7h 15m) 
+|Baskrav|Datum|Beskrivning|Tid|
+|----|-------|------|----------:|
+||21/3|Fortsättning på slutrapporten|11:00-13:00(3h)|
+||22/3|Ytterligare fortsättning på slutrapporten. Borde vara klar nu|12:00-15:30(3h 30m)|
+||25/3|Snabbt läst igenom all dokumentation och fixat diverse felstavningar och särskrivningar|13:15-14:00(45m)|
+|||Summa|7h 15m|
+|||Tid totalt i projektet|169h|
