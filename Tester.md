@@ -276,7 +276,7 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |3.1 getUserSchedule(user)|Fungerar|18/3-16|LW|
 |3.2 InitiateTimers()|Fungerar|18/3-16|LW|
 |3.3 scheduleEvents(scheduledEvents, fileName)|Fungerar|18/3-16|LW|
-|4. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-02-15|MS|
+|4. Ändra färg på bakgrund på respektive div-tag|Fungerar|2016-03-14|JT|
 
 **Detaljerade resultat**
 
@@ -296,6 +296,6 @@ Om buggar upptäcks dokumenteras de via github issues och planeras in i nästa i
 |3.1|(Manuellt test) Då namnet på en användare hittas så ska ett array värde läggas till på user objektet som innehåller alla deras bokningar för dagen.|När timeEdit API:et lyckas hitta användarens namn så läggs en array till på user objektet som innehåller all boknings data för dagen, därefter retuneras hela objektet.|
 |3.2|(Manuellt test) Utav användning av metod 3.1 så ska den dagligen vid en bestämd tid skapa en array i följande format: [{time: 12:00, events: [{id: userID, room: scheduledRoomToBeIn}, ...]}, ...] som skickas till metod 3.3|Vid den bestämda reaccurance reglen så skickar metoden lyckat en rätt strukturerad array till medtod 3.3|
 |3.3|(Manuellt test) Utan användning av data från medtod 3.2 så ska events skapas som körs vid den givna tiden och ändrar statusen på alla användare som är registrerarde på det eventet. TIPS: Att hård koda in tiden kan vara buggigt då den senaste bindade datan för eventet används.|Vid den givna tiden så skrev den över korrekt data för korrekta användare.|
-|4. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false|Stämmer överens med förväntningarna|
+|4. Ändra färg på bakgrund på respektive div-tag|Att en specifik div-tag ska visa grönt om den är true & röd om den är false. Gul om den är true och platsen inte är Kalmar |Stämmer överens med förväntningarna|
 
 [Till toppen](./Tester#)
