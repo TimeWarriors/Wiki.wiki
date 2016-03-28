@@ -1,3 +1,3 @@
 |Krav|Uppgift|Status|Skattad tid(tim)|Verklig tid(tim)|
 |----|-------|------|----------:|----------:|
-|Dokumentation, forskning, extramöten|Avsluta slutrapporter och personlig reflektion.|---|60h|---|
+|Dokumentation, forskning, extramöten|Avsluta slutrapporter och personlig reflektion.|---|60h|7h 15m|
