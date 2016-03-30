@@ -34,6 +34,7 @@ Samt att vi har möte/diskussion varje dag innan vi börjar implementera kod.
 
 [UML diagrams](https://github.com/TimeWarriors/Wiki/wiki/UML-diagrams)
 
+[Slutleverans](https://github.com/TimeWarriors/Wiki/wiki/Leverans)
 
 **Iteration & Tidsrapporter**
 
