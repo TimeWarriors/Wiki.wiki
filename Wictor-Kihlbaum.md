@@ -12,13 +12,13 @@
 [:nine:](./Wictor-Kihlbaum#arbetsvecka-9-vecka-11)
 [:keycap_ten:](./Wictor-Kihlbaum#arbetsvecka-10-vecka-12)
 
-**Total spenderad tid: 165 Tim 45 Min**
+**Total spenderad tid: 166 Tim 45 Min**
 
 ***
 
 ### Arbetsvecka 1 (Vecka 3)
 
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 19/1 | Kursintroduktion samt gruppindelning. | X | 09:15-10:00 | 45 Min |
 | 20/1 | Första möte med gruppens kontaktperson Johan Leitet. Grundidé presenterades och diskuterades. | X | 08:15-09:00 | 45 Min |
@@ -32,7 +32,7 @@
 
 ### Arbetsvecka 2 (Vecka 4)
 
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 25/1 | Första handledningsmötet har avhandlats. Under mötet gick vi igenom föregående veckas arbete samt gruppens nuvarande läge i arbetet. Vi gick även igenom det arbete som skall utföras för denna vecka. | X | 09:15-09:45 | 30 Min |
 | 25/1 | Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade även en individuell tidslog för projektet. | X | 10:00-12:00 | 2 Tim |
@@ -50,7 +50,7 @@
 
 ### Arbetsvecka 3 (Vecka 5)
 
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 1/2 | Gruppmöte med handledare. Feedback på gruppens samtliga dokumentation togs upp. Risklista och projektplan var i behov av uppdatering. Baskrav samt risker skall ges ID:n. | X | 09:15-09:45 | 30 Min |
 | 1/2 | Redigering av layout i individuell tidslog. | X | 10:00-10:15 | 15 Min |
@@ -69,7 +69,7 @@
 ***
 
 ### Arbetsvecka 4 (Vecka 6)
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 8/2 | Handledarmöte med gruppen. God feedback gavs, vi ligger bra till vad gäller såväl dokumentation som programmering. | X | 09:15-09:45 | 30 Min |
 | 8/2 | Jag programmerade en webbskrapa i syfte att läsa av om en stream är live eller inte. Detta gjorde jag för att Livecoding API:et gav en alltför omständig lösning för detta ändamål. | Livecoding (1) | 10:15-10:45 | 30 Min |
@@ -87,7 +87,7 @@
 
 ### Arbetsvecka 5 (Vecka 7)
 
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 15/2 | Handledarmöte med gruppen. | X | 09:15-09:45 | 30 Min |
 | 15/2 | Jag fortsätter arbetet med att skrapa de dynamiskt renderade meddelandena. Jag har kommit fram till att Zombie inte löser detta åt mig. Zombie laddar in dynamiskt innehåll, dock bara till en viss gräns. Chat-meddelandena ingår inte i detta. Jag försöker istället med en kombination av PhantomJS och CasperJS som är ett NodeJS UI för PhantomJS då detta egentligen inte är en anpassad modul för NodeJS. CasperJS slutade uppdateras för ca 3 år sedan. Efter detta finner jag modulen JQueroGo vilken kombinerar JQuery, PhantomJS och NodeJS. Modulen verkade riktigt bra, dock fungerade inte detta heller trots direkt kopia av exempelkod. Jag fick svarstatus 426 vid försök till inloggning som har något med WebSockets att göra. Om jag försökte skrapa HTTPS-sidor blev det även fel vid "SSL-handshaking". Jag fortsätter leta efter fler alternativ. | LiveCoding (2.A) | 10:00-18:00 | 8 Tim |
@@ -106,7 +106,7 @@
 
 ### Arbetsvecka 6 (Vecka 8)
 
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 26/2 | Mindre generell refaktorering av kod. Jag implementerade även LampHandler-funkionalitet och testade att skicka kommandon baserat på skickade hashtags. Allting fungerade bra. Krav (1.B) är i princip klart. | SlackReader (1.B) | 11:00-14:00 | 3 Tim |
 | 27/2 | Jag utförde lite ytterligare refaktorering av kod. Jag påbörjade även krav 2 av SlackReader. Jag sparar undan ID på varje person som skriver något i chatten för att senare implementera funktionalitet för att dels kunna skicka denne information vid "#I" samt räkna antalet gånger denne skrivit någon typ av hashtag. | SlackReader (2.SlackBot) | 16:15-20:30 | 4 Tim 15 Min |
@@ -120,7 +120,7 @@
 
 ### Arbetsvecka 7 (Vecka 9)
 
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 29/2 | Handledningsmöte med gruppen. Ett kort möte med god feedback. | X | 09:15-09:30 | 15 Min |
 | 1/3 | Gruppen har ett kort möte med Johan Leitet för att demonstrera vad som hitintills gjorts. Johan meddelar bland annat att han vill att all avläsning av chatten ska ske i realtid med hjälp av webhooks som Slack tydligen ska erbjuda. Jag påbörjar att kolla upp detta och upptäcker Slacks websocket-baserade RTM-API (Real Time Messaging). Med hjälp av detta API kan man ansluta till en websocket som lyssnar av samtliga skickade meddelanden inom samtliga kanaler inom ett visst team. Detta verkar mycket bra, och jag väljer detta framför "outgoing webhooks" vilka man måste installera för varje specifik kanal man vill lyssna av. RTM-API:et möjliggör avlyssning av hela CoursePress vilket då även möjliggör för samtliga kommande kurser med tillhörande Slack-kanaler utan att man behöver sätta upp en webhook för dessa manuellt. Min ursprungliga plan var att hämta och läsa av varje chats historik med jämna intervaller och plocka ut relevanta meddelanden och agera därefter. En stor del av min kod raderas och jag påbörjar implementera RTM-API:et istället. | SlackReader (1.B) | 10:00-18:00 | 8 Tim |
@@ -137,7 +137,7 @@
 
 ### Arbetsvecka 8 (Vecka 10)
 
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 7/3 | Handledningsmöte med gruppen. Vi fick bl.a. feedback om att dokumentera samtliga beroenden. | X | 09:15-09:45 | 30 Min |
 | 7/3 | Samtliga klasser med tillhörande funktioner har kommenterats med så kallade JSBlocks. | X | 10:00-10:15 | 15 Min |
@@ -154,7 +154,7 @@
 
 ### Arbetsvecka 9 (Vecka 11)
 
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 14/3 | Handledningsmöte med gruppen. | X | 09:15-09:45 | 30 Min |
 | 14/3 | Försök till implementation av den färdiga GSS-koden för klienten som ska visa status för lärare. En del fel uppstod när denna kod kombinerades med den tidigare JS/CSS-koden. Implementation av GSS-koden skjuts upp då den befintliga CSS-koden fungerar, om än något begränsad till en upplösning och skärmstorlek. | X | 10:00-12:00 | 2 Tim |
@@ -175,9 +175,9 @@
 ***
 
 ### Arbetsvecka 10 (Vecka 12)
-| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
-| 21/3 | Gruppen arbetade med slutrapporten. | X | 11:00-13:00 | 2 Tim |
+| 21/3 | Gruppen arbetade med slutrapporten. | X | 11:00-14:00 | 3 Tim |
 | 22/3 | Gruppen har sammanställt slutrapporten. | X | 12:00-15:30 | 3 Tim 30 Min |
 
 **Spenderad veckotid: 5 Tim 30 Min**<br />
