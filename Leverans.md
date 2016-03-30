@@ -1,0 +1,1 @@
+Slutleverans kommer ske genom överlämning av TimeWarriors Github organisation till kund. 
