@@ -10,9 +10,9 @@
 [:seven:](./Wictor-Kihlbaum#arbetsvecka-7-vecka-9)
 [:eight:](./Wictor-Kihlbaum#arbetsvecka-8-vecka-10)
 [:nine:](./Wictor-Kihlbaum#arbetsvecka-9-vecka-11)
+[:keycap_ten:](./Wictor-Kihlbaum#arbetsvecka-10-vecka-12)
 
-**Total spenderad tid: 160 Tim 15 Min**
-* **TODO: Uppdatera kravreferenser**
+**Total spenderad tid: 165 Tim 45 Min**
 
 ***
 
@@ -170,4 +170,15 @@
 | 18/3 | Uppdatering av personlig tidslog. | X | 13:00-14:00 | 1 Tim |
 
 **Spenderad veckotid: 24 Tim 15 Min**<br />
+[Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
+
+***
+
+### Arbetsvecka 10 (Vecka 12)
+| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
+| --- | --- | --- | --- | --- |
+| 21/3 | Gruppen arbetade med slutrapporten. | X | 11:00-13:00 | 2 Tim |
+| 22/3 | Gruppen har sammanställt slutrapporten. | X | 12:00-15:30 | 3 Tim 30 Min |
+
+**Spenderad veckotid: 5 Tim 30 Min**<br />
 [Till toppen](./Wictor-Kihlbaum#individuell-tidslog)
