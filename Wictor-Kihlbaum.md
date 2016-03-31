@@ -39,9 +39,9 @@
 | 26/1 | Rapportläsning av tidigare gruppers projektarbeten. | X | 19:00-20:00 | 1 Tim |
 | 26/1 | Självstudier rörande Node JS. | X |20:00-21:15 | 1 Tim 15 Min |
 | 27/1 | Självstudier rörande Node JS. | X | 17:45-19:30 | 1 Tim 45 Min |
-| 29/1 | Instudering av Adobe Connect och tillhörande API. | Adobe Connect (1, 2) | 12:00-14:30 | 2 Tim 30 Min |
-| 30/1 | Instudering av Adobe Connect och tillhörande API. | Adobe Connect (1, 2) | 13:15-14:00 | 45 Min |
-| 30/1 | Installation av Blink(1) Node JS biblioteket. Instudering av dokumentation. Testning av Blink(1) grundfunktionalitet i Node JS. | Blink(1) mk2 (1) | 14:00-15:15 | 1 Tim 15 Min |
+| 29/1 | Instudering av Adobe Connect och tillhörande API. | [Adobe Connect (1, 2)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#adobe-connect) | 12:00-14:30 | 2 Tim 30 Min |
+| 30/1 | Instudering av Adobe Connect och tillhörande API. | [Adobe Connect (1, 2)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#adobe-connect) | 13:15-14:00 | 45 Min |
+| 30/1 | Installation av Blink(1) Node JS biblioteket. Instudering av dokumentation. Testning av Blink(1) grundfunktionalitet i Node JS. | [Blink(1) mk2 (1)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#blink1-mk2) | 14:00-15:15 | 1 Tim 15 Min |
 
 **Spenderad veckotid: 11 Timmar.**<br />
 [Till toppen](./Wictor-Kihlbaum#individuell-tidslogg)
