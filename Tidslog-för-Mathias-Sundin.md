@@ -162,3 +162,14 @@ Iteration 8, vecka 11
 |…|…|…|…|…|…|
 |||||Summa|21.5|
 |||||Tid totalt i projektet|143.75|
+
+
+Iteration 9(Avslut), vecka 12
+
+|Datum|Uppgift|Krav|Notis|Klockan|Tid(h)|
+|----|-------|------|------|------|----------:|
+|21/3|Grupp||Fortsättning på slutrapporten|11:00-14:00|3|
+|22/3|Grupp||Ytterligare fortsättning på slutrapporten. Borde vara klar nu|12:00-15:30|3.5|
+|…|…|…|…|…|…|
+|||||Summa|6.5|
+|||||Tid totalt i projektet|150.25|
