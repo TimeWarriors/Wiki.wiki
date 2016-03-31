@@ -126,3 +126,13 @@ Iteration 8, vecka 3
 |17/3|Slutrapport|Fortsatt arbete med slutrapporten|14:00 - 16:00|2|
 ||||Summa|23.2|
 ||||Tid totalt i projektet|142.2 timmar|
+
+Iteration 9, vecka 3
+
+|Datum|Uppgift|Notis|Klockan|Tid|
+|----|-------|------|------|----------:|
+|21/3|Arbete med slutrapport|Har arbetat med slutrapporten|11:00 - 13:00|2|
+|22/3|Arbete med slutrapport|Har arbetat med slutapporten och färdigställt den|12:00 - 15:30|3.5|
+|26/3|Genom check på dokumentation|Kollat igenom en del dokumentation så att den såg bra ut|12:00 - 13:00|1|
+||||Summa|6.5|
+||||Tid totalt i projektet|148.7 timmar|
