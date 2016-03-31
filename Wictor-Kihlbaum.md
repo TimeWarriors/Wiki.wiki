@@ -18,7 +18,7 @@
 
 ### Arbetsvecka 1 (Vecka 3)
 
-| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 19/1 | Kursintroduktion samt gruppindelning. | X | 09:15-10:00 | 45 Min |
 | 20/1 | Första möte med gruppens kontaktperson Johan Leitet. Grundidé presenterades och diskuterades. | X | 08:15-09:00 | 45 Min |
@@ -32,14 +32,14 @@
 
 ### Arbetsvecka 2 (Vecka 4)
 
-| Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
+| Datum | Arbete | Kravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
 | 25/1 | Första handledningsmötet har avhandlats. Under mötet gick vi igenom föregående veckas arbete samt gruppens nuvarande läge i arbetet. Vi gick även igenom det arbete som skall utföras för denna vecka. | X | 09:15-09:45 | 30 Min |
 | 25/1 | Gruppen sammanfattade ett visions-dokument. Jag skapade och påbörjade även en individuell tidslog för projektet. | X | 10:00-12:00 | 2 Tim |
 | 26/1 | Rapportläsning av tidigare gruppers projektarbeten. | X | 19:00-20:00 | 1 Tim |
 | 26/1 | Självstudier rörande Node JS. | X |20:00-21:15 | 1 Tim 15 Min |
 | 27/1 | Självstudier rörande Node JS. | X | 17:45-19:30 | 1 Tim 45 Min |
-| 29/1 | Instudering av Adobe Connect och tillhörande API. | [Adobe Connect (1, 2)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#adobe-connect) | 12:00-14:30 | 2 Tim 30 Min |
+| 29/1 | Instudering av Adobe Connect och tillhörande API. | Baskrav 3. [Adobe Connect (1, 2)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#adobe-connect) | 12:00-14:30 | 2 Tim 30 Min |
 | 30/1 | Instudering av Adobe Connect och tillhörande API. | [Adobe Connect (1, 2)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#adobe-connect) | 13:15-14:00 | 45 Min |
 | 30/1 | Installation av Blink(1) Node JS biblioteket. Instudering av dokumentation. Testning av Blink(1) grundfunktionalitet i Node JS. | [Blink(1) mk2 (1)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#blink1-mk2) | 14:00-15:15 | 1 Tim 15 Min |
 
