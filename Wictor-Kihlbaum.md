@@ -108,10 +108,10 @@
 
 | Datum | Arbete | Baskravreferens | Klockslag | Spenderad tid |
 | --- | --- | --- | --- | --- |
-| 26/2 | Mindre generell refaktorering av kod. Jag implementerade även LampHandler-funkionalitet och testade att skicka kommandon baserat på skickade hashtags. Allting fungerade bra. Krav (1.B) är i princip klart. | SlackReader (1.B) | 11:00-14:00 | 3 Tim |
-| 27/2 | Jag utförde lite ytterligare refaktorering av kod. Jag påbörjade även krav 2 av SlackReader. Jag sparar undan ID på varje person som skriver något i chatten för att senare implementera funktionalitet för att dels kunna skicka denne information vid "#I" samt räkna antalet gånger denne skrivit någon typ av hashtag. | SlackReader (2.SlackBot) | 16:15-20:30 | 4 Tim 15 Min |
+| 26/2 | Mindre generell refaktorering av kod. Jag implementerade även LampHandler-funkionalitet och testade att skicka kommandon baserat på skickade hashtags. Allting fungerade bra. | **Baskrav**: 3. **Krav**: [SlackReader (25)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#slack-reader-1) | 11:00-14:00 | 3 Tim |
+| 27/2 | Jag utförde lite ytterligare refaktorering av kod. Jag påbörjade även krav 42 av Slack Reader. Jag sparar undan ID på varje person som skriver något i chatten för att senare implementera funktionalitet för att bl.a. kunna skicka denne information vid "#I". | **Baskrav**: 3. **Krav**: [Slack Reader (42)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#slack-reader-1) | 16:15-20:30 | 4 Tim 15 Min |
 | 27/2 | Jag upptäckte och läste på om den nya "async/await"-funktionaliteten som inkluderats i den senare versionen av JavaScript. Jag försökte implementera detta i arbetet för att bland annat förfina koden samt få den mer lättläslig. Dessvärre gick inte detta då det inte stöds än så länge. Jag försökte även med BabelJS dessvärre utan resultat. | 20:30-23:00 | X | 2 Tim 30 Min |
-| 28/2 | Jag fortsatte arbetet med att införa funktionalitet rörande en "SlackBot" som ska kontrollera dels vad som skrivs men också hur mycket var och en skriver. Utöver detta refaktorerade jag den hitintills skrivna koden. | SlackReader (2.SlackBot) | 16:15-22:00 | 5 Tim 45 Min |
+| 28/2 | Jag fortsatte arbetet med att införa funktionalitet rörande en "SlackBot" som ska kontrollera vad som skrivs i chatten. Utöver detta refaktorerade jag den hitintills skrivna koden. | **Baskrav**: 3. **Krav**: [Slack Reader (42)](https://github.com/TimeWarriors/Wiki/wiki/Kravspecifikation#slack-reader-1) | 16:15-22:00 | 5 Tim 45 Min |
 
 **Spenderad veckotid: 15 Timmar 30 Minuter.**<br />
 [Till toppen](./Wictor-Kihlbaum#individuell-tidslogg)
